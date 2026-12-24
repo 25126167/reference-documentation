@@ -1,0 +1,7868 @@
+TY  - JOUR
+TI  - 仿生智能机器人技术：从形态结构到具身智能
+AU  - 董金成
+AU  - 周垒
+AU  - 孙琦钰
+AU  - 许璟
+AU  - 唐漾
+PY  - 2026
+T2  - 信息与控制
+VL  - 55
+IS  - 2
+SP  - 228
+EP  - 246
+DO  - 10.13976/j.cnki.xk.2025.3322
+UR  - https://xk.sia.cn/article/doi/10.13976/j.cnki.xk.2025.3322
+LA  - zh-CN
+KW  - 仿生与机构
+KW  - 机器人与仿生导论
+KW  - 期刊论文
+KW  - 优先读
+KW  - 综述与导读
+KW  - 2025–2026
+KW  - 2026
+KW  - 中文
+N1  - 先读这篇中文综述，了解如何把形态仿生、材料与感知控制放进同一个设计问题。
+ER  - 
+
+TY  - JOUR
+TI  - 微型仿生机器人研究现状综述
+AU  - 罗自荣
+AU  - 洪阳
+AU  - 蒋涛
+AU  - 林泽宁
+AU  - 杨云
+AU  - 朱群为
+PY  - 2025
+T2  - 机械工程学报
+VL  - 61
+IS  - 3
+SP  - 178
+EP  - 196
+DO  - 10.3901/JME.2025.03.178
+UR  - https://qikan.cmes.org/jxgcxb/CN/10.3901/JME.2025.03.178
+LA  - zh-CN
+KW  - 仿生与机构
+KW  - 仿生地面运动
+KW  - 期刊论文
+KW  - 综述与导读
+KW  - 2025–2026
+KW  - 中文
+N1  - 比较不同运动环境下微型机器人的实现方式，重点看驱动、供能和集成瓶颈。
+ER  - 
+
+TY  - JOUR
+TI  - 仿鸟扑翼飞行器关键技术综述
+AU  - 薛栋
+AU  - 朱紫文
+AU  - 宋笔锋
+PY  - 2024
+T2  - 航空学报
+VL  - 45
+IS  - 17
+SP  - 529984
+DO  - 10.7527/S1000-6893.2024.29984
+UR  - https://hkxb.buaa.edu.cn/CN/Y2024/V45/I17/529984
+LA  - zh-CN
+KW  - 仿生与机构
+KW  - 扑翼与变形飞行
+KW  - 期刊论文
+KW  - 优先读
+KW  - 综述与导读
+KW  - 中文
+N1  - 从总体布局开始，顺着驱动、机构动力学到控制系统梳理扑翼机设计。
+ER  - 
+
+TY  - JOUR
+TI  - 仿鸟类扑翼飞行器研究进展
+AU  - 赵晓伟
+AU  - 曾东鸿
+AU  - 占英
+AU  - 宝音贺西
+PY  - 2024
+T2  - 动力学与控制学报
+VL  - 22
+IS  - 4
+DO  - 10.6052/1672-6553-2023-073
+UR  - https://pubs.cstam.org.cn/article/doi/10.6052/1672-6553-2023-073
+LA  - zh-CN
+KW  - 仿生与机构
+KW  - 扑翼与变形飞行
+KW  - 期刊论文
+KW  - 综述与导读
+KW  - 中文
+N1  - 适合对照不同仿鸟原型的系统设计，补充中文术语与代表性平台。
+ER  - 
+
+TY  - JOUR
+TI  - 仿鸟扑翼飞行器自主起降技术研究进展
+AU  - 马东福
+AU  - 宋笔锋
+AU  - 宣建林
+AU  - 年鹏
+PY  - 2021
+T2  - 宇航学报
+VL  - 42
+IS  - 3
+SP  - 265
+EP  - 273
+DO  - 10.3873/j.issn.1000-1328.2021.03.001
+UR  - https://doi.org/10.3873/j.issn.1000-1328.2021.03.001
+LA  - zh-CN
+KW  - 仿生与机构
+KW  - 起降与栖息
+KW  - 期刊论文
+KW  - 综述与导读
+KW  - 中文
+N1  - 了解自主起降的典型方案，比较起降辅助机构与整机飞行能力的关系。
+ER  - 
+
+TY  - JOUR
+TI  - 可跳跃移动机器人机构设计与跳跃过程控制研究综述
+AU  - 宋荆洲
+AU  - 宫兴龙
+AU  - 段嘉辰
+AU  - 张腾飞
+PY  - 2024
+T2  - 机械工程学报
+VL  - 60
+IS  - 15
+SP  - 1
+EP  - 17
+DO  - 10.3901/JME.2024.15.001
+UR  - https://qikan.cmes.org/jxgcxb/CN/10.3901/JME.2024.15.001
+LA  - zh-CN
+KW  - 仿生与机构
+KW  - 仿生跳跃与储能
+KW  - 期刊论文
+KW  - 综述与导读
+KW  - 中文
+N1  - 按起跳机构与跳跃过程控制两条线对比轮式、腿式机器人的越障方案。
+ER  - 
+
+TY  - JOUR
+TI  - 微小型跳跃机器人研究现状综述
+AU  - 莫小娟
+AU  - 葛文杰
+AU  - 赵东来
+AU  - 魏敦文
+PY  - 2019
+T2  - 机械工程学报
+VL  - 55
+IS  - 15
+SP  - 109
+EP  - 123
+DO  - 10.3901/JME.2019.15.109
+UR  - https://qikan.cmes.org/jxgcxb/CN/10.3901/JME.2019.15.109
+LA  - zh-CN
+KW  - 仿生与机构
+KW  - 仿生跳跃与储能
+KW  - 期刊论文
+KW  - 综述与导读
+KW  - 中文
+N1  - 从微小型样机梳理驱动与起跳方式，适合比较弹性件、锁止与姿态控制。
+ER  - 
+
+TY  - JOUR
+TI  - 四足仿生机器人混联腿构型设计及比较
+AU  - 田兴华
+AU  - 高峰
+AU  - 陈先宝
+AU  - 齐臣坤
+PY  - 2013
+T2  - 机械工程学报
+VL  - 49
+IS  - 6
+SP  - 81
+EP  - 88
+DO  - 10.3901/JME.2013.06.081
+UR  - https://qikan.cmes.org/jxgcxb/CN/10.3901/JME.2013.06.081
+LA  - zh-CN
+KW  - 仿生与机构
+KW  - 并联腿与驱动
+KW  - 期刊论文
+KW  - 中文
+N1  - 比较三种串并混联腿的运动学表现，可借鉴其构型评价方法。
+ER  - 
+
+TY  - JOUR
+TI  - 足式机器人液压驱动关键技术研究综述
+AU  - 俞滨
+AU  - 李化顺
+AU  - 黄智鹏
+AU  - 何小龙
+AU  - 巴凯先
+AU  - 史亚鹏
+AU  - 孔祥东
+PY  - 2023
+T2  - 机械工程学报
+VL  - 59
+IS  - 19
+SP  - 81
+EP  - 110
+DO  - 10.3901/JME.2023.19.081
+UR  - https://qikan.cmes.org/jxgcxb/CN/10.3901/JME.2023.19.081
+LA  - zh-CN
+KW  - 仿生与机构
+KW  - 并联腿与驱动
+KW  - 期刊论文
+KW  - 综述与导读
+KW  - 中文
+N1  - 对比液压与电驱腿时，先看功率密度、液压系统集成和力控制的工程约束。
+ER  - 
+
+TY  - JOUR
+TI  - 机构学中机构重构的理论难点与研究进展——变胞机构演变内涵、分岔机理、设计综合及其应用
+AU  - 康熙
+AU  - 戴建生
+PY  - 2020
+T2  - 中国机械工程
+VL  - 31
+IS  - 1
+SP  - 57
+EP  - 71
+DO  - 10.3969/j.issn.1004-132X.2020.01.007
+UR  - https://qikan.cmes.org/zgjxgc/CN/10.3969/j.issn.1004-132X.2020.01.007
+LA  - zh-CN
+KW  - 仿生与机构
+KW  - 变形与可重构机构
+KW  - 期刊论文
+KW  - 优先读
+KW  - 综述与导读
+KW  - 中文
+N1  - 从构型分岔和机构综合理解变胞机构，适合在设计可重构闭链腿前阅读。
+ER  - 
+
+TY  - JOUR
+TI  - The grand challenges of Science Robotics
+AU  - Yang, Guang-Zhong
+AU  - Bellingham, Jim
+AU  - Dupont, Pierre E.
+AU  - Fischer, Peer
+AU  - Floridi, Luciano
+AU  - Full, Robert
+AU  - Jacobstein, Neil
+AU  - Kumar, Vijay
+AU  - McNutt, Marcia
+AU  - Merrifield, Robert
+AU  - Nelson, Bradley J.
+AU  - Scassellati, Brian
+AU  - Taddeo, Mariarosaria
+AU  - Taylor, Russell
+AU  - Veloso, Manuela
+AU  - Wang, Zhong Lin
+AU  - Wood, Robert
+PY  - 2018
+T2  - Science Robotics
+VL  - 3
+IS  - 14
+SP  - eaar7650
+DO  - 10.1126/scirobotics.aar7650
+UR  - https://doi.org/10.1126/scirobotics.aar7650
+LA  - en
+KW  - 仿生与机构
+KW  - 机器人与仿生导论
+KW  - 期刊论文
+KW  - 综述与导读
+KW  - Crossref 被引≥500
+N1  - 从材料、驱动、能源和自主性理解机器人设计面临的共性难题。
+ER  - 
+
+TY  - JOUR
+TI  - Evolving grand challenges of robotics
+AU  - Yang, Guang-Zhong
+AU  - Bellingham, James
+AU  - Dupont, Pierre E.
+AU  - Fischer, Peer
+AU  - Full, Robert
+AU  - Goldberg, Ken
+AU  - Jacobstein, Neil
+AU  - Keplinger, Christoph
+AU  - Kumar, Vijay
+AU  - Laschi, Cecilia
+AU  - Lipson, Hod
+AU  - Murphy, Robin R.
+AU  - McNutt, Marcia
+AU  - Nelson, Bradley J.
+AU  - Pané, Salvador
+AU  - Scassellati, Brian
+AU  - Taylor, Russell H.
+AU  - Weber, Douglas J.
+AU  - Wood, Robert J.
+PY  - 2026
+T2  - Science Robotics
+VL  - 11
+IS  - 121
+SP  - eaej7050
+DO  - 10.1126/scirobotics.aej7050
+UR  - https://doi.org/10.1126/scirobotics.aej7050
+LA  - en
+KW  - 仿生与机构
+KW  - 机器人与仿生导论
+KW  - 期刊论文
+KW  - 综述与导读
+KW  - 2025–2026
+KW  - 2026
+N1  - 与2018年的挑战清单对读，辨别哪些瓶颈仍然存在，哪些问题随技术发展而变化。
+ER  - 
+
+TY  - JOUR
+TI  - Biorobotics: Using robots to emulate and investigate agile locomotion
+AU  - Ijspeert, Auke J.
+PY  - 2014
+T2  - Science
+VL  - 346
+IS  - 6206
+SP  - 196
+EP  - 203
+DO  - 10.1126/science.1254486
+UR  - https://doi.org/10.1126/science.1254486
+LA  - en
+KW  - 仿生与机构
+KW  - 机器人与仿生导论
+KW  - 期刊论文
+KW  - 优先读
+KW  - 综述与导读
+N1  - 适合入门。用机器人复现动物步态，再用实机实验检验对生物运动的解释。
+ER  - 
+
+TY  - JOUR
+TI  - The neuromechanics of animal locomotion: From biology to robotics and back
+AU  - Ramdya, Pavan
+AU  - Ijspeert, Auke Jan
+PY  - 2023
+T2  - Science Robotics
+VL  - 8
+IS  - 78
+SP  - eadg0279
+DO  - 10.1126/scirobotics.adg0279
+UR  - https://doi.org/10.1126/scirobotics.adg0279
+LA  - en
+KW  - 仿生与机构
+KW  - 机器人与仿生导论
+KW  - 期刊论文
+KW  - 综述与导读
+N1  - 把神经控制、肌肉骨骼和环境放在同一个反馈回路里理解。
+ER  - 
+
+TY  - JOUR
+TI  - Why animals can outrun robots
+AU  - Burden, Samuel A.
+AU  - Libby, Thomas
+AU  - Jayaram, Kaushik
+AU  - Sponberg, Simon
+AU  - Donelan, J. Maxwell
+PY  - 2024
+T2  - Science Robotics
+VL  - 9
+IS  - 89
+SP  - eadi9754
+DO  - 10.1126/scirobotics.adi9754
+UR  - https://doi.org/10.1126/scirobotics.adi9754
+LA  - en
+KW  - 仿生与机构
+KW  - 机器人与仿生导论
+KW  - 期刊论文
+KW  - 优先读
+KW  - 综述与导读
+N1  - 从驱动、感知、结构和控制的系统配合解释动物为何仍能跑赢许多机器人。
+ER  - 
+
+TY  - JOUR
+TI  - Templates and anchors: neuromechanical hypotheses of legged locomotion on land
+AU  - Full, R. J.
+AU  - Koditschek, D. E.
+PY  - 1999
+T2  - Journal of Experimental Biology
+VL  - 202
+IS  - 23
+SP  - 3325
+EP  - 3332
+DO  - 10.1242/jeb.202.23.3325
+UR  - https://doi.org/10.1242/jeb.202.23.3325
+LA  - en
+KW  - 仿生与机构
+KW  - 机器人与仿生导论
+KW  - 期刊论文
+KW  - 综述与导读
+KW  - Crossref 被引≥500
+N1  - 学习如何把复杂多足身体简化为可分析的低维模型，再把模型映射回真实机构。
+ER  - 
+
+TY  - JOUR
+TI  - Central pattern generators for locomotion control in animals and robots: A review
+AU  - Ijspeert, Auke Jan
+PY  - 2008
+T2  - Neural Networks
+VL  - 21
+IS  - 4
+SP  - 642
+EP  - 653
+DO  - 10.1016/j.neunet.2008.03.014
+UR  - https://doi.org/10.1016/j.neunet.2008.03.014
+LA  - en
+KW  - 仿生与机构
+KW  - 机器人与仿生导论
+KW  - 期刊论文
+KW  - 综述与导读
+KW  - Crossref 被引≥500
+N1  - 中枢模式发生器入门，适合从节律振荡和耦合理解多足步态协调。
+ER  - 
+
+TY  - JOUR
+TI  - Passive Dynamic Walking
+AU  - McGeer, Tad
+PY  - 1990
+T2  - The International Journal of Robotics Research
+VL  - 9
+IS  - 2
+SP  - 62
+EP  - 82
+DO  - 10.1177/027836499000900206
+UR  - https://doi.org/10.1177/027836499000900206
+LA  - en
+KW  - 仿生与机构
+KW  - 机器人与仿生导论
+KW  - 期刊论文
+KW  - Crossref 被引≥500
+N1  - 经典被动行走模型，展示腿的几何与惯性本身如何形成稳定步态。
+ER  - 
+
+TY  - JOUR
+TI  - Efficient Bipedal Robots Based on Passive-Dynamic Walkers
+AU  - Collins, Steve
+AU  - Ruina, Andy
+AU  - Tedrake, Russ
+AU  - Wisse, Martijn
+PY  - 2005
+T2  - Science
+VL  - 307
+IS  - 5712
+SP  - 1082
+EP  - 1085
+DO  - 10.1126/science.1107799
+UR  - https://doi.org/10.1126/science.1107799
+LA  - en
+KW  - 仿生与机构
+KW  - 机器人与仿生导论
+KW  - 期刊论文
+KW  - Crossref 被引≥500
+N1  - 考察如何为被动行走机构添加少量驱动，在水平地面实现高效双足行走。
+ER  - 
+
+TY  - JOUR
+TI  - Bridging the Gap to Bionic Motion: Challenges in Legged Robot Limb Unit Design, Modeling, and Control
+AU  - Zhang, Junhui
+AU  - Liu, Jinyuan
+AU  - Zong, Huaizhi
+AU  - Ji, Pengyuan
+AU  - Fang, Lizhou
+AU  - Li, Yong
+AU  - Yang, Huayong
+AU  - Xu, Bing
+PY  - 2025
+T2  - Cyborg and Bionic Systems
+VL  - 6
+SP  - 0365
+DO  - 10.34133/cbsystems.0365
+UR  - https://doi.org/10.34133/cbsystems.0365
+LA  - en
+KW  - 仿生与机构
+KW  - 机器人与仿生导论
+KW  - 期刊论文
+KW  - 综述与导读
+KW  - 2025–2026
+N1  - 从肢体单元的机构、建模和控制入手，梳理工程实现与动物能力间的差距。
+ER  - 
+
+TY  - JOUR
+TI  - Terrestrial Bioinspired Robots: Biological Models, Locomotion Modes and a Review of Technological Progress
+AU  - Wu, Liang
+AU  - Xu, Shengyong
+PY  - 2026
+T2  - Sensors
+VL  - 26
+IS  - 21
+SP  - 6991
+DO  - 10.3390/s26216991
+UR  - https://doi.org/10.3390/s26216991
+LA  - en
+KW  - 仿生与机构
+KW  - 机器人与仿生导论
+KW  - 期刊论文
+KW  - 综述与导读
+KW  - 2025–2026
+KW  - 2026
+N1  - 按生物原型和运动方式查找地面机器人设计案例，适合选题时建立分类。
+ER  - 
+
+TY  - JOUR
+TI  - A Survey of Bioinspired Jumping Robot: Takeoff, Air Posture Adjustment, and Landing Buffer
+AU  - Zhang, ZiQiang
+AU  - Zhao, Jing
+AU  - Chen, HanLong
+AU  - Chen, DianSheng
+PY  - 2017
+T2  - Applied Bionics and Biomechanics
+VL  - 2017
+SP  - 1
+EP  - 22
+DO  - 10.1155/2017/4780160
+UR  - https://doi.org/10.1155/2017/4780160
+LA  - en
+KW  - 仿生与机构
+KW  - 仿生跳跃与储能
+KW  - 期刊论文
+KW  - 综述与导读
+N1  - 从起跳、空中姿态到落地缓冲分解跳跃机构，适合初步选型。
+ER  - 
+
+TY  - JOUR
+TI  - Insect-inspired jumping robots: challenges and solutions to jump stability
+AU  - Ribak, Gal
+PY  - 2020
+T2  - Current Opinion in Insect Science
+VL  - 42
+SP  - 32
+EP  - 38
+DO  - 10.1016/j.cois.2020.09.001
+UR  - https://doi.org/10.1016/j.cois.2020.09.001
+LA  - en
+KW  - 仿生与机构
+KW  - 仿生跳跃与储能
+KW  - 期刊论文
+KW  - 综述与导读
+N1  - 关注微型机器人跳跃时的稳定性，适合分析质心、推力线和姿态。
+ER  - 
+
+TY  - JOUR
+TI  - Robotic vertical jumping agility via series-elastic power modulation
+AU  - Haldane, Duncan W.
+AU  - Plecnik, M. M.
+AU  - Yim, J. K.
+AU  - Fearing, R. S.
+PY  - 2016
+T2  - Science Robotics
+VL  - 1
+IS  - 1
+SP  - eaag2048
+DO  - 10.1126/scirobotics.aag2048
+UR  - https://doi.org/10.1126/scirobotics.aag2048
+LA  - en
+KW  - 仿生与机构
+KW  - 仿生跳跃与储能
+KW  - 期刊论文
+KW  - 优先读
+N1  - Salto
+ER  - 
+
+TY  - JOUR
+TI  - Engineered jumpers overcome biological limits via work multiplication
+AU  - Hawkes, Elliot W.
+AU  - Xiao, Charles
+AU  - Peloquin, Richard-Alexandre
+AU  - Keeley, Christopher
+AU  - Begley, Matthew R.
+AU  - Pope, Morgan T.
+AU  - Niemeyer, Günter
+PY  - 2022
+T2  - Nature
+VL  - 604
+IS  - 7907
+SP  - 657
+EP  - 661
+DO  - 10.1038/s41586-022-04606-3
+UR  - https://doi.org/10.1038/s41586-022-04606-3
+LA  - en
+KW  - 仿生与机构
+KW  - 仿生跳跃与储能
+KW  - 期刊论文
+N1  - 比较动物和工程跳跃器的储能约束，理解电机如何多次做功再瞬时释放。
+ER  - 
+
+TY  - JOUR
+TI  - Insect-scale jumping robots enabled by a dynamic buckling cascade
+AU  - Wang, Yuzhe
+AU  - Wang, Qiong
+AU  - Liu, Mingchao
+AU  - Qin, Yimeng
+AU  - Cheng, Liuyang
+AU  - Bolmin, Ophelia
+AU  - Alleyne, Marianne
+AU  - Wissa, Aimy
+AU  - Baughman, Ray H.
+AU  - Vella, Dominic
+AU  - Tawfick, Sameh
+PY  - 2023
+T2  - Proceedings of the National Academy of Sciences
+VL  - 120
+IS  - 5
+SP  - e2210651120
+DO  - 10.1073/pnas.2210651120
+UR  - https://doi.org/10.1073/pnas.2210651120
+LA  - en
+KW  - 仿生与机构
+KW  - 仿生跳跃与储能
+KW  - 期刊论文
+N1  - 借助连续屈曲事件快速释放弹性能，适合对照传统刚性连杆与锁扣。
+ER  - 
+
+TY  - JOUR
+TI  - Controlling jumps through latches in small jumping robots
+AU  - Divi, Sathvik
+AU  - St. Pierre, Ryan
+AU  - Foong, Hui Min
+AU  - Bergbreiter, Sarah
+PY  - 2023
+T2  - Bioinspiration & Biomimetics
+VL  - 18
+IS  - 6
+SP  - 066003
+DO  - 10.1088/1748-3190/acf824
+UR  - https://doi.org/10.1088/1748-3190/acf824
+LA  - en
+KW  - 仿生与机构
+KW  - 仿生跳跃与储能
+KW  - 期刊论文
+N1  - 从锁扣释放过程分析起跳速度与可控性，适合设计触发机构。
+ER  - 
+
+TY  - JOUR
+TI  - Reversible kink instability drives ultrafast jumping in nematodes and soft robots
+AU  - Kumar, Sunny
+AU  - Tiwari, Ishant
+AU  - Ortega-Jimenez, Victor M.
+AU  - Dillman, Adler R.
+AU  - He, Dongjing
+AU  - Hu, Yuhang
+AU  - Bhamla, Saad
+PY  - 2025
+T2  - Science Robotics
+VL  - 10
+IS  - 101
+SP  - eadq3121
+DO  - 10.1126/scirobotics.adq3121
+UR  - https://doi.org/10.1126/scirobotics.adq3121
+LA  - en
+KW  - 仿生与机构
+KW  - 仿生跳跃与储能
+KW  - 期刊论文
+KW  - 2025–2026
+N1  - 看线虫的可逆扭结如何启发软体机器人的快速弹跳。
+ER  - 
+
+TY  - JOUR
+TI  - A bio-inspired, soft-bodied jumper
+AU  - R Vishwakarma, Aniket
+AU  - Skowronski, Nolan
+AU  - Li, Jiaoyan
+AU  - St Pierre, Ryan
+PY  - 2026
+T2  - Bioinspiration & Biomimetics
+VL  - 21
+IS  - 4
+SP  - 046015
+DO  - 10.1088/1748-3190/ae8596
+UR  - https://doi.org/10.1088/1748-3190/ae8596
+LA  - en
+KW  - 仿生与机构
+KW  - 仿生跳跃与储能
+KW  - 期刊论文
+KW  - 2025–2026
+KW  - 2026
+N1  - 研究软体结构的蓄能与弹跳，适合对比刚性腿的设计路线。
+ER  - 
+
+TY  - JOUR
+TI  - Robotic leaping enhanced by thrust-induced hypogravity, achieving precise, predictable, and extended jumps
+AU  - Sun, Zijie
+AU  - Zhao, Jianguo
+AU  - Li, Yangmin
+AU  - Teng, Long
+PY  - 2026
+T2  - Nature Communications
+VL  - 17
+IS  - 1
+SP  - 2523
+DO  - 10.1038/s41467-026-68932-0
+UR  - https://doi.org/10.1038/s41467-026-68932-0
+LA  - en
+KW  - 仿生与机构
+KW  - 仿生跳跃与储能
+KW  - 期刊论文
+KW  - 2025–2026
+KW  - 2026
+N1  - 关注辅助推力如何改变跳跃轨迹和落点，适合向跳飞复合运动延伸。
+ER  - 
+
+TY  - JOUR
+TI  - Tail-assisted pitch control in lizards, robots and dinosaurs
+AU  - Libby, Thomas
+AU  - Moore, Talia Y.
+AU  - Chang-Siu, Evan
+AU  - Li, Deborah
+AU  - Cohen, Daniel J.
+AU  - Jusufi, Ardian
+AU  - Full, Robert J.
+PY  - 2012
+T2  - Nature
+VL  - 481
+IS  - 7380
+SP  - 181
+EP  - 184
+DO  - 10.1038/nature10710
+UR  - https://doi.org/10.1038/nature10710
+LA  - en
+KW  - 仿生与机构
+KW  - 仿生跳跃与储能
+KW  - 期刊论文
+N1  - 用尾部惯性调节身体俯仰，适合设计离地后的姿态控制机构。
+ER  - 
+
+TY  - JOUR
+TI  - Insect-inspired flapping-wing aerial vehicles: a review of aerodynamics, design, and control
+AU  - Huo, Baiyan
+AU  - Nefti-Meziani, Samia
+AU  - Isakhani, Hamid
+PY  - 2026
+T2  - Bioinspiration & Biomimetics
+VL  - 21
+IS  - 4
+SP  - 041002
+DO  - 10.1088/1748-3190/ae786a
+UR  - https://doi.org/10.1088/1748-3190/ae786a
+LA  - en
+KW  - 仿生与机构
+KW  - 扑翼与变形飞行
+KW  - 期刊论文
+KW  - 综述与导读
+KW  - 2025–2026
+KW  - 2026
+N1  - 把扑翼气动力、传动设计和控制串起来，适合作为微型飞行器入门。
+ER  - 
+
+TY  - JOUR
+TI  - Insect-inspired passive mechanisms in hovering flapping wing micro air vehicles: a review
+AU  - Hao, Jinjing
+AU  - Wu, Jianghao
+PY  - 2026
+T2  - Bioinspiration & Biomimetics
+VL  - 21
+IS  - 1
+SP  - 011001
+DO  - 10.1088/1748-3190/ae2cd4
+UR  - https://doi.org/10.1088/1748-3190/ae2cd4
+LA  - en
+KW  - 仿生与机构
+KW  - 扑翼与变形飞行
+KW  - 期刊论文
+KW  - 综述与导读
+KW  - 2025–2026
+KW  - 2026
+N1  - 按功能查找被动翼翻转、柔顺关节和弹性结构的设计方法。
+ER  - 
+
+TY  - JOUR
+TI  - Controlled Flight of a Biologically Inspired, Insect-Scale Robot
+AU  - Ma, Kevin Y.
+AU  - Chirarattananon, Pakpong
+AU  - Fuller, Sawyer B.
+AU  - Wood, Robert J.
+PY  - 2013
+T2  - Science
+VL  - 340
+IS  - 6132
+SP  - 603
+EP  - 607
+DO  - 10.1126/science.1231806
+UR  - https://doi.org/10.1126/science.1231806
+LA  - en
+KW  - 仿生与机构
+KW  - 扑翼与变形飞行
+KW  - 期刊论文
+KW  - Crossref 被引≥500
+N1  - 从昆虫尺度扑翼原型理解压电驱动、微型传动与闭环稳定的配合。
+ER  - 
+
+TY  - JOUR
+TI  - Untethered flight of an insect-sized flapping-wing microscale aerial vehicle
+AU  - Jafferis, Noah T.
+AU  - Helbling, E. Farrell
+AU  - Karpelson, Michael
+AU  - Wood, Robert J.
+PY  - 2019
+T2  - Nature
+VL  - 570
+IS  - 7762
+SP  - 491
+EP  - 495
+DO  - 10.1038/s41586-019-1322-0
+UR  - https://doi.org/10.1038/s41586-019-1322-0
+LA  - en
+KW  - 仿生与机构
+KW  - 扑翼与变形飞行
+KW  - 期刊论文
+KW  - Crossref 被引≥500
+N1  - 看脱离外部供电线后能源、质量与扑翼升力之间的制约。
+ER  - 
+
+TY  - JOUR
+TI  - A biomimetic robotic platform to study flight specializations of bats
+AU  - Ramezani, Alireza
+AU  - Chung, Soon-Jo
+AU  - Hutchinson, Seth
+PY  - 2017
+T2  - Science Robotics
+VL  - 2
+IS  - 3
+SP  - eaal2505
+DO  - 10.1126/scirobotics.aal2505
+UR  - https://doi.org/10.1126/scirobotics.aal2505
+LA  - en
+KW  - 仿生与机构
+KW  - 扑翼与变形飞行
+KW  - 期刊论文
+N1  - 从蝙蝠的多关节翼中提取关键自由度，观察柔性翼膜与骨架如何配合。
+ER  - 
+
+TY  - JOUR
+TI  - A tailless aerial robotic flapper reveals that flies use torque coupling in rapid banked turns
+AU  - Karásek, Matěj
+AU  - Muijres, Florian T.
+AU  - De Wagter, Christophe
+AU  - Remes, Bart D. W.
+AU  - de Croon, Guido C. H. E.
+PY  - 2018
+T2  - Science
+VL  - 361
+IS  - 6407
+SP  - 1089
+EP  - 1094
+DO  - 10.1126/science.aat0350
+UR  - https://doi.org/10.1126/science.aat0350
+LA  - en
+KW  - 仿生与机构
+KW  - 扑翼与变形飞行
+KW  - 期刊论文
+N1  - 观察无尾扑翼机器人如何利用力矩耦合快速转向，并用机器人验证昆虫飞行假说。
+ER  - 
+
+TY  - JOUR
+TI  - Acrobatics at the insect scale: A durable, precise, and agile micro–aerial robot
+AU  - Kim, Suhan
+AU  - Hsiao, Yi-Hsuan
+AU  - Ren, Zhijian
+AU  - Huang, Jiashu
+AU  - Chen, Yufeng
+PY  - 2025
+T2  - Science Robotics
+VL  - 10
+IS  - 98
+SP  - eadp4256
+DO  - 10.1126/scirobotics.adp4256
+UR  - https://doi.org/10.1126/scirobotics.adp4256
+LA  - en
+KW  - 仿生与机构
+KW  - 扑翼与变形飞行
+KW  - 期刊论文
+KW  - 2025–2026
+N1  - 关注软驱动与传动可靠性的改进怎样支持长时间、高机动飞行。
+ER  - 
+
+TY  - JOUR
+TI  - Insect-inspired passive wing collision recovery in flapping wing microrobots
+AU  - Li, Zixuan
+AU  - Cui, Long
+AU  - Wang, Hongwei
+AU  - Zhang, Feng
+AU  - Liu, Zhaoming
+AU  - Wang, Geng
+PY  - 2025
+T2  - Bioinspiration & Biomimetics
+VL  - 20
+IS  - 2
+SP  - 026004
+DO  - 10.1088/1748-3190/ada906
+UR  - https://doi.org/10.1088/1748-3190/ada906
+LA  - en
+KW  - 仿生与机构
+KW  - 扑翼与变形飞行
+KW  - 期刊论文
+KW  - 2025–2026
+N1  - 研究碰撞后可自行复位的被动翼机构，为轻量化防撞设计提供参照。
+ER  - 
+
+TY  - JOUR
+TI  - Agile manoeuvrable flight via collaborative wing-tail adjustment of a flapping wing robot
+AU  - Liu, Guangze
+AU  - Pan, Erzhen
+AU  - Sun, Wei
+AU  - Wang, Shihua
+AU  - Xu, Wenfu
+AU  - Yan, Lei
+PY  - 2025
+T2  - Communications Engineering
+VL  - 4
+IS  - 1
+SP  - 141
+DO  - 10.1038/s44172-025-00480-9
+UR  - https://doi.org/10.1038/s44172-025-00480-9
+LA  - en
+KW  - 仿生与机构
+KW  - 扑翼与变形飞行
+KW  - 期刊论文
+KW  - 2025–2026
+N1  - 观察扑翼与尾翼如何协同完成机动动作，适合研究翼尾控制分配。
+ER  - 
+
+TY  - JOUR
+TI  - Wing-tail coordination balances efficient cruising and maneuvering flight in an avian-inspired flapping robot
+AU  - Cao, Jianing
+AU  - Song, Bifeng
+AU  - Chen, Ang
+AU  - Ma, Xiquan
+PY  - 2026
+T2  - Nature Communications
+VL  - 17
+IS  - 1
+SP  - 11092
+DO  - 10.1038/s41467-026-78005-x
+UR  - https://doi.org/10.1038/s41467-026-78005-x
+LA  - en
+KW  - 仿生与机构
+KW  - 扑翼与变形飞行
+KW  - 期刊论文
+KW  - 2025–2026
+KW  - 2026
+N1  - 比较巡航效率与机动性能，关注翼和尾的协调规律。
+ER  - 
+
+TY  - JOUR
+TI  - Embodied intelligence for sustainable flight: a soaring robot with active morphological control
+AU  - Elmkaiel, Ghadeer
+AU  - Schmitt, Syn
+AU  - Muehlebach, Michael
+PY  - 2026
+T2  - npj Robotics
+VL  - 4
+IS  - 1
+SP  - 28
+DO  - 10.1038/s44182-026-00086-z
+UR  - https://doi.org/10.1038/s44182-026-00086-z
+LA  - en
+KW  - 仿生与机构
+KW  - 扑翼与变形飞行
+KW  - 期刊论文
+KW  - 2025–2026
+KW  - 2026
+N1  - 从主动变形与滑翔的结合理解形态控制怎样减少持续驱动需求。
+ER  - 
+
+TY  - JOUR
+TI  - Landing and take-off capabilities of bioinspired aerial vehicles: a review
+AU  - Hammad, Ahmad
+AU  - Armanini, Sophie F
+PY  - 2024
+T2  - Bioinspiration & Biomimetics
+VL  - 19
+IS  - 3
+SP  - 031001
+DO  - 10.1088/1748-3190/ad3263
+UR  - https://doi.org/10.1088/1748-3190/ad3263
+LA  - en
+KW  - 仿生与机构
+KW  - 起降与栖息
+KW  - 期刊论文
+KW  - 优先读
+KW  - 综述与导读
+N1  - 适合扑翼腿设计前阅读，比较不同仿生飞行器的起飞和降落方案及性能指标。
+ER  - 
+
+TY  - JOUR
+TI  - A Review of Bio-Inspired Perching Mechanisms for Flapping-Wing Robots
+AU  - Speciale, Costanza
+AU  - Milana, Silvia
+AU  - Carcaterra, Antonio
+AU  - Concilio, Antonio
+PY  - 2025
+T2  - Biomimetics
+VL  - 10
+IS  - 10
+SP  - 666
+DO  - 10.3390/biomimetics10100666
+UR  - https://doi.org/10.3390/biomimetics10100666
+LA  - en
+KW  - 仿生与机构
+KW  - 起降与栖息
+KW  - 期刊论文
+KW  - 综述与导读
+KW  - 2025–2026
+N1  - 按栖息机构查找扑翼机器人的抓握和吸能方案，关注附加质量。
+ER  - 
+
+TY  - JOUR
+TI  - Bird-inspired dynamic grasping and perching in arboreal environments
+AU  - Roderick, W. R. T.
+AU  - Cutkosky, M. R.
+AU  - Lentink, D.
+PY  - 2021
+T2  - Science Robotics
+VL  - 6
+IS  - 61
+SP  - eabj7562
+DO  - 10.1126/scirobotics.abj7562
+UR  - https://doi.org/10.1126/scirobotics.abj7562
+LA  - en
+KW  - 仿生与机构
+KW  - 起降与栖息
+KW  - 期刊论文
+N1  - 从鸟爪的触地联动和锁止入手，看如何在短时间内完成抓枝与稳定。
+ER  - 
+
+TY  - JOUR
+TI  - How ornithopters can perch autonomously on a branch
+AU  - Zufferey, Raphael
+AU  - Tormo-Barbero, Jesus
+AU  - Feliu-Talegón, Daniel
+AU  - Nekoo, Saeed Rafee
+AU  - Acosta, José Ángel
+AU  - Ollero, Anibal
+PY  - 2022
+T2  - Nature Communications
+VL  - 13
+IS  - 1
+SP  - 7713
+DO  - 10.1038/s41467-022-35356-5
+UR  - https://doi.org/10.1038/s41467-022-35356-5
+LA  - en
+KW  - 仿生与机构
+KW  - 起降与栖息
+KW  - 期刊论文
+N1  - 重点看扑翼机接近树枝时的速度、抓取时机和被动锁紧机构。
+ER  - 
+
+TY  - JOUR
+TI  - Sticking the landing: Insect-inspired strategies for safely landing flapping-wing aerial microrobots
+AU  - Hyun, Nak-seung P.
+AU  - Chan, Christian M.
+AU  - Hernandez, Alyssa M.
+AU  - Wood, Robert J.
+PY  - 2025
+T2  - Science Robotics
+VL  - 10
+IS  - 101
+SP  - eadq3059
+DO  - 10.1126/scirobotics.adq3059
+UR  - https://doi.org/10.1126/scirobotics.adq3059
+LA  - en
+KW  - 仿生与机构
+KW  - 起降与栖息
+KW  - 期刊论文
+KW  - 2025–2026
+N1  - 分析昆虫尺度扑翼机器人的安全着陆，关注冲击与倾覆。
+ER  - 
+
+TY  - JOUR
+TI  - Crash-perching on vertical poles with a hugging-wing robot
+AU  - Askari, Mohammad
+AU  - Benciolini, Michele
+AU  - Phan, Hoang-Vu
+AU  - Stewart, William
+AU  - Ijspeert, Auke J.
+AU  - Floreano, Dario
+PY  - 2024
+T2  - Communications Engineering
+VL  - 3
+IS  - 1
+SP  - 98
+DO  - 10.1038/s44172-024-00241-0
+UR  - https://doi.org/10.1038/s44172-024-00241-0
+LA  - en
+KW  - 仿生与机构
+KW  - 起降与栖息
+KW  - 期刊论文
+N1  - 用可包覆目标的机翼完成撞击栖息，适合研究机翼的多功能复用。
+ER  - 
+
+TY  - JOUR
+TI  - A wing-assisted running robot and implications for avian flight evolution
+AU  - Peterson, K
+AU  - Birkmeyer, P
+AU  - Dudley, R
+AU  - Fearing, R S
+PY  - 2011
+T2  - Bioinspiration & Biomimetics
+VL  - 6
+IS  - 4
+SP  - 046008
+DO  - 10.1088/1748-3182/6/4/046008
+UR  - https://doi.org/10.1088/1748-3182/6/4/046008
+LA  - en
+KW  - 仿生与机构
+KW  - 起降与栖息
+KW  - 陆空与跳飞
+KW  - 期刊论文
+N1  - 看扑翼如何辅助地面奔跑，适合从翼腿协同角度研究陆空过渡。
+ER  - 
+
+TY  - JOUR
+TI  - Flapping-wing robot achieves bird-style self-takeoff by adopting reconfigurable mechanisms
+AU  - Chen, Ang
+AU  - Song, Bifeng
+AU  - Liu, Kang
+AU  - Wang, Zhihe
+AU  - Xue, Dong
+AU  - Qi, Hongduo
+PY  - 2025
+T2  - Science Advances
+VL  - 11
+IS  - 36
+SP  - eadx0465
+DO  - 10.1126/sciadv.adx0465
+UR  - https://doi.org/10.1126/sciadv.adx0465
+LA  - en
+KW  - 仿生与机构
+KW  - 起降与栖息
+KW  - 陆空与跳飞
+KW  - 变形与可重构机构
+KW  - 期刊论文
+KW  - 优先读
+KW  - 2025–2026
+N1  - 把起飞动作拆成机构重构、腿部蹬伸和扑翼配合，适合直接对照原型设计。
+ER  - 
+
+TY  - JOUR
+TI  - Large-sized ornithopters achieve continuous flight through jump-assisted takeoff
+AU  - Li, Xinde
+AU  - Zhang, Zeyu
+AU  - Dunkin, Fir
+AU  - Li, Heqing
+AU  - Xu, Junsheng
+AU  - Liu, Jijun
+PY  - 2026
+T2  - npj Robotics
+VL  - 4
+IS  - 1
+SP  - 4
+DO  - 10.1038/s44182-025-00067-8
+UR  - https://doi.org/10.1038/s44182-025-00067-8
+LA  - en
+KW  - 仿生与机构
+KW  - 起降与栖息
+KW  - 陆空与跳飞
+KW  - 期刊论文
+KW  - 2025–2026
+KW  - 2026
+N1  - 聚焦大尺寸扑翼机的起跳辅助和后续持续飞行，关注起飞速度的获得方式。
+ER  - 
+
+TY  - JOUR
+TI  - Birdlike Takeoff Strategies Enabled by Flapping–Pitch Effect in a Meter-Scale Flapping-Wing Robot
+AU  - Wang, Haoyu
+AU  - Zhong, Siping
+AU  - Shi, Yihang
+AU  - Gong, Zhenkun
+AU  - Jiang, Jizhou
+AU  - Wei, Zihao
+AU  - Pan, Erzhen
+AU  - Yu, Junzhi
+AU  - Xu, Wenfu
+PY  - 2026
+T2  - Cyborg and Bionic Systems
+VL  - 7
+SP  - 0714
+DO  - 10.34133/cbsystems.0714
+UR  - https://doi.org/10.34133/cbsystems.0714
+LA  - en
+KW  - 仿生与机构
+KW  - 起降与栖息
+KW  - 陆空与跳飞
+KW  - 期刊论文
+KW  - 2025–2026
+KW  - 2026
+N1  - 关注米级扑翼机器人的扑动与俯仰协同，分析鸟式起飞的姿态需求。
+ER  - 
+
+TY  - JOUR
+TI  - Design, fabrication and control of soft robots
+AU  - Rus, Daniela
+AU  - Tolley, Michael T.
+PY  - 2015
+T2  - Nature
+VL  - 521
+IS  - 7553
+SP  - 467
+EP  - 475
+DO  - 10.1038/nature14543
+UR  - https://doi.org/10.1038/nature14543
+LA  - en
+KW  - 仿生与机构
+KW  - 仿生软体与驱动
+KW  - 期刊论文
+KW  - 优先读
+KW  - 综述与导读
+KW  - Crossref 被引≥500
+N1  - 软体机器人经典综述，按材料、制造、驱动和控制建立技术框架。
+ER  - 
+
+TY  - JOUR
+TI  - A concise guide to modelling the physics of embodied intelligence in soft robotics
+AU  - Mengaldo, Gianmarco
+AU  - Renda, Federico
+AU  - Brunton, Steven L.
+AU  - Bächer, Moritz
+AU  - Calisti, Marcello
+AU  - Duriez, Christian
+AU  - Chirikjian, Gregory S.
+AU  - Laschi, Cecilia
+PY  - 2022
+T2  - Nature Reviews Physics
+VL  - 4
+IS  - 9
+SP  - 595
+EP  - 610
+DO  - 10.1038/s42254-022-00481-z
+UR  - https://doi.org/10.1038/s42254-022-00481-z
+LA  - en
+KW  - 仿生与机构
+KW  - 仿生软体与驱动
+KW  - 期刊论文
+KW  - 综述与导读
+N1  - 从物理建模角度理解身体的柔顺性如何参与控制和计算。
+ER  - 
+
+TY  - JOUR
+TI  - Bioinspired underwater soft robots: from biology to robotics and back
+AU  - Li, Lei
+AU  - Qin, Boyang
+AU  - Gao, Wenzhuo
+AU  - Li, Yanyu
+AU  - Zhang, Yiyuan
+AU  - Wang, Bo
+AU  - Kong, Shihan
+AU  - Wang, Jian
+AU  - He, Dekui
+AU  - Yu, Junzhi
+PY  - 2026
+T2  - npj Robotics
+VL  - 4
+IS  - 1
+SP  - 25
+DO  - 10.1038/s44182-026-00088-x
+UR  - https://doi.org/10.1038/s44182-026-00088-x
+LA  - en
+KW  - 仿生与机构
+KW  - 仿生软体与驱动
+KW  - 期刊论文
+KW  - 综述与导读
+KW  - 2025–2026
+KW  - 2026
+N1  - 从水生生物到水下软体机器人，适合了解推进结构和柔性身体的关系。
+ER  - 
+
+TY  - JOUR
+TI  - An integrated design and fabrication strategy for entirely soft, autonomous robots
+AU  - Wehner, Michael
+AU  - Truby, Ryan L.
+AU  - Fitzgerald, Daniel J.
+AU  - Mosadegh, Bobak
+AU  - Whitesides, George M.
+AU  - Lewis, Jennifer A.
+AU  - Wood, Robert J.
+PY  - 2016
+T2  - Nature
+VL  - 536
+IS  - 7617
+SP  - 451
+EP  - 455
+DO  - 10.1038/nature19100
+UR  - https://doi.org/10.1038/nature19100
+LA  - en
+KW  - 仿生与机构
+KW  - 仿生软体与驱动
+KW  - 期刊论文
+KW  - Crossref 被引≥500
+N1  - Octobot
+ER  - 
+
+TY  - JOUR
+TI  - A soft robot that navigates its environment through growth
+AU  - Hawkes, Elliot W.
+AU  - Blumenschein, Laura H.
+AU  - Greer, Joseph D.
+AU  - Okamura, Allison M.
+PY  - 2017
+T2  - Science Robotics
+VL  - 2
+IS  - 8
+SP  - eaan3028
+DO  - 10.1126/scirobotics.aan3028
+UR  - https://doi.org/10.1126/scirobotics.aan3028
+LA  - en
+KW  - 仿生与机构
+KW  - 仿生软体与驱动
+KW  - 期刊论文
+KW  - Crossref 被引≥500
+N1  - 通过末端生长穿越受限空间，适合研究形态变化如何替代传统移动机构。
+ER  - 
+
+TY  - JOUR
+TI  - Exploration of underwater life with an acoustically controlled soft robotic fish
+AU  - Katzschmann, Robert K.
+AU  - DelPreto, Joseph
+AU  - MacCurdy, Robert
+AU  - Rus, Daniela
+PY  - 2018
+T2  - Science Robotics
+VL  - 3
+IS  - 16
+SP  - eaar3449
+DO  - 10.1126/scirobotics.aar3449
+UR  - https://doi.org/10.1126/scirobotics.aar3449
+LA  - en
+KW  - 仿生与机构
+KW  - 仿生软体与驱动
+KW  - 期刊论文
+KW  - Crossref 被引≥500
+N1  - 从软体机器鱼的水下实测看尾鳍驱动、浮力调节与控制集成。
+ER  - 
+
+TY  - JOUR
+TI  - Self-powered soft robot in the Mariana Trench
+AU  - Li, Guorui
+AU  - Chen, Xiangping
+AU  - Zhou, Fanghao
+AU  - Liang, Yiming
+AU  - Xiao, Youhua
+AU  - Cao, Xunuo
+AU  - Zhang, Zhen
+AU  - Zhang, Mingqi
+AU  - Wu, Baosheng
+AU  - Yin, Shunyu
+AU  - Xu, Yi
+AU  - Fan, Hongbo
+AU  - Chen, Zheng
+AU  - Song, Wei
+AU  - Yang, Wenjing
+AU  - Pan, Binbin
+AU  - Hou, Jiaoyi
+AU  - Zou, Weifeng
+AU  - He, Shunping
+AU  - Yang, Xuxu
+AU  - Mao, Guoyong
+AU  - Jia, Zheng
+AU  - Zhou, Haofei
+AU  - Li, Tiefeng
+AU  - Qu, Shaoxing
+AU  - Xu, Zhongbin
+AU  - Huang, Zhilong
+AU  - Luo, Yingwu
+AU  - Xie, Tao
+AU  - Gu, Jason
+AU  - Zhu, Shiqiang
+AU  - Yang, Wei
+PY  - 2021
+T2  - Nature
+VL  - 591
+IS  - 7848
+SP  - 66
+EP  - 71
+DO  - 10.1038/s41586-020-03153-z
+UR  - https://doi.org/10.1038/s41586-020-03153-z
+LA  - en
+KW  - 仿生与机构
+KW  - 仿生软体与驱动
+KW  - 期刊论文
+KW  - Crossref 被引≥500
+N1  - 从深海压力环境入手，看软体布局和电子器件封装如何共同提高耐压性。
+ER  - 
+
+TY  - JOUR
+TI  - Electrohydraulic musculoskeletal robotic leg for agile, adaptive, yet energy-efficient locomotion
+AU  - Buchner, Thomas J. K.
+AU  - Fukushima, Toshihiko
+AU  - Kazemipour, Amirhossein
+AU  - Gravert, Stephan-Daniel
+AU  - Prairie, Manon
+AU  - Romanescu, Pascal
+AU  - Arm, Philip
+AU  - Zhang, Yu
+AU  - Wang, Xingrui
+AU  - Zhang, Steven L.
+AU  - Walter, Johannes
+AU  - Keplinger, Christoph
+AU  - Katzschmann, Robert K.
+PY  - 2024
+T2  - Nature Communications
+VL  - 15
+IS  - 1
+SP  - 7634
+DO  - 10.1038/s41467-024-51568-3
+UR  - https://doi.org/10.1038/s41467-024-51568-3
+LA  - en
+KW  - 仿生与机构
+KW  - 仿生软体与驱动
+KW  - 期刊论文
+N1  - 电液人工肌肉驱动的骨骼腿，重点看顺应地形的能力和能耗测量方法。
+ER  - 
+
+TY  - JOUR
+TI  - Muscle-inspired elasto-electromagnetic mechanism in autonomous insect robots
+AU  - Xu, Changyu
+AU  - Cao, Yajun
+AU  - Zhao, Jingyang
+AU  - Cao, Yujia
+AU  - Huang, Yi
+AU  - Lin, Yangyi
+AU  - Wang, Dong
+AU  - Zhang, Zhuang
+AU  - Jiang, Hanqing
+PY  - 2025
+T2  - Nature Communications
+VL  - 16
+IS  - 1
+SP  - 6813
+DO  - 10.1038/s41467-025-62182-2
+UR  - https://doi.org/10.1038/s41467-025-62182-2
+LA  - en
+KW  - 仿生与机构
+KW  - 仿生软体与驱动
+KW  - 期刊论文
+KW  - 2025–2026
+N1  - 看肌肉启发的弹性电磁机构如何在小尺度下实现自主运动。
+ER  - 
+
+TY  - JOUR
+TI  - Locomotion for Insect‐Scale Robots With Bionic Strategies: A Review
+AU  - Zou, Wenjing
+AU  - Ma, Erqi
+AU  - Chen, Haolin
+AU  - Lin, Feng
+AU  - Xiao, Ziting
+AU  - Zhang, Zezhan
+AU  - Jiang, Jing
+AU  - Niu, Yi
+AU  - Yu, Peifeng
+AU  - Wang, Chao
+PY  - 2025
+T2  - Journal of Field Robotics
+VL  - 42
+IS  - 5
+SP  - 1586
+EP  - 1616
+DO  - 10.1002/rob.22427
+UR  - https://doi.org/10.1002/rob.22427
+LA  - en
+KW  - 仿生与机构
+KW  - 仿生地面运动
+KW  - 期刊论文
+KW  - 综述与导读
+KW  - 2025–2026
+N1  - 从仿生策略分类昆虫尺度机器人的运动机构，适合对比驱动和传动选型。
+ER  - 
+
+TY  - JOUR
+TI  - A Terradynamics of Legged Locomotion on Granular Media
+AU  - Li, Chen
+AU  - Zhang, Tingnan
+AU  - Goldman, Daniel I.
+PY  - 2013
+T2  - Science
+VL  - 339
+IS  - 6126
+SP  - 1408
+EP  - 1412
+DO  - 10.1126/science.1229163
+UR  - https://doi.org/10.1126/science.1229163
+LA  - en
+KW  - 仿生与机构
+KW  - 仿生地面运动
+KW  - 多足机构与步态
+KW  - 期刊论文
+N1  - 用颗粒介质中的升力和阻力分析足形与入土角度，适合研究沙地行走。
+ER  - 
+
+TY  - JOUR
+TI  - Cockroaches traverse crevices, crawl rapidly in confined spaces, and inspire a soft, legged robot
+AU  - Jayaram, Kaushik
+AU  - Full, Robert J.
+PY  - 2016
+T2  - Proceedings of the National Academy of Sciences
+VL  - 113
+IS  - 8
+DO  - 10.1073/pnas.1514591113
+UR  - https://doi.org/10.1073/pnas.1514591113
+LA  - en
+KW  - 仿生与机构
+KW  - 仿生地面运动
+KW  - 期刊论文
+N1  - 从蟑螂身体压缩与狭缝穿行提炼可变高度足式机构的设计原则。
+ER  - 
+
+TY  - JOUR
+TI  - From nature to robots: a comprehensive survey on lizard-inspired robotics for ground and space exploration
+AU  - Das, Gargi
+AU  - Vera, Alhim
+AU  - Choi, Daegyun
+AU  - Chhabra, Anirudh
+AU  - Kim, Donghoon
+AU  - Jayne, Bruce
+PY  - 2026
+T2  - Bioinspiration & Biomimetics
+VL  - 21
+IS  - 2
+SP  - 021001
+DO  - 10.1088/1748-3190/ae2b18
+UR  - https://doi.org/10.1088/1748-3190/ae2b18
+LA  - en
+KW  - 仿生与机构
+KW  - 仿生地面运动
+KW  - 期刊论文
+KW  - 综述与导读
+KW  - 2025–2026
+KW  - 2026
+N1  - 对照蜥蜴的躯干、四肢与尾部功能，梳理仿生地面运动的应用。
+ER  - 
+
+TY  - JOUR
+TI  - Insect-inspired hexapod robot with magnetically coupled compliant and modular drive system
+AU  - Romano, Donato
+AU  - Manduca, Gianluca
+PY  - 2026
+T2  - npj Robotics
+VL  - 4
+IS  - 1
+SP  - 54
+DO  - 10.1038/s44182-026-00106-y
+UR  - https://doi.org/10.1038/s44182-026-00106-y
+LA  - en
+KW  - 仿生与机构
+KW  - 仿生地面运动
+KW  - 多足机构与步态
+KW  - 期刊论文
+KW  - 2025–2026
+KW  - 2026
+N1  - 研究磁耦合柔顺模块如何驱动六足机器人，关注模块拆分与传动柔性。
+ER  - 
+
+TY  - JOUR
+TI  - Bio-inspired functional recursion enables multi-mode locomotion in a 140-mg morphing microrobot
+AU  - Wang, Yunfei
+AU  - Wang, Zhonglai
+AU  - Wang, Zequn
+AU  - Wu, Yichuan
+AU  - Lu, Shan
+AU  - Zhang, Wei
+AU  - Guan, Yi
+AU  - Zhi, Pengpeng
+AU  - Geng, Zhibo
+AU  - Xu, Huanwei
+AU  - Zhang, Junfu
+AU  - Fu, Yaoming
+PY  - 2026
+T2  - Microsystems & Nanoengineering
+VL  - 12
+IS  - 1
+SP  - 324
+DO  - 10.1038/s41378-026-01449-0
+UR  - https://doi.org/10.1038/s41378-026-01449-0
+LA  - en
+KW  - 仿生与机构
+KW  - 仿生地面运动
+KW  - 期刊论文
+KW  - 2025–2026
+KW  - 2026
+N1  - 关注一个微型变形机构如何复用结构实现多种运动，适合与折纸机构对照。
+ER  - 
+
+TY  - JOUR
+TI  - Energy-efficacy comparisons and multibody dynamics analyses of legged robots with different closed-loop mechanisms
+AU  - Komoda, Kazuma
+AU  - Wagatsuma, Hiroaki
+PY  - 2017
+T2  - Multibody System Dynamics
+VL  - 40
+IS  - 2
+SP  - 123
+EP  - 153
+DO  - 10.1007/s11044-016-9532-9
+UR  - https://doi.org/10.1007/s11044-016-9532-9
+LA  - en
+KW  - 仿生与机构
+KW  - 闭链与连杆腿
+KW  - 期刊论文
+KW  - 优先读
+N1  - 横向比较 Chebyshev、Jansen 和 Klann 三种机构，说明相似的足端轨迹如何对应不同的加速度、力矩和能耗。
+ER  - 
+
+TY  - JOUR
+TI  - Optimization of Watt's Six-Bar Linkage to Generate Straight and Parallel Leg Motion
+AU  - Mehdigholi, Hamid
+AU  - Akbarnejad, Saeed
+PY  - 2012
+T2  - International Journal of Advanced Robotic Systems
+VL  - 9
+IS  - 1
+SP  - 22
+DO  - 10.5772/50917
+UR  - https://doi.org/10.5772/50917
+LA  - en
+KW  - 仿生与机构
+KW  - 闭链与连杆腿
+KW  - 期刊论文
+N1  - 研究如何优化 Watt 六杆机构的几何尺寸，使支撑期足部运动接近直线并保持姿态。
+ER  - 
+
+TY  - JOUR
+TI  - On a Jansen leg with multiple gait patterns for reconfigurable walking platforms
+AU  - Nansai, Shunsuke
+AU  - Rojas, Nicolas
+AU  - Elara, Mohan Rajesh
+AU  - Sosa, Ricardo
+AU  - Iwase, Masami
+PY  - 2015
+T2  - Advances in Mechanical Engineering
+VL  - 7
+IS  - 3
+DO  - 10.1177/1687814015573824
+UR  - https://doi.org/10.1177/1687814015573824
+LA  - en
+KW  - 仿生与机构
+KW  - 闭链与连杆腿
+KW  - 期刊论文
+N1  - 从经典 Jansen 连杆腿入手，考察改变机构参数如何生成不同步态。
+ER  - 
+
+TY  - JOUR
+TI  - Synthesizing reconfigurable foot traces using a Klann mechanism
+AU  - Sheba, Jaichandar Kulandaidaasan
+AU  - Elara, Mohan Rajesh
+AU  - Martínez-García, Edgar
+AU  - Tan-Phuc, Le
+PY  - 2017
+T2  - Robotica
+VL  - 35
+IS  - 1
+SP  - 189
+EP  - 205
+DO  - 10.1017/S0263574715000089
+UR  - https://doi.org/10.1017/S0263574715000089
+LA  - en
+KW  - 仿生与机构
+KW  - 闭链与连杆腿
+KW  - 期刊论文
+N1  - 介绍 Klann 腿的可重构足端轨迹综合，可与 Jansen 方案对读。
+ER  - 
+
+TY  - JOUR
+TI  - Trajectory Generation and Stability Analysis for Reconfigurable Klann Mechanism Based Walking Robot
+AU  - Kulandaidaasan Sheba, Jaichandar
+AU  - Elara, Mohan
+AU  - Martínez-García, Edgar
+AU  - Tan-Phuc, Le
+PY  - 2016
+T2  - Robotics
+VL  - 5
+IS  - 3
+SP  - 13
+DO  - 10.3390/robotics5030013
+UR  - https://doi.org/10.3390/robotics5030013
+LA  - en
+KW  - 仿生与机构
+KW  - 闭链与连杆腿
+KW  - 期刊论文
+N1  - 从单腿轨迹生成延伸到多腿协同，分析步态变化对整机稳定性的影响。
+ER  - 
+
+TY  - JOUR
+TI  - 一种新型可调整闭链多足机器人的设计与分析
+AU  - 王森
+AU  - 姚燕安
+AU  - 武建昫
+PY  - 2020
+T2  - 机械工程学报
+VL  - 56
+IS  - 19
+SP  - 191
+EP  - 199
+DO  - 10.3901/JME.2020.19.191
+UR  - https://qikan.cmes.org/jxgcxb/CN/10.3901/JME.2020.19.191
+LA  - zh-CN
+KW  - 仿生与机构
+KW  - 闭链与连杆腿
+KW  - 期刊论文
+KW  - 中文
+N1  - 调整 Klann 机构的机架铰链位置，改变步高、步距和切地角度，并在八足样机上验证。
+ER  - 
+
+TY  - JOUR
+TI  - 一种平面闭链腿式机构的尺度参数优化设计
+AU  - 王仙业
+AU  - 刘海涛
+AU  - 黄田
+PY  - 2022
+T2  - 中国机械工程
+VL  - 33
+IS  - 11
+SP  - 1261
+EP  - 1268
+DO  - 10.3969/j.issn.1004-132X.2022.11.001
+UR  - https://www.cmemo.org.cn/CN/10.3969/j.issn.1004-132X.2022.11.001
+LA  - zh-CN
+KW  - 仿生与机构
+KW  - 闭链与连杆腿
+KW  - 期刊论文
+KW  - 中文
+N1  - 以 Jansen 足端轨迹为目标，通过极限位置约束缩减设计变量，适合练习尺度综合。
+ER  - 
+
+TY  - JOUR
+TI  - Design and analysis of an adjustable Stephenson-III closed-chain leg mechanism and its application in multi-legged robot
+AU  - Zhou, Hai-Bo
+AU  - Yue, Xu
+AU  - Deng, Yu-Xin
+AU  - Qin, Zhi-Chang
+PY  - 2023
+T2  - Proceedings of the Institution of Mechanical Engineers, Part C: Journal of Mechanical Engineering Science
+VL  - 237
+IS  - 19
+SP  - 4529
+EP  - 4545
+DO  - 10.1177/09544062231152182
+UR  - https://doi.org/10.1177/09544062231152182
+LA  - en
+KW  - 仿生与机构
+KW  - 闭链与连杆腿
+KW  - 期刊论文
+N1  - 考察调节机架杆位置如何扩展 Stephenson-III 六杆腿的足端轨迹范围。
+ER  - 
+
+TY  - JOUR
+TI  - Improving Terrain Adaptability and Compliance in Closed-Chain Leg: Design, Control, and Testing
+AU  - Han, Chengleng
+AU  - Xu, Lin
+AU  - Abdelkareem, Mohamed A. A.
+AU  - Mi, Jia
+PY  - 2025
+T2  - Journal of Mechanisms and Robotics
+VL  - 17
+IS  - 2
+SP  - 021006
+DO  - 10.1115/1.4065891
+UR  - https://doi.org/10.1115/1.4065891
+LA  - en
+KW  - 仿生与机构
+KW  - 闭链与连杆腿
+KW  - 期刊论文
+KW  - 2025–2026
+N1  - 讨论闭链腿的地形适应性和柔顺性，连接机构设计、控制与样机测试。
+ER  - 
+
+TY  - JOUR
+TI  - A steerable robot walker driven by two actuators
+AU  - Li, Jiaji
+AU  - Liu, Chenhao
+AU  - Nguyen, Ken
+AU  - McCarthy, J. Michael
+PY  - 2024
+T2  - Robotica
+VL  - 42
+IS  - 12
+SP  - 4019
+EP  - 4035
+DO  - 10.1017/S0263574723001558
+UR  - https://doi.org/10.1017/S0263574723001558
+LA  - en
+KW  - 仿生与机构
+KW  - 闭链与连杆腿
+KW  - 期刊论文
+N1  - 阅读六杆腿近直线平移的综合方法及左右独立驱动的四足转向设计。
+ER  - 
+
+TY  - JOUR
+TI  - 一体化重构闭链腿机构的设计与越障性能分析
+AU  - 赵顺卿
+AU  - 翁铭泽
+AU  - 武建昫
+AU  - 姚燕安
+PY  - 2025
+T2  - 中国机械工程
+VL  - 36
+IS  - 1
+SP  - 47
+EP  - 58
+DO  - 10.3969/j.issn.1004-132X.2025.01.005
+UR  - https://www.cmemo.org.cn/CN/Y2025/V36/I01/47
+LA  - zh-CN
+KW  - 仿生与机构
+KW  - 闭链与连杆腿
+KW  - 变形与可重构机构
+KW  - 期刊论文
+KW  - 优先读
+KW  - 2025–2026
+KW  - 中文
+N1  - 通过间歇机构耦合行走与重构动力，分析 Watt 型闭链腿的杆件调节和跨越策略。
+ER  - 
+
+TY  - JOUR
+TI  - Kinematic design and analysis of a novel overconstraint walking mechanism
+AU  - Selvi, Ozgun
+AU  - Cindioglu, Cagri
+AU  - Ider, Sitki Kemal
+AU  - Ceccarelli, Marco
+PY  - 2025
+T2  - Robotica
+VL  - 43
+IS  - 4
+SP  - 1222
+EP  - 1242
+DO  - 10.1017/S0263574725000177
+UR  - https://doi.org/10.1017/S0263574725000177
+LA  - en
+KW  - 仿生与机构
+KW  - 闭链与连杆腿
+KW  - 期刊论文
+KW  - 2025–2026
+N1  - 将单自由度步行机构从平面拓展到空间，重点看过约束结构及运动学分析。
+ER  - 
+
+TY  - JOUR
+TI  - Research on high-smooth walking and adaptive obstacle-crossing of closed-chain multi-legged robot
+AU  - Yang, Hui
+AU  - Zhou, Junzhuo
+AU  - Wu, Jianxu
+AU  - Yao, Yan-an
+PY  - 2025
+T2  - Mechanism and Machine Theory
+VL  - 214
+SP  - 106123
+DO  - 10.1016/j.mechmachtheory.2025.106123
+UR  - https://doi.org/10.1016/j.mechmachtheory.2025.106123
+LA  - en
+KW  - 仿生与机构
+KW  - 闭链与连杆腿
+KW  - 期刊论文
+KW  - 2025–2026
+N1  - 用单驱动七杆九副闭链腿兼顾机身平稳性和越障能力。
+ER  - 
+
+TY  - JOUR
+TI  - Deep reinforcement learning-based design of closed-chain legged mechanism
+AU  - Li, Haibo
+AU  - Qin, Jianjun
+AU  - Xie, Zijian
+AU  - Wang, Luyang
+AU  - Li, Guotong
+PY  - 2026
+T2  - Engineering Applications of Artificial Intelligence
+VL  - 167
+SP  - 113859
+DO  - 10.1016/j.engappai.2026.113859
+UR  - https://doi.org/10.1016/j.engappai.2026.113859
+LA  - en
+KW  - 仿生与机构
+KW  - 闭链与连杆腿
+KW  - 期刊论文
+KW  - 2025–2026
+KW  - 2026
+N1  - 研究如何用强化学习优化连杆机构设计，兼顾速度、机身波动和能耗。
+ER  - 
+
+TY  - JOUR
+TI  - 基于深度强化学习的主从式足端闭链多足机器人设计
+AU  - 李国通
+AU  - 谢子健
+AU  - 秦建军
+AU  - 王陆旸
+AU  - 江磊
+AU  - 李海波
+AU  - 汪子栋
+PY  - 2026
+T2  - 应用基础与工程科学学报
+VL  - 34
+IS  - 2
+SP  - 349
+EP  - 360
+DO  - 10.16058/j.issn.1005-0930.2026.02.005
+UR  - https://www.geores.com.cn/yyjcygckxxb/CN/10.16058/j.issn.1005-0930.2026.02.005
+LA  - zh-CN
+KW  - 仿生与机构
+KW  - 闭链与连杆腿
+KW  - 期刊论文
+KW  - 2025–2026
+KW  - 2026
+KW  - 中文
+N1  - 把主从式足端与深度强化学习尺度综合结合起来，区分仿真减振结果和实机爬坡、越障验证。
+ER  - 
+
+TY  - JOUR
+TI  - Integrative Reconfiguration Design and Analysis of a Novel Closed-chain Multi-legged Robot
+AU  - Wu, Jianxu
+AU  - Wang, Tianhao
+AU  - Zeng, Liang
+AU  - Du, Yu
+AU  - Zhang, Ying
+AU  - Yao, Yan-an
+PY  - 2026
+T2  - Chinese Journal of Mechanical Engineering
+SP  - 100311
+DO  - 10.1016/j.cjme.2026.100311
+UR  - https://doi.org/10.1016/j.cjme.2026.100311
+LA  - en
+KW  - 仿生与机构
+KW  - 闭链与连杆腿
+KW  - 变形与可重构机构
+KW  - 期刊论文
+KW  - 2025–2026
+KW  - 2026
+N1  - 从肌肉协同受到启发，研究怎样在闭链多足平台中统一设计重构机构和行走机构。
+ER  - 
+
+TY  - JOUR
+TI  - Type synthesis of a class of novel 3-DOF single-loop parallel leg mechanisms for walking robots
+AU  - Li, Luquan
+AU  - Fang, Yuefa
+AU  - Guo, Sheng
+AU  - Qu, Haibo
+AU  - Wang, Lin
+PY  - 2020
+T2  - Mechanism and Machine Theory
+VL  - 145
+SP  - 103695
+DO  - 10.1016/j.mechmachtheory.2019.103695
+UR  - https://doi.org/10.1016/j.mechmachtheory.2019.103695
+LA  - en
+KW  - 仿生与机构
+KW  - 并联腿与驱动
+KW  - 期刊论文
+N1  - 从自由度与运动约束入手，学习如何构造三自由度单环并联腿。
+ER  - 
+
+TY  - JOUR
+TI  - Type synthesis of a family of novel parallel leg mechanisms driven by a 3-DOF drive system
+AU  - Li, Luquan
+AU  - Fang, Yuefa
+AU  - Yao, Jiaqiang
+AU  - Wang, Lin
+PY  - 2022
+T2  - Mechanism and Machine Theory
+VL  - 167
+SP  - 104572
+DO  - 10.1016/j.mechmachtheory.2021.104572
+UR  - https://doi.org/10.1016/j.mechmachtheory.2021.104572
+LA  - en
+KW  - 仿生与机构
+KW  - 并联腿与驱动
+KW  - 期刊论文
+N1  - 从驱动系统反推并联腿构型，可与单环并联腿综合方法比较。
+ER  - 
+
+TY  - JOUR
+TI  - Stability and Gait Planning of 3-UPU Hexapod Walking Robot
+AU  - Li, Ruiqin
+AU  - Meng, Hongwei
+AU  - Bai, Shaoping
+AU  - Yao, Yinyin
+AU  - Zhang, Jianwei
+PY  - 2018
+T2  - Robotics
+VL  - 7
+IS  - 3
+SP  - 48
+DO  - 10.3390/robotics7030048
+UR  - https://doi.org/10.3390/robotics7030048
+LA  - en
+KW  - 仿生与机构
+KW  - 并联腿与驱动
+KW  - 期刊论文
+N1  - 分析以 3-UPU 并联支链作为单腿的六足机器人如何规划稳定步态。
+ER  - 
+
+TY  - JOUR
+TI  - Towards dynamic trot gait locomotion: Design, control, and experiments with Cheetah-cub, a compliant quadruped robot
+AU  - Spröwitz, Alexander
+AU  - Tuleu, Alexandre
+AU  - Vespignani, Massimo
+AU  - Ajallooeian, Mostafa
+AU  - Badri, Emilie
+AU  - Ijspeert, Auke Jan
+PY  - 2013
+T2  - The International Journal of Robotics Research
+VL  - 32
+IS  - 8
+SP  - 932
+EP  - 950
+DO  - 10.1177/0278364913489205
+UR  - https://doi.org/10.1177/0278364913489205
+LA  - en
+KW  - 仿生与机构
+KW  - 并联腿与驱动
+KW  - 期刊论文
+N1  - 展示仿生弹性腿、被动顺应与小跑控制之间的配合。
+ER  - 
+
+TY  - JOUR
+TI  - Oncilla Robot: A Versatile Open-Source Quadruped Research Robot With Compliant Pantograph Legs
+AU  - Spröwitz, Alexander T.
+AU  - Tuleu, Alexandre
+AU  - Ajallooeian, Mostafa
+AU  - Vespignani, Massimo
+AU  - Möckel, Rico
+AU  - Eckert, Peter
+AU  - D'Haene, Michiel
+AU  - Degrave, Jonas
+AU  - Nordmann, Arne
+AU  - Schrauwen, Benjamin
+AU  - Steil, Jochen
+AU  - Ijspeert, Auke Jan
+PY  - 2018
+T2  - Frontiers in Robotics and AI
+VL  - 5
+SP  - 67
+DO  - 10.3389/frobt.2018.00067
+UR  - https://doi.org/10.3389/frobt.2018.00067
+LA  - en
+KW  - 仿生与机构
+KW  - 并联腿与驱动
+KW  - 期刊论文
+N1  - 通过开源样机分析柔顺缩放仪式连杆腿的布局和实现。 另见 https://arxiv.org/abs/1803.06259
+ER  - 
+
+TY  - JOUR
+TI  - Design Principles for Energy-Efficient Legged Locomotion and Implementation on the MIT Cheetah Robot
+AU  - Seok, Sangok
+AU  - Wang, Albert
+AU  - Chuah, Meng Yee
+AU  - Hyun, Dong Jin
+AU  - Lee, Jongwoo
+AU  - Otten, David M.
+AU  - Lang, Jeffrey H.
+AU  - Kim, Sangbae
+PY  - 2015
+T2  - IEEE/ASME Transactions on Mechatronics
+VL  - 20
+IS  - 3
+SP  - 1117
+EP  - 1129
+DO  - 10.1109/TMECH.2014.2339013
+UR  - https://doi.org/10.1109/TMECH.2014.2339013
+LA  - en
+KW  - 仿生与机构
+KW  - 并联腿与驱动
+KW  - 期刊论文
+KW  - 优先读
+KW  - Crossref 被引≥500
+N1  - 从能量损耗、传动和腿部质量分布解释高速四足机器人的机械设计。
+ER  - 
+
+TY  - JOUR
+TI  - Design Principles for a Family of Direct-Drive Legged Robots
+AU  - Kenneally, Gavin
+AU  - De, Avik
+AU  - Koditschek, D. E.
+PY  - 2016
+T2  - IEEE Robotics and Automation Letters
+VL  - 1
+IS  - 2
+SP  - 900
+EP  - 907
+DO  - 10.1109/LRA.2016.2528294
+UR  - https://doi.org/10.1109/LRA.2016.2528294
+LA  - en
+KW  - 仿生与机构
+KW  - 并联腿与驱动
+KW  - 期刊论文
+N1  - 直接驱动足式机器人设计的基础参考，可结合并联腿的机械优势分析电机选型。
+ER  - 
+
+TY  - JOUR
+TI  - Proprioceptive Actuator Design in the MIT Cheetah: Impact Mitigation and High-Bandwidth Physical Interaction for Dynamic Legged Robots
+AU  - Wensing, Patrick M.
+AU  - Wang, Albert
+AU  - Seok, Sangok
+AU  - Otten, David
+AU  - Lang, Jeffrey
+AU  - Kim, Sangbae
+PY  - 2017
+T2  - IEEE Transactions on Robotics
+VL  - 33
+IS  - 3
+SP  - 509
+EP  - 522
+DO  - 10.1109/TRO.2016.2640183
+UR  - https://doi.org/10.1109/TRO.2016.2640183
+LA  - en
+KW  - 仿生与机构
+KW  - 并联腿与驱动
+KW  - 期刊论文
+N1  - 分析电机和传动参数如何影响落地冲击、反向驱动能力与力控带宽。
+ER  - 
+
+TY  - CONF
+TI  - Stanford Doggo: An Open-Source, Quasi-Direct-Drive Quadruped
+AU  - Kau, Nathan
+AU  - Schultz, Aaron
+AU  - Ferrante, Natalie
+AU  - Slade, Patrick
+PY  - 2019
+T2  - 2019 International Conference on Robotics and Automation (ICRA)
+C3  - 2019 International Conference on Robotics and Automation (ICRA)
+SP  - 6309
+EP  - 6315
+DO  - 10.1109/ICRA.2019.8794436
+UR  - https://doi.org/10.1109/ICRA.2019.8794436
+LA  - en
+KW  - 仿生与机构
+KW  - 并联腿与驱动
+KW  - 会议论文
+N1  - 开源准直驱四足平台，适合对照五杆腿的传动布置、跳跃能力与成本。 另见 https://arxiv.org/abs/1905.04254
+ER  - 
+
+TY  - JOUR
+TI  - Robust Co-Design of a Planar Five-Bar Leg Mechanism and Foot Trajectory Assisted by Resolution Sentinels
+AU  - Zhang, Yupeng
+AU  - Yang, Jieyu
+AU  - Kang, Yuheng
+AU  - Wang, Haihang
+AU  - Zhao, Libin
+AU  - Ma, Xinmeng
+PY  - 2026
+T2  - Biomimetics
+VL  - 11
+IS  - 12
+SP  - 878
+DO  - 10.3390/biomimetics11120878
+UR  - https://doi.org/10.3390/biomimetics11120878
+LA  - en
+KW  - 仿生与机构
+KW  - 并联腿与驱动
+KW  - 闭链与连杆腿
+KW  - 期刊论文
+KW  - 2025–2026
+KW  - 2026
+N1  - 同时优化五根杆的长度和足端轨迹参数，并检验制造扰动与数值离散对设计的影响。
+ER  - 
+
+TY  - JOUR
+TI  - Advances, challenges, and opportunities for legged robots
+AU  - Frey, Jonas
+AU  - Mattamala, Matías
+AU  - Park, Hae-Won
+AU  - Mittal, Mayank
+AU  - Martius, Georg
+AU  - Osborne, Maike
+AU  - Sparrow, Robert
+AU  - Hutter, Marco
+PY  - 2026
+T2  - Science Robotics
+VL  - 11
+IS  - 116
+SP  - eaee0787
+DO  - 10.1126/scirobotics.aee0787
+UR  - https://doi.org/10.1126/scirobotics.aee0787
+LA  - en
+KW  - 仿生与机构
+KW  - 多足机构与步态
+KW  - 期刊论文
+KW  - 优先读
+KW  - 综述与导读
+KW  - 2025–2026
+KW  - 2026
+N1  - 综述四足和人形机器人的硬件、运动、自主性与应用，适合建立研究全貌。 另见 https://arxiv.org/abs/2607.28952
+ER  - 
+
+TY  - JOUR
+TI  - Mechanism, Actuation, Perception, and Control of Highly Dynamic Multilegged Robots: A Review
+AU  - He, Jun
+AU  - Gao, Feng
+PY  - 2020
+T2  - Chinese Journal of Mechanical Engineering
+VL  - 33
+IS  - 1
+SP  - 79
+DO  - 10.1186/s10033-020-00485-9
+UR  - https://doi.org/10.1186/s10033-020-00485-9
+LA  - en
+KW  - 仿生与机构
+KW  - 多足机构与步态
+KW  - 期刊论文
+KW  - 综述与导读
+N1  - 从机构、驱动、感知和控制四个角度梳理高动态多足机器人，适合机械方向入门。
+ER  - 
+
+TY  - JOUR
+TI  - Design Issues for Hexapod Walking Robots
+AU  - Tedeschi, Franco
+AU  - Carbone, Giuseppe
+PY  - 2014
+T2  - Robotics
+VL  - 3
+IS  - 2
+SP  - 181
+EP  - 206
+DO  - 10.3390/robotics3020181
+UR  - https://doi.org/10.3390/robotics3020181
+LA  - en
+KW  - 仿生与机构
+KW  - 多足机构与步态
+KW  - 期刊论文
+KW  - 综述与导读
+N1  - 以六足机器人为例，介绍整机布局、腿部结构及步行设计的取舍。
+ER  - 
+
+TY  - JOUR
+TI  - Hexapod Locomotion Across Structured and Unstructured Terrains: A Data‐Driven Review of Modeling, Control, and Validation
+AU  - Rampersad, Akhil
+AU  - Naidoo, Bashan
+PY  - 2026
+T2  - Journal of Field Robotics
+DO  - 10.1002/rob.70325
+UR  - https://doi.org/10.1002/rob.70325
+LA  - en
+KW  - 仿生与机构
+KW  - 多足机构与步态
+KW  - 期刊论文
+KW  - 综述与导读
+KW  - 2025–2026
+KW  - 2026
+N1  - 按地形、建模、控制和验证方式梳理六足研究，适合确定实验比较指标。按在线发表年份收录，正式卷期排在之后。
+ER  - 
+
+TY  - JOUR
+TI  - RHex: A Simple and Highly Mobile Hexapod Robot
+AU  - Saranli, Uluc
+AU  - Buehler, Martin
+AU  - Koditschek, Daniel E.
+PY  - 2001
+T2  - The International Journal of Robotics Research
+VL  - 20
+IS  - 7
+SP  - 616
+EP  - 631
+DO  - 10.1177/02783640122067570
+UR  - https://doi.org/10.1177/02783640122067570
+LA  - en
+KW  - 仿生与机构
+KW  - 多足机构与步态
+KW  - 期刊论文
+KW  - 优先读
+KW  - Crossref 被引≥500
+N1  - 六足机器人经典论文，展示每腿单驱动、柔性腿与交替三角步态的配合。
+ER  - 
+
+TY  - JOUR
+TI  - iSprawl: Design and Tuning for High-speed Autonomous Open-loop Running
+AU  - Kim, Sangbae
+AU  - Clark, Jonathan E.
+AU  - Cutkosky, Mark R.
+PY  - 2006
+T2  - The International Journal of Robotics Research
+VL  - 25
+IS  - 9
+SP  - 903
+EP  - 912
+DO  - 10.1177/0278364906069150
+UR  - https://doi.org/10.1177/0278364906069150
+LA  - en
+KW  - 仿生与机构
+KW  - 多足机构与步态
+KW  - 期刊论文
+N1  - 借鉴昆虫身体与腿的机械特性，分析开环高速奔跑的结构和调参方法。
+ER  - 
+
+TY  - JOUR
+TI  - Adaptive Centipede Walking via Synergetic Coupling Between Decentralized Control and Flexible Body Dynamics
+AU  - Yasui, Kotaro
+AU  - Takano, Shunsuke
+AU  - Kano, Takeshi
+AU  - Ishiguro, Akio
+PY  - 2022
+T2  - Frontiers in Robotics and AI
+VL  - 9
+SP  - 797566
+DO  - 10.3389/frobt.2022.797566
+UR  - https://doi.org/10.3389/frobt.2022.797566
+LA  - en
+KW  - 仿生与机构
+KW  - 多足机构与步态
+KW  - 期刊论文
+N1  - 将蜈蚣式多足步态与柔性躯干结合，说明局部控制如何利用身体动力学。
+ER  - 
+
+TY  - JOUR
+TI  - Self-propulsion via slipping: Frictional swimming in multilegged locomotors
+AU  - Chong, Baxi
+AU  - He, Juntao
+AU  - Li, Shengkai
+AU  - Erickson, Eva
+AU  - Diaz, Kelimar
+AU  - Wang, Tianyu
+AU  - Soto, Daniel
+AU  - Goldman, Daniel I.
+PY  - 2023
+T2  - Proceedings of the National Academy of Sciences
+VL  - 120
+IS  - 11
+SP  - e2213698120
+DO  - 10.1073/pnas.2213698120
+UR  - https://doi.org/10.1073/pnas.2213698120
+LA  - en
+KW  - 仿生与机构
+KW  - 多足机构与步态
+KW  - 期刊论文
+N1  - 从足端滑移和摩擦出发，解释多足系统如何借助身体波动产生推进力。 另见 https://arxiv.org/abs/2207.10604
+ER  - 
+
+TY  - JOUR
+TI  - Multilegged matter transport: A framework for locomotion on noisy landscapes
+AU  - Chong, Baxi
+AU  - He, Juntao
+AU  - Soto, Daniel
+AU  - Wang, Tianyu
+AU  - Irvine, Daniel
+AU  - Blekherman, Grigoriy
+AU  - Goldman, Daniel I.
+PY  - 2023
+T2  - Science
+VL  - 380
+IS  - 6644
+SP  - 509
+EP  - 515
+DO  - 10.1126/science.ade4985
+UR  - https://doi.org/10.1126/science.ade4985
+LA  - en
+KW  - 仿生与机构
+KW  - 多足机构与步态
+KW  - 期刊论文
+N1  - 用空间冗余解释增加腿数如何改善复杂地形上的运动可靠性。
+ER  - 
+
+TY  - JOUR
+TI  - Walking on rough terrain with any number of legs
+AU  - Chen, Zhuoyang
+AU  - Wang, Xinyuan
+AU  - Revzen, Shai
+PY  - 2026
+T2  - Bioinspiration & Biomimetics
+VL  - 21
+IS  - 4
+SP  - 046040
+DO  - 10.1088/1748-3190/ae9261
+UR  - https://doi.org/10.1088/1748-3190/ae9261
+LA  - en
+KW  - 仿生与机构
+KW  - 多足机构与步态
+KW  - 期刊论文
+KW  - 2025–2026
+KW  - 2026
+N1  - 通过六足至十六足仿真比较分段控制的可扩展性，结论仍需实机检验。 另见 https://arxiv.org/abs/2603.09147
+ER  - 
+
+TY  - JOUR
+TI  - Overview of structure and drive for wheel-legged robots
+AU  - Zhu, Qixin
+AU  - Guan, Xikang
+AU  - Yu, Bin
+AU  - Zhang, Junhui
+AU  - Ba, Kaixian
+AU  - Li, Xinjie
+AU  - Xu, Mengkai
+AU  - Kong, Xiangdong
+PY  - 2024
+T2  - Robotics and Autonomous Systems
+VL  - 181
+SP  - 104777
+DO  - 10.1016/j.robot.2024.104777
+UR  - https://doi.org/10.1016/j.robot.2024.104777
+LA  - en
+KW  - 仿生与机构
+KW  - 轮腿与腿部重构
+KW  - 期刊论文
+KW  - 综述与导读
+N1  - 综述轮腿机构布置、运动模式切换和驱动方案，适合做构型选型。
+ER  - 
+
+TY  - JOUR
+TI  - Quattroped: A Leg--Wheel Transformable Robot
+AU  - Chen, Shen-Chiang
+AU  - Huang, Ke-Jung
+AU  - Chen, Wei-Hsi
+AU  - Shen, Shuan-Yu
+AU  - Li, Cheng-Hsin
+AU  - Lin, Pei-Chun
+PY  - 2014
+T2  - IEEE/ASME Transactions on Mechatronics
+VL  - 19
+IS  - 2
+SP  - 730
+EP  - 742
+DO  - 10.1109/TMECH.2013.2253615
+UR  - https://doi.org/10.1109/TMECH.2013.2253615
+LA  - en
+KW  - 仿生与机构
+KW  - 轮腿与腿部重构
+KW  - 期刊论文
+N1  - 经典轮腿变形平台，展示同一构件在滚动和迈步两种模式下的复用。
+ER  - 
+
+TY  - JOUR
+TI  - TurboQuad: A Novel Leg–Wheel Transformable Robot With Smooth and Fast Behavioral Transitions
+AU  - Chen, Wei-Hsi
+AU  - Lin, Hung-Sheng
+AU  - Lin, Yun-Meng
+AU  - Lin, Pei-Chun
+PY  - 2017
+T2  - IEEE Transactions on Robotics
+VL  - 33
+IS  - 5
+SP  - 1025
+EP  - 1040
+DO  - 10.1109/TRO.2017.2696022
+UR  - https://doi.org/10.1109/TRO.2017.2696022
+LA  - en
+KW  - 仿生与机构
+KW  - 轮腿与腿部重构
+KW  - 期刊论文
+N1  - 重点看轮腿切换过程中的冲击、过渡速度和机构协调。
+ER  - 
+
+TY  - CONF
+TI  - Ascento: A Two-Wheeled Jumping Robot
+AU  - Klemm, Victor
+AU  - Morra, Alessandro
+AU  - Salzmann, Ciro
+AU  - Tschopp, Florian
+AU  - Bodie, Karen
+AU  - Gulich, Lionel
+AU  - Kung, Nicola
+AU  - Mannhart, Dominik
+AU  - Pfister, Corentin
+AU  - Vierneisel, Marcus
+AU  - Weber, Florian
+AU  - Deuber, Robin
+AU  - Siegwart, Roland
+PY  - 2019
+T2  - 2019 International Conference on Robotics and Automation (ICRA)
+C3  - 2019 International Conference on Robotics and Automation (ICRA)
+SP  - 7515
+EP  - 7521
+DO  - 10.1109/ICRA.2019.8793792
+UR  - https://doi.org/10.1109/ICRA.2019.8793792
+LA  - en
+KW  - 仿生与机构
+KW  - 轮腿与腿部重构
+KW  - 会议论文
+N1  - 研究两轮自主平衡与腿部跳跃机构如何结合，帮助机器人通过台阶。 另见 https://arxiv.org/abs/2005.11435
+ER  - 
+
+TY  - JOUR
+TI  - Design and analysis of a novel octopod platform with spatial 8R reconfigurable trunk
+AU  - Yang, Hui
+AU  - Liu, Hong
+AU  - Zeng, Liang
+AU  - Wu, Jianxu
+AU  - Yao, Yan-an
+PY  - 2025
+T2  - Mechanism and Machine Theory
+VL  - 205
+SP  - 105859
+DO  - 10.1016/j.mechmachtheory.2024.105859
+UR  - https://doi.org/10.1016/j.mechmachtheory.2024.105859
+LA  - en
+KW  - 仿生与机构
+KW  - 轮腿与腿部重构
+KW  - 期刊论文
+KW  - 2025–2026
+N1  - 从躯干重构切入，以空间八转动副机构扩展八足平台的构型。
+ER  - 
+
+TY  - JOUR
+TI  - Self-reconfigurable multilegged robot swarms collectively accomplish challenging terradynamic tasks
+AU  - Ozkan-Aydin, Yasemin
+AU  - Goldman, Daniel I.
+PY  - 2021
+T2  - Science Robotics
+VL  - 6
+IS  - 56
+SP  - eabf1628
+DO  - 10.1126/scirobotics.abf1628
+UR  - https://doi.org/10.1126/scirobotics.abf1628
+LA  - en
+KW  - 仿生与机构
+KW  - 轮腿与腿部重构
+KW  - 模块化与自重构
+KW  - 期刊论文
+N1  - 研究多足个体通过连接和拆分改变集群形态，共同完成困难地面任务。
+ER  - 
+
+TY  - JOUR
+TI  - Agile legged locomotion in reconfigurable modular robots
+AU  - Yu, Chen
+AU  - Matthews, David
+AU  - Wang, Jingxian
+AU  - Gu, Jing
+AU  - Blackiston, Douglas
+AU  - Rubenstein, Michael
+AU  - Kriegman, Sam
+PY  - 2026
+T2  - Proceedings of the National Academy of Sciences
+VL  - 123
+IS  - 10
+SP  - e2519129123
+DO  - 10.1073/pnas.2519129123
+UR  - https://doi.org/10.1073/pnas.2519129123
+LA  - en
+KW  - 仿生与机构
+KW  - 轮腿与腿部重构
+KW  - 模块化与自重构
+KW  - 期刊论文
+KW  - 2025–2026
+KW  - 2026
+N1  - 用可独立驱动的单自由度腿模块快速拼装多种身体形态，考察重构后的动态运动。
+ER  - 
+
+TY  - JOUR
+TI  - Quadrupedal Robot With Leg-and-Wheel Transformable Origami Mechanism
+AU  - Han, Gyeonghun
+AU  - Cha, Youngsu
+PY  - 2026
+T2  - IEEE Robotics and Automation Letters
+VL  - 11
+IS  - 10
+SP  - 11386
+EP  - 11393
+DO  - 10.1109/LRA.2026.3726382
+UR  - https://doi.org/10.1109/LRA.2026.3726382
+LA  - en
+KW  - 仿生与机构
+KW  - 轮腿与腿部重构
+KW  - 折纸与剪纸机器人
+KW  - 期刊论文
+KW  - 优先读
+KW  - 2025–2026
+KW  - 2026
+N1  - 把 Kresling 折纸的伸缩与扭转用于轮腿切换，重点看变形前后传力与步态如何变化。
+ER  - 
+
+TY  - JOUR
+TI  - Design, fabrication and control of origami robots
+AU  - Rus, Daniela
+AU  - Tolley, Michael T.
+PY  - 2018
+T2  - Nature Reviews Materials
+VL  - 3
+IS  - 6
+SP  - 101
+EP  - 112
+DO  - 10.1038/s41578-018-0009-8
+UR  - https://doi.org/10.1038/s41578-018-0009-8
+LA  - en
+KW  - 仿生与机构
+KW  - 折纸与剪纸机器人
+KW  - 期刊论文
+KW  - 优先读
+KW  - 综述与导读
+KW  - Crossref 被引≥500
+N1  - 折纸机器人入门首选，串联折痕设计、制造工艺、驱动和控制。
+ER  - 
+
+TY  - JOUR
+TI  - 折纸结构驱动技术的研究进展
+AU  - 胡楠
+AU  - 陈花玲
+PY  - 2020
+T2  - 机械工程学报
+VL  - 56
+IS  - 15
+SP  - 118
+EP  - 128
+DO  - 10.3901/JME.2020.15.118
+UR  - https://qikan.cmes.org/jxgcxb/CN/10.3901/JME.2020.15.118
+LA  - zh-CN
+KW  - 仿生与机构
+KW  - 折纸与剪纸机器人
+KW  - 期刊论文
+KW  - 综述与导读
+KW  - 中文
+N1  - 中文综述，对比气动、机械和活性材料三类折纸驱动的适用场景。
+ER  - 
+
+TY  - JOUR
+TI  - Tailoring materials into kirigami robots
+AU  - Murali Babu, Saravana Prashanth
+AU  - Parvaresh, Aida
+AU  - Rafsanjani, Ahmad
+PY  - 2024
+T2  - Device
+VL  - 2
+IS  - 9
+SP  - 100469
+DO  - 10.1016/j.device.2024.100469
+UR  - https://doi.org/10.1016/j.device.2024.100469
+LA  - en
+KW  - 仿生与机构
+KW  - 折纸与剪纸机器人
+KW  - 期刊论文
+KW  - 综述与导读
+N1  - 从切口布局入手，理解剪纸结构如何赋予机器人运动和操作能力。
+ER  - 
+
+TY  - JOUR
+TI  - Origami Robots: Design, Actuation, and 3D Printing Methods
+AU  - Xue, Wenbo
+AU  - Jian, Bingcong
+AU  - Jin, Liuchao
+AU  - Wang, Rong
+AU  - Ge, Qi
+PY  - 2025
+T2  - Advanced Materials Technologies
+VL  - 10
+IS  - 17
+SP  - e00278
+DO  - 10.1002/admt.202500278
+UR  - https://doi.org/10.1002/admt.202500278
+LA  - en
+KW  - 仿生与机构
+KW  - 折纸与剪纸机器人
+KW  - 期刊论文
+KW  - 综述与导读
+KW  - 2025–2026
+N1  - 梳理折纸机器人设计与增材制造方法，适合在样机选材和加工前阅读。
+ER  - 
+
+TY  - JOUR
+TI  - A method for building self-folding machines
+AU  - Felton, S.
+AU  - Tolley, M.
+AU  - Demaine, E.
+AU  - Rus, D.
+AU  - Wood, R.
+PY  - 2014
+T2  - Science
+VL  - 345
+IS  - 6197
+SP  - 644
+EP  - 646
+DO  - 10.1126/science.1252610
+UR  - https://doi.org/10.1126/science.1252610
+LA  - en
+KW  - 仿生与机构
+KW  - 折纸与剪纸机器人
+KW  - 期刊论文
+KW  - Crossref 被引≥500
+N1  - 经典原型展示嵌入电子元件的平面薄片如何自行折叠并开始行走。
+ER  - 
+
+TY  - CONF
+TI  - An untethered miniature origami robot that self-folds, walks, swims, and degrades
+AU  - Miyashita, Shuhei
+AU  - Guitron, Steven
+AU  - Ludersdorfer, Marvin
+AU  - Sung, Cynthia R.
+AU  - Rus, Daniela
+PY  - 2015
+T2  - 2015 IEEE International Conference on Robotics and Automation (ICRA)
+C3  - 2015 IEEE International Conference on Robotics and Automation (ICRA)
+SP  - 1490
+EP  - 1496
+DO  - 10.1109/ICRA.2015.7139386
+UR  - https://doi.org/10.1109/ICRA.2015.7139386
+LA  - en
+KW  - 仿生与机构
+KW  - 折纸与剪纸机器人
+KW  - 会议论文
+N1  - 同一微型机器人可自行折叠、行走、游泳和降解，适合看多功能集成。
+ER  - 
+
+TY  - JOUR
+TI  - Robotic metamorphosis by origami exoskeletons
+AU  - Miyashita, Shuhei
+AU  - Guitron, Steven
+AU  - Li, Shuguang
+AU  - Rus, Daniela
+PY  - 2017
+T2  - Science Robotics
+VL  - 2
+IS  - 10
+SP  - eaao4369
+DO  - 10.1126/scirobotics.aao4369
+UR  - https://doi.org/10.1126/scirobotics.aao4369
+LA  - en
+KW  - 仿生与机构
+KW  - 折纸与剪纸机器人
+KW  - 期刊论文
+N1  - 通过更换可折叠外骨骼改变运动方式，连接折纸结构与机器人重构。
+ER  - 
+
+TY  - JOUR
+TI  - Fluid-driven origami-inspired artificial muscles
+AU  - Li, Shuguang
+AU  - Vogt, Daniel M.
+AU  - Rus, Daniela
+AU  - Wood, Robert J.
+PY  - 2017
+T2  - Proceedings of the National Academy of Sciences
+VL  - 114
+IS  - 50
+SP  - 13132
+EP  - 13137
+DO  - 10.1073/pnas.1713450114
+UR  - https://doi.org/10.1073/pnas.1713450114
+LA  - en
+KW  - 仿生与机构
+KW  - 折纸与剪纸机器人
+KW  - 期刊论文
+KW  - Crossref 被引≥500
+N1  - 分析可折叠骨架、柔性外皮和压差如何共同产生收缩与弯曲。
+ER  - 
+
+TY  - JOUR
+TI  - Kirigami skins make a simple soft actuator crawl
+AU  - Rafsanjani, Ahmad
+AU  - Zhang, Yuerou
+AU  - Liu, Bangyuan
+AU  - Rubinstein, Shmuel M.
+AU  - Bertoldi, Katia
+PY  - 2018
+T2  - Science Robotics
+VL  - 3
+IS  - 15
+SP  - eaar7555
+DO  - 10.1126/scirobotics.aar7555
+UR  - https://doi.org/10.1126/scirobotics.aar7555
+LA  - en
+KW  - 仿生与机构
+KW  - 折纸与剪纸机器人
+KW  - 期刊论文
+KW  - Crossref 被引≥500
+N1  - 剪纸鳞片受拉后翘起并产生方向性摩擦，将往复伸缩转化为爬行。
+ER  - 
+
+TY  - JOUR
+TI  - High–load capacity origami transformable wheel
+AU  - Lee, Dae-Young
+AU  - Kim, Jae-Kyeong
+AU  - Sohn, Chang-Young
+AU  - Heo, Jeong-Mu
+AU  - Cho, Kyu-Jin
+PY  - 2021
+T2  - Science Robotics
+VL  - 6
+IS  - 53
+SP  - eabe0201
+DO  - 10.1126/scirobotics.abe0201
+UR  - https://doi.org/10.1126/scirobotics.abe0201
+LA  - en
+KW  - 仿生与机构
+KW  - 折纸与剪纸机器人
+KW  - 轮腿与腿部重构
+KW  - 期刊论文
+N1  - 研究轮径切换与承载能力的权衡，重点看如何在折纸车轮中布置厚膜与支撑骨架。
+ER  - 
+
+TY  - JOUR
+TI  - Spinning-enabled wireless amphibious origami millirobot
+AU  - Ze, Qiji
+AU  - Wu, Shuai
+AU  - Dai, Jize
+AU  - Leanza, Sophie
+AU  - Ikeda, Gentaro
+AU  - Yang, Phillip C.
+AU  - Iaccarino, Gianluca
+AU  - Zhao, Ruike Renee
+PY  - 2022
+T2  - Nature Communications
+VL  - 13
+IS  - 1
+SP  - 3118
+DO  - 10.1038/s41467-022-30802-w
+UR  - https://doi.org/10.1038/s41467-022-30802-w
+LA  - en
+KW  - 仿生与机构
+KW  - 折纸与剪纸机器人
+KW  - 水陆两栖
+KW  - 期刊论文
+N1  - 以磁驱旋转实现跨介质运动，观察折纸几何如何兼顾陆地与水中推进。 另见 https://arxiv.org/abs/2203.10122
+ER  - 
+
+TY  - JOUR
+TI  - 基于刚性折纸的新型可折展移动机器人折展原理分析及验证
+AU  - 杨富富
+AU  - 卢帅龙
+AU  - 宋亚庆
+AU  - 张俊
+AU  - 姚立纲
+PY  - 2022
+T2  - 机械工程学报
+VL  - 58
+IS  - 23
+SP  - 75
+EP  - 87
+DO  - 10.3901/JME.2022.23.075
+UR  - https://qikan.cmes.org/jxgcxb/CN/10.3901/JME.2022.23.075
+LA  - zh-CN
+KW  - 仿生与机构
+KW  - 折纸与剪纸机器人
+KW  - 期刊论文
+KW  - 中文
+N1  - 从几何约束推到驱动力矩与驱动布置，再验证轮式移动和车体折展的协调。
+ER  - 
+
+TY  - JOUR
+TI  - Origami-based integration of robots that sense, decide, and respond
+AU  - Yan, Wenzhong
+AU  - Li, Shuguang
+AU  - Deguchi, Mauricio
+AU  - Zheng, Zhaoliang
+AU  - Rus, Daniela
+AU  - Mehta, Ankur
+PY  - 2023
+T2  - Nature Communications
+VL  - 14
+IS  - 1
+SP  - 1553
+DO  - 10.1038/s41467-023-37158-9
+UR  - https://doi.org/10.1038/s41467-023-37158-9
+LA  - en
+KW  - 仿生与机构
+KW  - 折纸与剪纸机器人
+KW  - 期刊论文
+N1  - 看折叠工艺如何把感知、逻辑判断和动作响应集成在同一机器人上。
+ER  - 
+
+TY  - JOUR
+TI  - Modular multi-degree-of-freedom soft origami robots with reprogrammable electrothermal actuation
+AU  - Wu, Shuang
+AU  - Zhao, Tuo
+AU  - Zhu, Yong
+AU  - Paulino, Glaucio H.
+PY  - 2024
+T2  - Proceedings of the National Academy of Sciences
+VL  - 121
+IS  - 20
+SP  - e2322625121
+DO  - 10.1073/pnas.2322625121
+UR  - https://doi.org/10.1073/pnas.2322625121
+LA  - en
+KW  - 仿生与机构
+KW  - 折纸与剪纸机器人
+KW  - 期刊论文
+N1  - 通过分区电热驱动重排折叠顺序，比较不同模块组合产生的运动。
+ER  - 
+
+TY  - JOUR
+TI  - Electronically configurable microscopic metasheet robots
+AU  - Liu, Qingkun
+AU  - Wang, Wei
+AU  - Sinhmar, Himani
+AU  - Griniasty, Itay
+AU  - Kim, Jason Z.
+AU  - Pelster, Jacob T.
+AU  - Chaudhari, Paragkumar
+AU  - Reynolds, Michael F.
+AU  - Cao, Michael C.
+AU  - Muller, David A.
+AU  - Apsel, Alyssa B.
+AU  - Abbott, Nicholas L.
+AU  - Kress-Gazit, Hadas
+AU  - McEuen, Paul L.
+AU  - Cohen, Itai
+PY  - 2025
+T2  - Nature Materials
+VL  - 24
+IS  - 1
+SP  - 109
+EP  - 115
+DO  - 10.1038/s41563-024-02007-7
+UR  - https://doi.org/10.1038/s41563-024-02007-7
+LA  - en
+KW  - 仿生与机构
+KW  - 折纸与剪纸机器人
+KW  - 期刊论文
+KW  - 2025–2026
+N1  - 借助微型可编程剪纸单元让薄片变形、折叠和爬行。
+ER  - 
+
+TY  - JOUR
+TI  - A parallel-legged insect-scale robot based on actuation-structure integrated origami mechanism
+AU  - Zhu, Qunwei
+AU  - Jiang, Tao
+AU  - Luo, Zirong
+AU  - Zhu, Yiming
+AU  - Huang, Guanhai
+PY  - 2026
+T2  - Microsystems & Nanoengineering
+VL  - 12
+IS  - 1
+SP  - 92
+DO  - 10.1038/s41378-026-01205-4
+UR  - https://doi.org/10.1038/s41378-026-01205-4
+LA  - en
+KW  - 仿生与机构
+KW  - 折纸与剪纸机器人
+KW  - 并联腿与驱动
+KW  - 折纸并联腿
+KW  - 期刊论文
+KW  - 优先读
+KW  - 2025–2026
+KW  - 2026
+N1  - 看 PLioBot 怎样把折纸结构、执行器和并联腿集成在昆虫尺度的机器人中，重点比较折痕布局与足端运动。
+ER  - 
+
+TY  - JOUR
+TI  - A 3D-printed, multi-degree of freedom soft origami robot arm
+AU  - Ampomah Mensah, Immanuel
+AU  - Lewis, Owen
+AU  - Allen, Joseph
+AU  - Vadivel, Ahilesh
+AU  - Wu, Celina
+AU  - Lacunza, Andrea
+AU  - Hanson, Nathaniel
+AU  - Dorsey, Kristen L.
+PY  - 2026
+T2  - npj Robotics
+VL  - 4
+IS  - 1
+SP  - 43
+DO  - 10.1038/s44182-026-00103-1
+UR  - https://doi.org/10.1038/s44182-026-00103-1
+LA  - en
+KW  - 仿生与机构
+KW  - 折纸与剪纸机器人
+KW  - 期刊论文
+KW  - 2025–2026
+KW  - 2026
+N1  - 将 Kresling 折纸构成可打印的软关节，分析关节搭配对机械臂运动的影响。
+ER  - 
+
+TY  - JOUR
+TI  - Bistable origami robot for adaptive multimodal motion actuated by nonuniform magnetic fields
+AU  - Huang, Chong
+AU  - Miao, Zhuangzhi
+AU  - Ma, Sida
+AU  - Tang, Zheguo
+AU  - Wang, Heming
+AU  - Cui, Zhanpeng
+AU  - Fu, Yihao
+AU  - Li, Yang
+PY  - 2026
+T2  - Nature Communications
+VL  - 17
+IS  - 1
+SP  - 12486
+DO  - 10.1038/s41467-026-79010-w
+UR  - https://doi.org/10.1038/s41467-026-79010-w
+LA  - en
+KW  - 仿生与机构
+KW  - 折纸与剪纸机器人
+KW  - 期刊论文
+KW  - 2025–2026
+KW  - 2026
+N1  - 考察非均匀磁场如何触发双稳态折纸构型切换，实现多种运动。
+ER  - 
+
+TY  - MANSCPT
+TI  - A Kresling Origami Locomotor with Adaptive Control for Granular Terrain Mobility
+AU  - Dokania, Tanmay
+AU  - Chitiveli, Varun
+AU  - Siddiqi, Amani
+AU  - Padmanabhan, Ananya
+AU  - Raajasekar, Harsarth Kalaivanan
+AU  - Moore, Keegan James
+AU  - Ghosh, Ranajay
+AU  - Nakka, Yashwanth Kumar
+PY  - 2026
+M3  - arXiv preprint 2612.15687
+UR  - https://arxiv.org/abs/2612.15687
+LA  - en
+KW  - 仿生与机构
+KW  - 折纸与剪纸机器人
+KW  - 预印本
+KW  - 2025–2026
+KW  - 2026
+N1  - 针对颗粒地面滑移问题，将折纸模块的力学设计与自适应步态控制结合。
+ER  - 
+
+TY  - JOUR
+TI  - Modular Reconfigurable Robotics
+AU  - Seo, Jungwon
+AU  - Paik, Jamie
+AU  - Yim, Mark
+PY  - 2019
+T2  - Annual Review of Control, Robotics, and Autonomous Systems
+VL  - 2
+IS  - 1
+SP  - 63
+EP  - 88
+DO  - 10.1146/annurev-control-053018-023834
+UR  - https://doi.org/10.1146/annurev-control-053018-023834
+LA  - en
+KW  - 仿生与机构
+KW  - 模块化与自重构
+KW  - 期刊论文
+KW  - 优先读
+KW  - 综述与导读
+N1  - 模块化机器人入门，先理解模块连接、构型变化和系统控制，再比较具体平台。
+ER  - 
+
+TY  - JOUR
+TI  - Modular reconfigurable robots: Toward on-demand multifunctional applications
+AU  - Liang, Guanqi
+AU  - Ijspeert, Auke Jan
+AU  - Yim, Mark
+AU  - Lam, Tin Lun
+PY  - 2026
+T2  - Science Robotics
+VL  - 11
+IS  - 111
+SP  - eadz1999
+DO  - 10.1126/scirobotics.adz1999
+UR  - https://doi.org/10.1126/scirobotics.adz1999
+LA  - en
+KW  - 仿生与机构
+KW  - 模块化与自重构
+KW  - 期刊论文
+KW  - 优先读
+KW  - 综述与导读
+KW  - 2025–2026
+KW  - 2026
+N1  - 近期综述，从实际任务出发比较模块化系统的能力、局限和未来需求。
+ER  - 
+
+TY  - JOUR
+TI  - 模块化可重构机器人动力学研究进展
+AU  - 周柏李
+AU  - 方虹斌
+AU  - 徐鉴
+PY  - 2023
+T2  - 动力学与控制学报
+VL  - 21
+IS  - 1
+SP  - 1
+EP  - 17
+DO  - 10.6052/1672-6553-2022-039
+UR  - https://pubs.cstam.org.cn/article/doi/10.6052/1672-6553-2022-039
+LA  - zh-CN
+KW  - 仿生与机构
+KW  - 模块化与自重构
+KW  - 期刊论文
+KW  - 综述与导读
+KW  - 中文
+N1  - 中文综述，讨论构型分类、动力学建模、结合面特性及控制。
+ER  - 
+
+TY  - JOUR
+TI  - Modular Self-Reconfigurable Robot Systems [Grand Challenges of Robotics]
+AU  - Yim, Mark
+AU  - Shen, Wei-min
+AU  - Salemi, Behnam
+AU  - Rus, Daniela
+AU  - Moll, Mark
+AU  - Lipson, Hod
+AU  - Klavins, Eric
+AU  - Chirikjian, Gregory S.
+PY  - 2007
+T2  - IEEE Robotics & Automation Magazine
+VL  - 14
+IS  - 1
+SP  - 43
+EP  - 52
+DO  - 10.1109/MRA.2007.339623
+UR  - https://doi.org/10.1109/MRA.2007.339623
+LA  - en
+KW  - 仿生与机构
+KW  - 模块化与自重构
+KW  - 期刊论文
+KW  - 综述与导读
+KW  - Crossref 被引≥500
+N1  - 回看模块化自重构研究早期提出的关键问题，适合与近期综述对读。
+ER  - 
+
+TY  - CONF
+TI  - PolyBot: a modular reconfigurable robot
+AU  - Yim, M.
+AU  - Duff, D.G.
+AU  - Roufas, K.D.
+PY  - 2000
+T2  - Proceedings 2000 ICRA. Millennium Conference. IEEE International Conference on Robotics and Automation. Symposia Proceedings (Cat. No.00CH37065)
+C3  - Proceedings 2000 ICRA. Millennium Conference. IEEE International Conference on Robotics and Automation. Symposia Proceedings (Cat. No.00CH37065)
+VL  - 1
+SP  - 514
+EP  - 520
+DO  - 10.1109/ROBOT.2000.844106
+UR  - https://doi.org/10.1109/ROBOT.2000.844106
+LA  - en
+KW  - 仿生与机构
+KW  - 模块化与自重构
+KW  - 会议论文
+N1  - 经典链式模块原型，展示重复使用同类关节模块如何产生多种形态和步态。
+ER  - 
+
+TY  - JOUR
+TI  - M-TRAN: self-reconfigurable modular robotic system
+AU  - Murata, S.
+AU  - Yoshida, E.
+AU  - Kamimura, A.
+AU  - Kurokawa, H.
+AU  - Tomita, K.
+AU  - Kokaji, S.
+PY  - 2002
+T2  - IEEE/ASME Transactions on Mechatronics
+VL  - 7
+IS  - 4
+SP  - 431
+EP  - 441
+DO  - 10.1109/TMECH.2002.806220
+UR  - https://doi.org/10.1109/TMECH.2002.806220
+LA  - en
+KW  - 仿生与机构
+KW  - 模块化与自重构
+KW  - 期刊论文
+N1  - 研究链式与晶格式构型之间的转换，重点看模块转轴与连接面的安排。
+ER  - 
+
+TY  - CONF
+TI  - M-blocks: Momentum-driven, magnetic modular robots
+AU  - Romanishin, John W.
+AU  - Gilpin, Kyle
+AU  - Rus, Daniela
+PY  - 2013
+T2  - 2013 IEEE/RSJ International Conference on Intelligent Robots and Systems
+C3  - 2013 IEEE/RSJ International Conference on Intelligent Robots and Systems
+SP  - 4288
+EP  - 4295
+DO  - 10.1109/IROS.2013.6696971
+UR  - https://doi.org/10.1109/IROS.2013.6696971
+LA  - en
+KW  - 仿生与机构
+KW  - 模块化与自重构
+KW  - 会议论文
+N1  - 用内部角动量与外部磁性连接实现模块翻滚和重新排列。
+ER  - 
+
+TY  - JOUR
+TI  - An integrated system for perception-driven autonomy with modular robots
+AU  - Daudelin, Jonathan
+AU  - Jing, Gangyuan
+AU  - Tosun, Tarik
+AU  - Yim, Mark
+AU  - Kress-Gazit, Hadas
+AU  - Campbell, Mark
+PY  - 2018
+T2  - Science Robotics
+VL  - 3
+IS  - 23
+SP  - eaat4983
+DO  - 10.1126/scirobotics.aat4983
+UR  - https://doi.org/10.1126/scirobotics.aat4983
+LA  - en
+KW  - 仿生与机构
+KW  - 模块化与自重构
+KW  - 期刊论文
+N1  - 展示系统如何根据感知信息选择构型并完成任务，贯通规划与硬件执行。
+ER  - 
+
+TY  - JOUR
+TI  - SMORES-EP, a modular robot with parallel self-assembly
+AU  - Liu, Chao
+AU  - Lin, Qian
+AU  - Kim, Hyun
+AU  - Yim, Mark
+PY  - 2023
+T2  - Autonomous Robots
+VL  - 47
+IS  - 2
+SP  - 211
+EP  - 228
+DO  - 10.1007/s10514-022-10078-1
+UR  - https://doi.org/10.1007/s10514-022-10078-1
+LA  - en
+KW  - 仿生与机构
+KW  - 模块化与自重构
+KW  - 期刊论文
+N1  - 从并行自组装实验理解对接结构、定位误差和装配顺序之间的关系。 另见 https://arxiv.org/abs/2104.00800
+ER  - 
+
+TY  - JOUR
+TI  - Modular shape-changing tensegrity-blocks enable self-assembling robotic structures
+AU  - Zhao, Luyang
+AU  - Jiang, Yitao
+AU  - Chen, Muhao
+AU  - Bekris, Kostas
+AU  - Balkcom, Devin
+PY  - 2025
+T2  - Nature Communications
+VL  - 16
+IS  - 1
+SP  - 5888
+DO  - 10.1038/s41467-025-60982-0
+UR  - https://doi.org/10.1038/s41467-025-60982-0
+LA  - en
+KW  - 仿生与机构
+KW  - 模块化与自重构
+KW  - 期刊论文
+KW  - 2025–2026
+N1  - 通过可变形张拉整体模块实现自组装，兼顾结构柔顺性与形态重构。
+ER  - 
+
+TY  - JOUR
+TI  - Robot metabolism: Toward machines that can grow by consuming other machines
+AU  - Wyder, Philippe Martin
+AU  - Bakhda, Riyaan
+AU  - Zhao, Meiqi
+AU  - Booth, Quinn A.
+AU  - Modi, Matthew E.
+AU  - Song, Andrew
+AU  - Kang, Simon
+AU  - Wu, Jiahao
+AU  - Patel, Priya
+AU  - Kasumi, Robert T.
+AU  - Yi, David
+AU  - Garg, Nihar Niraj
+AU  - Jhunjhunwala, Pranav
+AU  - Bhutoria, Siddharth
+AU  - Tong, Evan H.
+AU  - Hu, Yuhang
+AU  - Goldfeder, Judah
+AU  - Mustel, Omer
+AU  - Kim, Donghan
+AU  - Lipson, Hod
+PY  - 2025
+T2  - Science Advances
+VL  - 11
+IS  - 29
+SP  - eadu6897
+DO  - 10.1126/sciadv.adu6897
+UR  - https://doi.org/10.1126/sciadv.adu6897
+LA  - en
+KW  - 仿生与机构
+KW  - 模块化与自重构
+KW  - 期刊论文
+KW  - 2025–2026
+N1  - 探索机器人获取并整合其他机器的结构部件，以改变自身尺寸与能力。 另见 https://arxiv.org/abs/2411.11192
+ER  - 
+
+TY  - JOUR
+TI  - Scalable robot collective resilience by sharing resources
+AU  - Holdcroft, Kevin
+AU  - Bolotnikova, Anastasia
+AU  - Jubés Monforte, Antoni
+AU  - Paik, Jamie
+PY  - 2026
+T2  - Science Robotics
+VL  - 11
+IS  - 111
+SP  - eady6304
+DO  - 10.1126/scirobotics.ady6304
+UR  - https://doi.org/10.1126/scirobotics.ady6304
+LA  - en
+KW  - 仿生与机构
+KW  - 模块化与自重构
+KW  - 期刊论文
+KW  - 2025–2026
+KW  - 2026
+N1  - 分析连接后的机器人如何共享资源，从而在个体出现故障后维持整体功能。
+ER  - 
+
+TY  - JOUR
+TI  - Self-reconfiguring modular robotic boats
+AU  - Wang, Wei
+AU  - Hagemann, Niklas
+AU  - Gonzalez-Garcia, Alejandro
+AU  - Ratti, Carlo
+AU  - Rus, Daniela
+PY  - 2026
+T2  - Nature Communications
+VL  - 17
+IS  - 1
+SP  - 5626
+DO  - 10.1038/s41467-026-74527-6
+UR  - https://doi.org/10.1038/s41467-026-74527-6
+LA  - en
+KW  - 仿生与机构
+KW  - 模块化与自重构
+KW  - 期刊论文
+KW  - 2025–2026
+KW  - 2026
+N1  - 将重构问题移到水面，研究水动力扰动下的自主对接和重新编组。
+ER  - 
+
+TY  - JOUR
+TI  - Tensegrity continuum robots enable task-adaptive morphologies for cooperative behaviours
+AU  - Saikot, Mahmud Hasan
+AU  - Spiegel, Sydney
+AU  - Kariyawasam, Sudheera Akalanka
+AU  - Stefka, Andrew
+AU  - Chrisler, Josh
+AU  - Zhao, Jianguo
+PY  - 2026
+T2  - Nature Machine Intelligence
+VL  - 8
+IS  - 11
+SP  - 1823
+EP  - 1835
+DO  - 10.1038/s42256-026-01335-4
+UR  - https://doi.org/10.1038/s42256-026-01335-4
+LA  - en
+KW  - 仿生与机构
+KW  - 模块化与自重构
+KW  - 期刊论文
+KW  - 2025–2026
+KW  - 2026
+N1  - TeCoBot 将张拉整体柔顺本体与爪式连接器结合，按协作任务调整形态。
+ER  - 
+
+TY  - MANSCPT
+TI  - Where Can a Modular Robot Change Shape? Joint Route, Morphology, and Site Selection under Transition Feasibility and Sensing Constraints
+AU  - Checker, Rishan
+AU  - Bray, Liam Kenji
+AU  - Cheng, Nicholas
+PY  - 2026
+M3  - arXiv preprint 2612.09241
+UR  - https://arxiv.org/abs/2612.09241
+LA  - en
+KW  - 仿生与机构
+KW  - 模块化与自重构
+KW  - 预印本
+KW  - 2025–2026
+KW  - 2026
+N1  - 将解锁、移动、对接和视野约束纳入路径规划，分析机器人适合在何处变形。
+ER  - 
+
+TY  - JOUR
+TI  - Robots that evolve on demand
+AU  - Baines, Robert
+AU  - Fish, Frank
+AU  - Bongard, Josh
+AU  - Kramer-Bottiglio, Rebecca
+PY  - 2024
+T2  - Nature Reviews Materials
+VL  - 9
+IS  - 11
+SP  - 822
+EP  - 835
+DO  - 10.1038/s41578-024-00711-z
+UR  - https://doi.org/10.1038/s41578-024-00711-z
+LA  - en
+KW  - 仿生与机构
+KW  - 变形与可重构机构
+KW  - 期刊论文
+N1  - 观点文章，从材料和机构两条路径理解机器人如何主动适应环境。
+ER  - 
+
+TY  - JOUR
+TI  - 一种新型四足变胞爬行机器人的步态规划研究
+AU  - 甄伟鲲
+AU  - 康熙
+AU  - 张新生
+AU  - 戴建生
+PY  - 2016
+T2  - 机械工程学报
+VL  - 52
+IS  - 11
+SP  - 26
+EP  - 33
+DO  - 10.3901/JME.2016.11.026
+UR  - https://qikan.cmes.org/jxgcxb/CN/10.3901/JME.2016.11.026
+LA  - zh-CN
+KW  - 仿生与机构
+KW  - 变形与可重构机构
+KW  - 多足机构与步态
+KW  - 期刊论文
+KW  - 中文
+N1  - 用腰部构态变化扩大腿部工作空间，适合对照固定躯干四足机器人的步态。
+ER  - 
+
+TY  - JOUR
+TI  - The Foldable Drone: A Morphing Quadrotor That Can Squeeze and Fly
+AU  - Falanga, Davide
+AU  - Kleber, Kevin
+AU  - Mintchev, Stefano
+AU  - Floreano, Dario
+AU  - Scaramuzza, Davide
+PY  - 2019
+T2  - IEEE Robotics and Automation Letters
+VL  - 4
+IS  - 2
+SP  - 209
+EP  - 216
+DO  - 10.1109/LRA.2018.2885575
+UR  - https://doi.org/10.1109/LRA.2018.2885575
+LA  - en
+KW  - 仿生与机构
+KW  - 变形与可重构机构
+KW  - 期刊论文
+N1  - 四旋翼在飞行中折叠机臂通过狭缝，展示构型变化与飞行控制的配合。
+ER  - 
+
+TY  - JOUR
+TI  - Multi-environment robotic transitions through adaptive morphogenesis
+AU  - Baines, Robert
+AU  - Patiballa, Sree Kalyan
+AU  - Booth, Joran
+AU  - Ramirez, Luis
+AU  - Sipple, Thomas
+AU  - Garcia, Andonny
+AU  - Fish, Frank
+AU  - Kramer-Bottiglio, Rebecca
+PY  - 2022
+T2  - Nature
+VL  - 610
+IS  - 7931
+SP  - 283
+EP  - 289
+DO  - 10.1038/s41586-022-05188-w
+UR  - https://doi.org/10.1038/s41586-022-05188-w
+LA  - en
+KW  - 仿生与机构
+KW  - 变形与可重构机构
+KW  - 多域与混合运动
+KW  - 期刊论文
+N1  - 仿龟机器人用同一组肢体在腿和鳍之间切换，适合比较水陆运动效率。
+ER  - 
+
+TY  - JOUR
+TI  - Embedded shape morphing for morphologically adaptive robots
+AU  - Sun, Jiefeng
+AU  - Lerner, Elisha
+AU  - Tighe, Brandon
+AU  - Middlemist, Clint
+AU  - Zhao, Jianguo
+PY  - 2023
+T2  - Nature Communications
+VL  - 14
+IS  - 1
+SP  - 6023
+DO  - 10.1038/s41467-023-41708-6
+UR  - https://doi.org/10.1038/s41467-023-41708-6
+LA  - en
+KW  - 仿生与机构
+KW  - 变形与可重构机构
+KW  - 期刊论文
+N1  - 把自适应夹爪、可变躯干四足机器人和两栖机器人放在同一设计框架下比较。
+ER  - 
+
+TY  - JOUR
+TI  - Adaptive hierarchical origami-based metastructures
+AU  - Li, Yanbin
+AU  - Di Lallo, Antonio
+AU  - Zhu, Junxi
+AU  - Chi, Yinding
+AU  - Su, Hao
+AU  - Yin, Jie
+PY  - 2024
+T2  - Nature Communications
+VL  - 15
+IS  - 1
+SP  - 6247
+DO  - 10.1038/s41467-024-50497-5
+UR  - https://doi.org/10.1038/s41467-024-50497-5
+LA  - en
+KW  - 仿生与机构
+KW  - 变形与可重构机构
+KW  - 折纸与剪纸机器人
+KW  - 期刊论文
+N1  - 研究层级折纸机构的构型组合，关注无系绳机器人如何切换步态和前进方向。
+ER  - 
+
+TY  - JOUR
+TI  - An agile multimodal microrobot with architected passively morphing wheels
+AU  - Lai, Yuchen
+AU  - Zang, Chuanqi
+AU  - Luo, Guoquan
+AU  - Xu, Shiwei
+AU  - Bo, Renheng
+AU  - Zhao, Jianzhong
+AU  - Yang, Youzhou
+AU  - Jin, Tianqi
+AU  - Lan, Yu
+AU  - Wang, Yuejiao
+AU  - Wen, Li
+AU  - Pang, Wenbo
+AU  - Zhang, Yihui
+PY  - 2024
+T2  - Science Advances
+VL  - 10
+IS  - 51
+SP  - eadp1176
+DO  - 10.1126/sciadv.adp1176
+UR  - https://doi.org/10.1126/sciadv.adp1176
+LA  - en
+KW  - 仿生与机构
+KW  - 变形与可重构机构
+KW  - 轮腿与腿部重构
+KW  - 期刊论文
+N1  - 看被动车轮结构如何在不同形态间切换，减少对独立变形驱动器的需求。
+ER  - 
+
+TY  - JOUR
+TI  - Robotic locomotion through active and passive morphological adaptation in extreme outdoor environments
+AU  - Polzin, Max
+AU  - Guan, Qinghua
+AU  - Hughes, Josie
+PY  - 2025
+T2  - Science Robotics
+VL  - 10
+IS  - 99
+SP  - eadp6419
+DO  - 10.1126/scirobotics.adp6419
+UR  - https://doi.org/10.1126/scirobotics.adp6419
+LA  - en
+KW  - 仿生与机构
+KW  - 变形与可重构机构
+KW  - 期刊论文
+KW  - 2025–2026
+N1  - 从真实户外实验比较主动重构与被动顺应对复杂地形通过性的作用。
+ER  - 
+
+TY  - JOUR
+TI  - 陆空多模态机器人技术研究现状及展望
+AU  - 李欣茹
+AU  - 王家添
+AU  - 陈一同
+AU  - 金艺畅
+AU  - 丁希仑
+AU  - 张容静
+AU  - 王成才
+PY  - 2026
+T2  - 自动化学报
+VL  - 52
+IS  - 5
+SP  - 909
+EP  - 931
+DO  - 10.16383/j.aas.c250681
+UR  - https://www.aas.net.cn/cn/article/doi/10.16383/j.aas.c250681
+LA  - zh-CN
+KW  - 仿生与机构
+KW  - 陆空与跳飞
+KW  - 期刊论文
+KW  - 优先读
+KW  - 综述与导读
+KW  - 2025–2026
+KW  - 2026
+KW  - 中文
+N1  - 中文综述，先了解构型设计、运动建模、模态切换和规划控制，再按代表样机深入阅读。
+ER  - 
+
+TY  - JOUR
+TI  - Multimodal Locomotion: Next Generation Aerial–Terrestrial Mobile Robotics
+AU  - Ramirez, Jane Pauline
+AU  - Hamaza, Salua
+PY  - 2025
+T2  - Advanced Intelligent Systems
+VL  - 7
+IS  - 7
+SP  - 2300327
+DO  - 10.1002/aisy.202300327
+UR  - https://doi.org/10.1002/aisy.202300327
+LA  - en
+KW  - 仿生与机构
+KW  - 陆空与跳飞
+KW  - 期刊论文
+KW  - 综述与导读
+KW  - 2025–2026
+N1  - 系统梳理陆空多模态机器人的形态、执行器与控制方法，适合比较不同设计取舍。
+ER  - 
+
+TY  - JOUR
+TI  - A biologically inspired micro-vehicle capable of aerial and terrestrial locomotion
+AU  - Bachmann, Richard J.
+AU  - Boria, Frank J.
+AU  - Vaidyanathan, Ravi
+AU  - Ifju, Peter G.
+AU  - Quinn, Roger D.
+PY  - 2009
+T2  - Mechanism and Machine Theory
+VL  - 44
+IS  - 3
+SP  - 513
+EP  - 526
+DO  - 10.1016/j.mechmachtheory.2008.08.008
+UR  - https://doi.org/10.1016/j.mechmachtheory.2008.08.008
+LA  - en
+KW  - 仿生与机构
+KW  - 陆空与跳飞
+KW  - 期刊论文
+N1  - 早期微型陆空机器人的代表，比较机翼、关节和足部的被动柔顺设计。
+ER  - 
+
+TY  - CONF
+TI  - The EPFL jumpglider: A hybrid jumping and gliding robot with rigid or folding wings
+AU  - Kovac, Mirko
+AU  - Wassim-Hraiz
+AU  - Fauria, Oriol
+AU  - Zufferey, Jean-Christophe
+AU  - Floreano, Dario
+PY  - 2011
+T2  - 2011 IEEE International Conference on Robotics and Biomimetics
+C3  - 2011 IEEE International Conference on Robotics and Biomimetics
+SP  - 1503
+EP  - 1508
+DO  - 10.1109/ROBIO.2011.6181502
+UR  - https://doi.org/10.1109/ROBIO.2011.6181502
+LA  - en
+KW  - 仿生与机构
+KW  - 陆空与跳飞
+KW  - 会议论文
+N1  - 比较刚性翼与折叠翼在微型跳跃滑翔机器人上的应用，关注收纳尺寸和滑翔距离。
+ER  - 
+
+TY  - CONF
+TI  - Design and experimental validation of HyTAQ, a Hybrid Terrestrial and Aerial Quadrotor
+AU  - Kalantari, Arash
+AU  - Spenko, Matthew
+PY  - 2013
+T2  - 2013 IEEE International Conference on Robotics and Automation
+C3  - 2013 IEEE International Conference on Robotics and Automation
+SP  - 4445
+EP  - 4450
+DO  - 10.1109/ICRA.2013.6631208
+UR  - https://doi.org/10.1109/ICRA.2013.6631208
+LA  - en
+KW  - 仿生与机构
+KW  - 陆空与跳飞
+KW  - 会议论文
+N1  - 观察滚笼如何复用四旋翼推力实现地面运动，并比较滚行与飞行的能耗。
+ER  - 
+
+TY  - JOUR
+TI  - A bioinspired multi-modal flying and walking robot
+AU  - Daler, Ludovic
+AU  - Mintchev, Stefano
+AU  - Stefanini, Cesare
+AU  - Floreano, Dario
+PY  - 2015
+T2  - Bioinspiration & Biomimetics
+VL  - 10
+IS  - 1
+SP  - 016005
+DO  - 10.1088/1748-3190/10/1/016005
+UR  - https://doi.org/10.1088/1748-3190/10/1/016005
+LA  - en
+KW  - 仿生与机构
+KW  - 陆空与跳飞
+KW  - 期刊论文
+N1  - DALER 将机翼兼作地面行走肢体，适合研究飞行部件复用与机构减重。
+ER  - 
+
+TY  - JOUR
+TI  - Jump stabilization and landing control by wing-spreading of a locust-inspired jumper
+AU  - Beck, Avishai
+AU  - Zaitsev, Valentin
+AU  - Hanan, Uri Ben
+AU  - Kosa, Gabor
+AU  - Ayali, Amir
+AU  - Weiss, Avi
+PY  - 2017
+T2  - Bioinspiration & Biomimetics
+VL  - 12
+IS  - 6
+SP  - 066006
+DO  - 10.1088/1748-3190/aa8ceb
+UR  - https://doi.org/10.1088/1748-3190/aa8ceb
+LA  - en
+KW  - 仿生与机构
+KW  - 陆空与跳飞
+KW  - 期刊论文
+N1  - 用仿蝗虫跳跃机器人分析展翼时机对空中稳定与落地姿态的影响。
+ER  - 
+
+TY  - JOUR
+TI  - Design and demonstration of a bio-inspired flapping-wing-assisted jumping robot
+AU  - Truong, Ngoc Thien
+AU  - Phan, Hoang Vu
+AU  - Park, Hoon Cheol
+PY  - 2019
+T2  - Bioinspiration & Biomimetics
+VL  - 14
+IS  - 3
+SP  - 036010
+DO  - 10.1088/1748-3190/aafff5
+UR  - https://doi.org/10.1088/1748-3190/aafff5
+LA  - en
+KW  - 仿生与机构
+KW  - 陆空与跳飞
+KW  - 期刊论文
+N1  - Jump-flapper 把昆虫弹跳与扑翼结合，适合分析起跳之后的气动增益。
+ER  - 
+
+TY  - JOUR
+TI  - Development and experiments of a bio-inspired robot with multi-mode in aerial and terrestrial locomotion
+AU  - Shin, Won Dong
+AU  - Park, Jaejun
+AU  - Park, Hae-Won
+PY  - 2019
+T2  - Bioinspiration & Biomimetics
+VL  - 14
+IS  - 5
+SP  - 056009
+DO  - 10.1088/1748-3190/ab2ab7
+UR  - https://doi.org/10.1088/1748-3190/ab2ab7
+LA  - en
+KW  - 仿生与机构
+KW  - 陆空与跳飞
+KW  - 期刊论文
+N1  - 以鼯鼠为原型研究柔性翼膜与多足步态的配合，兼顾滑翔和地面运动。
+ER  - 
+
+TY  - JOUR
+TI  - A bipedal walking robot that can fly, slackline, and skateboard
+AU  - Kim, Kyunam
+AU  - Spieler, Patrick
+AU  - Lupu, Elena-Sorina
+AU  - Ramezani, Alireza
+AU  - Chung, Soon-Jo
+PY  - 2021
+T2  - Science Robotics
+VL  - 6
+IS  - 59
+SP  - eabf8136
+DO  - 10.1126/scirobotics.abf8136
+UR  - https://doi.org/10.1126/scirobotics.abf8136
+LA  - en
+KW  - 仿生与机构
+KW  - 陆空与跳飞
+KW  - 期刊论文
+N1  - LEONARDO 借助旋翼与双足协同保持平衡，适合研究踏步、悬停和切换控制。
+ER  - 
+
+TY  - JOUR
+TI  - Multi-Modal Mobility Morphobot (M4) with appendage repurposing for locomotion plasticity enhancement
+AU  - Sihite, Eric
+AU  - Kalantari, Arash
+AU  - Nemovi, Reza
+AU  - Ramezani, Alireza
+AU  - Gharib, Morteza
+PY  - 2023
+T2  - Nature Communications
+VL  - 14
+IS  - 1
+SP  - 3323
+DO  - 10.1038/s41467-023-39018-y
+UR  - https://doi.org/10.1038/s41467-023-39018-y
+LA  - en
+KW  - 仿生与机构
+KW  - 陆空与跳飞
+KW  - 期刊论文
+N1  - M4 通过重构肢体在滚行、步行和飞行中复用执行部件，适合分析机械自由度分配。
+ER  - 
+
+TY  - JOUR
+TI  - An agile monopedal hopping quadcopter with synergistic hybrid locomotion
+AU  - Bai, Songnan
+AU  - Pan, Qiqi
+AU  - Ding, Runze
+AU  - Jia, Huaiyuan
+AU  - Yang, Zhengbao
+AU  - Chirarattananon, Pakpong
+PY  - 2024
+T2  - Science Robotics
+VL  - 9
+IS  - 89
+SP  - eadi8912
+DO  - 10.1126/scirobotics.adi8912
+UR  - https://doi.org/10.1126/scirobotics.adi8912
+LA  - en
+KW  - 仿生与机构
+KW  - 陆空与跳飞
+KW  - 期刊论文
+N1  - 研究单腿弹跳和四旋翼推力的协同，关注连续跳跃中的高度与机动性。
+ER  - 
+
+TY  - JOUR
+TI  - Fast ground-to-air transition with avian-inspired multifunctional legs
+AU  - Shin, Won Dong
+AU  - Phan, Hoang-Vu
+AU  - Daley, Monica A.
+AU  - Ijspeert, Auke J.
+AU  - Floreano, Dario
+PY  - 2024
+T2  - Nature
+VL  - 636
+IS  - 8041
+SP  - 86
+EP  - 91
+DO  - 10.1038/s41586-024-08228-9
+UR  - https://doi.org/10.1038/s41586-024-08228-9
+LA  - en
+KW  - 仿生与机构
+KW  - 陆空与跳飞
+KW  - 起降与栖息
+KW  - 期刊论文
+KW  - 优先读
+N1  - RAVEN 以鸟式多功能腿实现步行、跳跃与起飞，重点看腿身质量分配和离地初速度。
+ER  - 
+
+TY  - JOUR
+TI  - Hybrid locomotion at the insect scale: Combined flying and jumping for enhanced efficiency and versatility
+AU  - Hsiao, Yi-Hsuan
+AU  - Bai, Songnan
+AU  - Guan, Zhongtao
+AU  - Kim, Suhan
+AU  - Ren, Zhijian
+AU  - Chirarattananon, Pakpong
+AU  - Chen, Yufeng
+PY  - 2025
+T2  - Science Advances
+VL  - 11
+IS  - 15
+SP  - eadu4474
+DO  - 10.1126/sciadv.adu4474
+UR  - https://doi.org/10.1126/sciadv.adu4474
+LA  - en
+KW  - 仿生与机构
+KW  - 陆空与跳飞
+KW  - 期刊论文
+KW  - 2025–2026
+N1  - 将伸缩腿与亚克级扑翼机器人结合，比较连续跳跃与持续飞行的能耗及越障能力。
+ER  - 
+
+TY  - JOUR
+TI  - A Compact Reconfigurable Terrestrial-Aerial Robot With Foldable Mechanisms for Rolling, Crawling, and Flying
+AU  - Chang, Qing
+AU  - Zhao, Xiangyun
+AU  - Ren, Hongsheng
+AU  - Li, Haifeng
+AU  - Wang, Xuehao
+PY  - 2025
+T2  - IEEE Robotics and Automation Letters
+VL  - 10
+IS  - 8
+SP  - 8459
+EP  - 8466
+DO  - 10.1109/LRA.2025.3585395
+UR  - https://doi.org/10.1109/LRA.2025.3585395
+LA  - en
+KW  - 仿生与机构
+KW  - 陆空与跳飞
+KW  - 变形与可重构机构
+KW  - 期刊论文
+KW  - 2025–2026
+N1  - 连杆折叠机构与可伸缩尾部支持滚行、爬行和飞行，适合研究轮腿与陆空切换的耦合。
+ER  - 
+
+TY  - JOUR
+TI  - Aerial and ground locomotion of winged drones powered by a single actuator
+AU  - Shin, Won Dong
+AU  - Phan, Hoang-Vu
+AU  - Jeger, Simon L.
+AU  - Bonato, Tristan
+AU  - Ijspeert, Auke J.
+AU  - Floreano, Dario
+PY  - 2026
+T2  - npj Robotics
+VL  - 4
+IS  - 1
+SP  - 51
+DO  - 10.1038/s44182-026-00108-w
+UR  - https://doi.org/10.1038/s44182-026-00108-w
+LA  - en
+KW  - 仿生与机构
+KW  - 陆空与跳飞
+KW  - 期刊论文
+KW  - 2025–2026
+KW  - 2026
+N1  - 用单个执行器驱动地面运动和飞行，重点看传动分配、弹簧释放与两种起飞方式。
+ER  - 
+
+TY  - JOUR
+TI  - Bio-inspired takeoff mechanism for flapping-wing micro aerial vehicles
+AU  - Hammad, Ahmad
+AU  - Tsagkaris, Michail
+AU  - Bouhajeb, Abdelhamid
+AU  - Armanini, Sophie F
+PY  - 2026
+T2  - Bioinspiration & Biomimetics
+VL  - 21
+IS  - 5
+SP  - 056030
+DO  - 10.1088/1748-3190/aeb0ec
+UR  - https://doi.org/10.1088/1748-3190/aeb0ec
+LA  - en
+KW  - 仿生与机构
+KW  - 陆空与跳飞
+KW  - 期刊论文
+KW  - 2025–2026
+KW  - 2026
+N1  - 在系留条件下测试扑翼飞行器的弹簧起跳机构，分析起跳角对高度与前进速度的影响。
+ER  - 
+
+TY  - JOUR
+TI  - 水空两栖跨介质无人飞行器研究现状
+AU  - 杨兴帮
+AU  - 梁建宏
+AU  - 文力
+AU  - 王田苗
+PY  - 2018
+T2  - 机器人
+VL  - 40
+IS  - 1
+SP  - 102
+EP  - 114
+DO  - 10.13973/j.cnki.robot.170241
+UR  - https://robot.sia.cn/cn/article/doi/10.13973/j.cnki.robot.170241
+LA  - zh-CN
+KW  - 仿生与机构
+KW  - 水空跨域
+KW  - 期刊论文
+KW  - 综述与导读
+KW  - 中文
+N1  - 中文综述，从典型样机和入水、出水方式入门，便于辨别水面运动与真正潜航的技术差别。
+ER  - 
+
+TY  - JOUR
+TI  - Launching the AquaMAV: bioinspired design for aerial–aquatic robotic platforms
+AU  - Siddall, R
+AU  - Kovač, M
+PY  - 2014
+T2  - Bioinspiration & Biomimetics
+VL  - 9
+IS  - 3
+SP  - 031001
+DO  - 10.1088/1748-3182/9/3/031001
+UR  - https://doi.org/10.1088/1748-3182/9/3/031001
+LA  - en
+KW  - 仿生与机构
+KW  - 水空跨域
+KW  - 期刊论文
+KW  - 综述与导读
+N1  - 从潜水鸟等生物原型梳理入水、潜航和离水机制，解释折叠翼和水面起飞的设计约束。
+ER  - 
+
+TY  - JOUR
+TI  - Jumping on water: Surface tension–dominated jumping of water striders and robotic insects
+AU  - Koh, Je-Sung
+AU  - Yang, Eunjin
+AU  - Jung, Gwang-Pil
+AU  - Jung, Sun-Pill
+AU  - Son, Jae Hak
+AU  - Lee, Sang-Im
+AU  - Jablonski, Piotr G.
+AU  - Wood, Robert J.
+AU  - Kim, Ho-Young
+AU  - Cho, Kyu-Jin
+PY  - 2015
+T2  - Science
+VL  - 349
+IS  - 6247
+SP  - 517
+EP  - 521
+DO  - 10.1126/science.aab1637
+UR  - https://doi.org/10.1126/science.aab1637
+LA  - en
+KW  - 仿生与机构
+KW  - 水空跨域
+KW  - 期刊论文
+N1  - 借水黾和仿生昆虫研究足部如何利用表面张力从水面起跳，适合分析跨域瞬间的受力。
+ER  - 
+
+TY  - JOUR
+TI  - A biologically inspired, flapping-wing, hybrid aerial-aquatic microrobot
+AU  - Chen, Yufeng
+AU  - Wang, Hongqiang
+AU  - Helbling, E. Farrell
+AU  - Jafferis, Noah T.
+AU  - Zufferey, Raphael
+AU  - Ong, Aaron
+AU  - Ma, Kevin
+AU  - Gravish, Nicholas
+AU  - Chirarattananon, Pakpong
+AU  - Kovac, Mirko
+AU  - Wood, Robert J.
+PY  - 2017
+T2  - Science Robotics
+VL  - 2
+IS  - 11
+SP  - eaao5619
+DO  - 10.1126/scirobotics.aao5619
+UR  - https://doi.org/10.1126/scirobotics.aao5619
+LA  - en
+KW  - 仿生与机构
+KW  - 水空跨域
+KW  - 期刊论文
+N1  - 昆虫尺度水空扑翼机器人的代表作，重点看飞行、游动和脱离水面时的尺度效应。
+ER  - 
+
+TY  - JOUR
+TI  - Consecutive aquatic jump-gliding with water-reactive fuel
+AU  - Zufferey, R.
+AU  - Ancel, A. Ortega
+AU  - Farinha, A.
+AU  - Siddall, R.
+AU  - Armanini, S. F.
+AU  - Nasr, M.
+AU  - Brahmal, R. V.
+AU  - Kennedy, G.
+AU  - Kovac, M.
+PY  - 2019
+T2  - Science Robotics
+VL  - 4
+IS  - 34
+SP  - eaax7330
+DO  - 10.1126/scirobotics.aax7330
+UR  - https://doi.org/10.1126/scirobotics.aax7330
+LA  - en
+KW  - 仿生与机构
+KW  - 水空跨域
+KW  - 期刊论文
+N1  - 从连续出水滑翔的试验理解跨介质推进的瞬时功率需求与滑翔过渡。
+ER  - 
+
+TY  - JOUR
+TI  - Aerial-aquatic robots capable of crossing the air-water boundary and hitchhiking on surfaces
+AU  - Li, Lei
+AU  - Wang, Siqi
+AU  - Zhang, Yiyuan
+AU  - Song, Shanyuan
+AU  - Wang, Chuqian
+AU  - Tan, Shaochang
+AU  - Zhao, Wei
+AU  - Wang, Gang
+AU  - Sun, Wenguang
+AU  - Yang, Fuqiang
+AU  - Liu, Jiaqi
+AU  - Chen, Bohan
+AU  - Xu, Haoyuan
+AU  - Nguyen, Pham
+AU  - Kovac, Mirko
+AU  - Wen, Li
+PY  - 2022
+T2  - Science Robotics
+VL  - 7
+IS  - 66
+SP  - eabm6695
+DO  - 10.1126/scirobotics.abm6695
+UR  - https://doi.org/10.1126/scirobotics.abm6695
+LA  - en
+KW  - 仿生与机构
+KW  - 水空跨域
+KW  - 期刊论文
+N1  - 观察桨叶被动变形与仿生吸附如何结合，支持空中飞行、水下游动和表面附着。
+ER  - 
+
+TY  - JOUR
+TI  - Platform development and gliding optimization of a robotic flying fish with morphing pectoral fins
+AU  - Chen, Di
+AU  - Wu, Zhengxing
+AU  - Dong, Huijie
+AU  - Meng, Yan
+AU  - Yu, Junzhi
+PY  - 2023
+T2  - Bioinspiration & Biomimetics
+VL  - 18
+IS  - 3
+SP  - 036010
+DO  - 10.1088/1748-3190/acce86
+UR  - https://doi.org/10.1088/1748-3190/acce86
+LA  - en
+KW  - 仿生与机构
+KW  - 水空跨域
+KW  - 期刊论文
+N1  - 研究仿飞鱼胸鳍的可变形结构与滑翔性能，适合对照折展翼设计。
+ER  - 
+
+TY  - JOUR
+TI  - Nezha‐SeaDart: A tail‐sitting fixed‐wing vertical takeoff and landing hybrid aerial underwater vehicle
+AU  - Jin, Yufei
+AU  - Zeng, Zheng
+AU  - Lian, Lian
+PY  - 2025
+T2  - Journal of Field Robotics
+VL  - 42
+IS  - 1
+SP  - 137
+EP  - 152
+DO  - 10.1002/rob.22399
+UR  - https://doi.org/10.1002/rob.22399
+LA  - en
+KW  - 仿生与机构
+KW  - 水空跨域
+KW  - 期刊论文
+KW  - 2025–2026
+N1  - 以尾座式固定翼跨介质平台研究垂直起降、出水与水空推进系统复用。
+ER  - 
+
+TY  - JOUR
+TI  - JingWei: A Waterfowl-Inspired Flapping-Wing Robot With Multimodal Aerial-Aquatic Mobility
+AU  - Wu, Chaofeng
+AU  - Xiao, Yiming
+AU  - Zhao, Jiaxin
+AU  - Cui, Feng
+AU  - Wu, Xiaosheng
+AU  - Liu, Wu
+PY  - 2025
+T2  - IEEE Robotics and Automation Letters
+VL  - 10
+IS  - 10
+SP  - 11046
+EP  - 11053
+DO  - 10.1109/LRA.2025.3606355
+UR  - https://doi.org/10.1109/LRA.2025.3606355
+LA  - en
+KW  - 仿生与机构
+KW  - 水空跨域
+KW  - 期刊论文
+KW  - 2025–2026
+N1  - 仿水鸟扑翼平台将飞行控制与柔顺脚蹼划水结合，适合研究不对称刚度铰链。
+ER  - 
+
+TY  - JOUR
+TI  - Leaping out of the water: Aerial-aquatic locomotion with flapping wings
+AU  - Zufferey, Raphael
+AU  - Jeger, Simon L.
+AU  - Hüsser, Moritz
+AU  - Ruiz, Fernando
+AU  - Lapsansky, Anthony
+AU  - Ijspeert, Auke
+AU  - Floreano, Dario
+PY  - 2026
+T2  - Science
+VL  - 393
+IS  - 6807
+SP  - 207
+EP  - 211
+DO  - 10.1126/science.aeb6744
+UR  - https://doi.org/10.1126/science.aeb6744
+LA  - en
+KW  - 仿生与机构
+KW  - 水空跨域
+KW  - 扑翼与变形飞行
+KW  - 期刊论文
+KW  - 优先读
+KW  - 2025–2026
+KW  - 2026
+N1  - 对照潜水鸟和扑翼机器人，考察同一副翅膀如何兼顾飞行、潜水、游泳和跃出水面。
+ER  - 
+
+TY  - JOUR
+TI  - 水陆两栖仿生机器人构形、运动机理及建模控制综述
+AU  - 张建
+AU  - 周俊杰
+AU  - 苑士华
+AU  - 荆崇波
+PY  - 2023
+T2  - 机器人
+VL  - 45
+IS  - 3
+SP  - 367
+EP  - 384
+DO  - 10.13973/j.cnki.robot.210428
+UR  - https://robot.sia.cn/cn/article/doi/10.13973/j.cnki.robot.210428
+LA  - zh-CN
+KW  - 仿生与机构
+KW  - 水陆两栖
+KW  - 期刊论文
+KW  - 优先读
+KW  - 综述与导读
+KW  - 中文
+N1  - 中文综述，按腿、轮腿与鳍、蛇形和球形机构比较推进建模和多环境控制。
+ER  - 
+
+TY  - JOUR
+TI  - Amphibious and Sprawling Locomotion: From Biology to Robotics and Back
+AU  - Ijspeert, Auke J.
+PY  - 2020
+T2  - Annual Review of Control, Robotics, and Autonomous Systems
+VL  - 3
+IS  - 1
+SP  - 173
+EP  - 193
+DO  - 10.1146/annurev-control-091919-095731
+UR  - https://doi.org/10.1146/annurev-control-091919-095731
+LA  - en
+KW  - 仿生与机构
+KW  - 水陆两栖
+KW  - 期刊论文
+KW  - 综述与导读
+N1  - 从生物学和机器人实验双向解释两栖运动，重点看躯干弯曲和四肢协调。
+ER  - 
+
+TY  - JOUR
+TI  - AQUA: An Amphibious Autonomous Robot
+AU  - Dudek, Gregory
+AU  - Giguere, Philippe
+AU  - Prahacs, Chris
+AU  - Saunderson, Shane
+AU  - Sattar, Junaed
+AU  - Torres-Mendez, Luz-abril
+AU  - Jenkin, Michael
+AU  - German, Andrew
+AU  - Hogue, Andrew
+AU  - Ripsman, Arlene
+AU  - Zacher, Jim
+AU  - Milios, Evangelos
+AU  - Liu, Hui
+AU  - Zhang, Pifu
+AU  - Buehler, Marti
+AU  - Georgiades, Christina
+PY  - 2007
+T2  - Computer
+VL  - 40
+IS  - 1
+SP  - 46
+EP  - 53
+DO  - 10.1109/MC.2007.6
+UR  - https://doi.org/10.1109/MC.2007.6
+LA  - en
+KW  - 仿生与机构
+KW  - 水陆两栖
+KW  - 期刊论文
+N1  - AQUA 从六足平台演化而来，展示同一组腿如何承担岸上行走、水下推进和海底步行。
+ER  - 
+
+TY  - JOUR
+TI  - From Swimming to Walking with a Salamander Robot Driven by a Spinal Cord Model
+AU  - Ijspeert, Auke Jan
+AU  - Crespi, Alessandro
+AU  - Ryczko, Dimitri
+AU  - Cabelguen, Jean-Marie
+PY  - 2007
+T2  - Science
+VL  - 315
+IS  - 5817
+SP  - 1416
+EP  - 1420
+DO  - 10.1126/science.1138353
+UR  - https://doi.org/10.1126/science.1138353
+LA  - en
+KW  - 仿生与机构
+KW  - 水陆两栖
+KW  - 期刊论文
+KW  - 优先读
+KW  - Crossref 被引≥500
+N1  - 以仿蝾螈机器人的脊髓神经模型解释从游泳到步行的节律转换。
+ER  - 
+
+TY  - JOUR
+TI  - Controllable water surface to underwater transition through electrowetting in a hybrid terrestrial-aquatic microrobot
+AU  - Chen, Yufeng
+AU  - Doshi, Neel
+AU  - Goldberg, Benjamin
+AU  - Wang, Hongqiang
+AU  - Wood, Robert J.
+PY  - 2018
+T2  - Nature Communications
+VL  - 9
+IS  - 1
+SP  - 2495
+DO  - 10.1038/s41467-018-04855-9
+UR  - https://doi.org/10.1038/s41467-018-04855-9
+LA  - en
+KW  - 仿生与机构
+KW  - 水陆两栖
+KW  - 期刊论文
+N1  - 在微型四足机器人的足端利用电润湿主动穿越水面，展示小尺度界面控制。
+ER  - 
+
+TY  - JOUR
+TI  - Variable stiffness morphing limb for amphibious legged robots inspired by chelonian environmental adaptations
+AU  - Baines, Robert
+AU  - Freeman, Simon
+AU  - Fish, Frank
+AU  - Kramer-Bottiglio, Rebecca
+PY  - 2020
+T2  - Bioinspiration & Biomimetics
+VL  - 15
+IS  - 2
+SP  - 025002
+DO  - 10.1088/1748-3190/ab68e8
+UR  - https://doi.org/10.1088/1748-3190/ab68e8
+LA  - en
+KW  - 仿生与机构
+KW  - 水陆两栖
+KW  - 变形与可重构机构
+KW  - 期刊论文
+N1  - 将海龟鳍肢与陆龟承重腿结合，定量分析可变刚度如何改善水动力与支撑性能。
+ER  - 
+
+TY  - JOUR
+TI  - A Multimodal Amphibious Robot Driven by Soft Electrohydraulic Flippers
+AU  - Fang, Fuyi
+AU  - Zhou, Junfeng
+AU  - Zhang, Yuanzhen
+AU  - Yi, Yanran
+AU  - Huang, Zhen
+AU  - Feng, Yicheng
+AU  - Tao, Kai
+AU  - Li, Wenbo
+AU  - Zhang, Wenming
+PY  - 2025
+T2  - Cyborg and Bionic Systems
+VL  - 6
+SP  - 0253
+DO  - 10.34133/cbsystems.0253
+UR  - https://doi.org/10.34133/cbsystems.0253
+LA  - en
+KW  - 仿生与机构
+KW  - 水陆两栖
+KW  - 期刊论文
+KW  - 2025–2026
+N1  - 用三个软体电液鳍肢实现爬行和游泳，适合研究同一推进机构的不同驱动节律。
+ER  - 
+
+TY  - JOUR
+TI  - Inertia-driven amphibious robot with asymmetric microundulatory fin arrays
+AU  - Tang, Lingqi
+AU  - Yang, Yongzun
+AU  - Li, Bing
+AU  - Zhang, Bingfu
+AU  - He, Qiguang
+AU  - Ren, Hongliang
+AU  - Li, Yao
+PY  - 2026
+T2  - Science Advances
+VL  - 12
+IS  - 8
+SP  - eaea2222
+DO  - 10.1126/sciadv.aea2222
+UR  - https://doi.org/10.1126/sciadv.aea2222
+LA  - en
+KW  - 仿生与机构
+KW  - 水陆两栖
+KW  - 期刊论文
+KW  - 2025–2026
+KW  - 2026
+N1  - 以密封外壳内的惯性驱动配合被动鳍阵列，观察振幅和频率如何改变运动方式。
+ER  - 
+
+TY  - JOUR
+TI  - Amphibious passive adaptation in untethered soft robots
+AU  - Yin, Shukun
+AU  - Yao, Dickson R.
+AU  - Kim, Inho
+AU  - Zhou, Wenjie
+AU  - Heng, Wenzheng
+AU  - Li, Wenjian
+AU  - Tang, Songsong
+AU  - Ma, Xiaotian
+AU  - Xu, Yadong
+AU  - Kim, Gwangmook
+AU  - Han, Hong
+AU  - Fan, Kexin
+AU  - Daraio, Chiara
+AU  - Gao, Wei
+PY  - 2026
+T2  - Proceedings of the National Academy of Sciences
+VL  - 123
+IS  - 17
+SP  - e2532988123
+DO  - 10.1073/pnas.2532988123
+UR  - https://doi.org/10.1073/pnas.2532988123
+LA  - en
+KW  - 仿生与机构
+KW  - 水陆两栖
+KW  - 期刊论文
+KW  - 2025–2026
+KW  - 2026
+N1  - 利用水凝胶遇水膨胀被动展开鳍肢，适合研究环境触发的结构重构。
+ER  - 
+
+TY  - JOUR
+TI  - Bioinspired Origami Morphing Limbs for Amphibious Robot Locomotion
+AU  - Li, Yuxuan
+AU  - Mei, Siyu
+AU  - Yin, Rensong
+AU  - Liu, Chong
+AU  - Chen, Hui
+PY  - 2026
+T2  - Biomimetics
+VL  - 11
+IS  - 7
+SP  - 502
+DO  - 10.3390/biomimetics11070502
+UR  - https://doi.org/10.3390/biomimetics11070502
+LA  - en
+KW  - 仿生与机构
+KW  - 水陆两栖
+KW  - 折纸与剪纸机器人
+KW  - 期刊论文
+KW  - 2025–2026
+KW  - 2026
+N1  - 重点看厚板折纸肢体在步行、爬行、滚动和水下划桨之间的重构过程。
+ER  - 
+
+TY  - JOUR
+TI  - A Survey of Air-Land-Sea Robots
+AU  - Zhao, Wentao
+AU  - Zhang, Huiyong
+AU  - Zhu, Huizhong
+AU  - Shen, Yifan
+AU  - Zhang, Jin
+AU  - Wang, Qiang
+PY  - 2026
+T2  - Journal of Intelligent & Robotic Systems
+DO  - 10.1007/s10846-026-02489-4
+UR  - https://doi.org/10.1007/s10846-026-02489-4
+LA  - en
+KW  - 仿生与机构
+KW  - 多域与混合运动
+KW  - 期刊论文
+KW  - 综述与导读
+KW  - 2025–2026
+KW  - 2026
+N1  - 三栖机器人系统综述，比较功重比、跨介质控制、密封可靠性与自主决策等难点。
+ER  - 
+
+TY  - JOUR
+TI  - Multimodal Locomotion in Insect‐Inspired Microrobots: A Review of Strategies for Aerial, Surface, Aquatic, and Interfacial Motion
+AU  - Jovchevska, Mija
+AU  - Jayaram, Kaushik
+AU  - Xu, Nicole
+PY  - 2025
+T2  - Advanced Robotics Research
+SP  - e202500113
+DO  - 10.1002/adrr.202500113
+UR  - https://doi.org/10.1002/adrr.202500113
+LA  - en
+KW  - 仿生与机构
+KW  - 多域与混合运动
+KW  - 期刊论文
+KW  - 综述与导读
+KW  - 2025–2026
+N1  - 按空中、固体表面、水中与界面运动分类，梳理仿昆虫微型机器人的驱动选择和尺度约束。
+ER  - 
+
+TY  - JOUR
+TI  - Crawling, climbing, perching, and flying by FiBa soft robots
+AU  - Ching, Terry
+AU  - Lee, Joseph Zhi Wei
+AU  - Win, Shane Kyi Hla
+AU  - Win, Luke Soe Thura
+AU  - Sufiyan, Danial
+AU  - Lim, Charlotte Pei Xuan
+AU  - Nagaraju, Nidhi
+AU  - Toh, Yi-Chin
+AU  - Foong, Shaohui
+AU  - Hashimoto, Michinao
+PY  - 2024
+T2  - Science Robotics
+VL  - 9
+IS  - 92
+SP  - eadk4533
+DO  - 10.1126/scirobotics.adk4533
+UR  - https://doi.org/10.1126/scirobotics.adk4533
+LA  - en
+KW  - 仿生与机构
+KW  - 多域与混合运动
+KW  - 期刊论文
+N1  - 以不同软体模块组合实现爬行、攀爬、栖息和飞行，观察模块化如何扩展运动能力。
+ER  - 
+
+TY  - JOUR
+TI  - Reciprocal actuation core and modular robotic limbs for flying, swimming and running
+AU  - Li, Song
+AU  - Liu, Fangyuan
+AU  - Dong, Xin
+AU  - Xiang, Jinwu
+AU  - Li, Daochun
+AU  - Chirarattananon, Pakpong
+AU  - Tu, Zhan
+PY  - 2025
+T2  - Communications Engineering
+VL  - 4
+IS  - 1
+SP  - 71
+DO  - 10.1038/s44172-025-00404-7
+UR  - https://doi.org/10.1038/s44172-025-00404-7
+LA  - en
+KW  - 仿生与机构
+KW  - 多域与混合运动
+KW  - 期刊论文
+KW  - 2025–2026
+N1  - UniCore 以同一往复驱动核心搭配可更换的翼、鳍或腿，适合研究模块接口与传动复用。
+ER  - 
+
+TY  - JOUR
+TI  - TriphiBot: A Triphibious Robot Combining FOC-Based Propulsion With Eccentric Design
+AU  - Li, Xiangyu
+AU  - Lai, Tiancheng
+AU  - Lai, Mingwei
+AU  - Lin, Junxiao
+AU  - Zhang, Mengke
+AU  - Zhi, Junping
+AU  - Xu, Chao
+AU  - Gao, Fei
+AU  - Cao, Yanjun
+PY  - 2026
+T2  - IEEE/ASME Transactions on Mechatronics
+SP  - 1
+EP  - 11
+DO  - 10.1109/TMECH.2026.3732008
+UR  - https://doi.org/10.1109/TMECH.2026.3732008
+LA  - en
+KW  - 仿生与机构
+KW  - 多域与混合运动
+KW  - 期刊论文
+KW  - 2025–2026
+KW  - 2026
+N1  - 通过偏心重心和被动轮实现三栖运动，适合研究如何用结构布局降低推进系统复杂度。 另见 https://arxiv.org/abs/2602.01385
+ER  - 
+
+TY  - JOUR
+TI  - A Review on Reconfigurable Parallel Mechanisms: Design, Analysis and Challenge
+AU  - Wang, Lin
+AU  - Zhang, James W.
+AU  - Zhang, Dan
+PY  - 2025
+T2  - Engineering
+VL  - 47
+SP  - 100
+EP  - 116
+DO  - 10.1016/j.eng.2024.09.022
+UR  - https://doi.org/10.1016/j.eng.2024.09.022
+LA  - en
+KW  - 仿生与机构
+KW  - 变形与可重构机构
+KW  - 期刊论文
+KW  - 综述与导读
+KW  - 2025–2026
+N1  - 用并联机构设计、分析和挑战三条线梳理可重构机构的研究问题。
+ER  - 
+
+TY  - JOUR
+TI  - Mobility in Metamorphic Mechanisms of Foldable/Erectable Kinds
+AU  - Dai, J. S.
+AU  - Rees Jones, J.
+PY  - 1999
+T2  - Journal of Mechanical Design
+VL  - 121
+IS  - 3
+SP  - 375
+EP  - 382
+DO  - 10.1115/1.2829470
+UR  - https://doi.org/10.1115/1.2829470
+LA  - en
+KW  - 仿生与机构
+KW  - 变形与可重构机构
+KW  - 期刊论文
+N1  - 从可折展机构学习如何分析构态切换前后的自由度变化。
+ER  - 
+
+TY  - JOUR
+TI  - Geometric Analysis and Synthesis of the Metamorphic Robotic Hand
+AU  - Dai, Jian S.
+AU  - Wang, Delun
+PY  - 2007
+T2  - Journal of Mechanical Design
+VL  - 129
+IS  - 11
+SP  - 1191
+EP  - 1197
+DO  - 10.1115/1.2771576
+UR  - https://doi.org/10.1115/1.2771576
+LA  - en
+KW  - 仿生与机构
+KW  - 变形与可重构机构
+KW  - 期刊论文
+N1  - 从变胞机械手的几何分析与综合理解构型变化，思考怎样将思路迁移到腿部。
+ER  - 
+
+TY  - JOUR
+TI  - Singularity analysis of closed-loop kinematic chains
+AU  - Gosselin, C.
+AU  - Angeles, J.
+PY  - 1990
+T2  - IEEE Transactions on Robotics and Automation
+VL  - 6
+IS  - 3
+SP  - 281
+EP  - 290
+DO  - 10.1109/70.56660
+UR  - https://doi.org/10.1109/70.56660
+LA  - en
+KW  - 仿生与机构
+KW  - 闭链与连杆腿
+KW  - 期刊论文
+KW  - Crossref 被引≥500
+N1  - 闭链奇异性分类的基础文献，适合在检查腿部工作空间与死点时查阅。
+ER  - 
+
+TY  - JOUR
+TI  - Programming curvature using origami tessellations
+AU  - Dudte, Levi H.
+AU  - Vouga, Etienne
+AU  - Tachi, Tomohiro
+AU  - Mahadevan, L.
+PY  - 2016
+T2  - Nature Materials
+VL  - 15
+IS  - 5
+SP  - 583
+EP  - 588
+DO  - 10.1038/nmat4540
+UR  - https://doi.org/10.1038/nmat4540
+LA  - en
+KW  - 仿生与机构
+KW  - 折纸与剪纸机器人
+KW  - 期刊论文
+N1  - 理解如何由目标曲率反推折痕图案，为机器人折展表面设计打基础。
+ER  - 
+
+TY  - JOUR
+TI  - Automatic design and manufacture of robotic lifeforms
+AU  - Lipson, Hod
+AU  - Pollack, Jordan B.
+PY  - 2000
+T2  - Nature
+VL  - 406
+IS  - 6799
+SP  - 974
+EP  - 978
+DO  - 10.1038/35023115
+UR  - https://doi.org/10.1038/35023115
+LA  - en
+KW  - 仿生与机构
+KW  - 机构综合与协同设计
+KW  - 期刊论文
+KW  - Crossref 被引≥500
+N1  - 从自动设计到实物制造的早期案例，重点看仿真中优化的形态怎样变成可运动的样机。
+ER  - 
+
+TY  - JOUR
+TI  - RoboGrammar: graph grammar for terrain-optimized robot design
+AU  - Zhao, Allan
+AU  - Xu, Jie
+AU  - Konaković-Luković, Mina
+AU  - Hughes, Josephine
+AU  - Spielberg, Andrew
+AU  - Rus, Daniela
+AU  - Matusik, Wojciech
+PY  - 2020
+T2  - ACM Transactions on Graphics
+VL  - 39
+IS  - 6
+SP  - 1
+EP  - 16
+DO  - 10.1145/3414685.3417831
+UR  - https://doi.org/10.1145/3414685.3417831
+LA  - en
+KW  - 仿生与机构
+KW  - 机构综合与协同设计
+KW  - 期刊论文
+N1  - RoboGrammar 用图文法约束机器人构型搜索，适合考虑如何让地形任务反过来决定腿和躯干布局。
+ER  - 
+
+TY  - JOUR
+TI  - Computational design of mechanical characters
+AU  - Coros, Stelian
+AU  - Thomaszewski, Bernhard
+AU  - Noris, Gioacchino
+AU  - Sueda, Shinjiro
+AU  - Forberg, Moira
+AU  - Sumner, Robert W.
+AU  - Matusik, Wojciech
+AU  - Bickel, Bernd
+PY  - 2013
+T2  - ACM Transactions on Graphics
+VL  - 32
+IS  - 4
+SP  - 1
+EP  - 12
+DO  - 10.1145/2461912.2461953
+UR  - https://doi.org/10.1145/2461912.2461953
+LA  - en
+KW  - 仿生与机构
+KW  - 机构综合与协同设计
+KW  - 期刊论文
+N1  - 研究机械运动的自动生成，适合把多个部件的目标动作转化为传动设计。
+ER  - 
+
+TY  - JOUR
+TI  - Computational design of linkage-based characters
+AU  - Thomaszewski, Bernhard
+AU  - Coros, Stelian
+AU  - Gauge, Damien
+AU  - Megaro, Vittorio
+AU  - Grinspun, Eitan
+AU  - Gross, Markus
+PY  - 2014
+T2  - ACM Transactions on Graphics
+VL  - 33
+IS  - 4
+SP  - 1
+EP  - 9
+DO  - 10.1145/2601097.2601143
+UR  - https://doi.org/10.1145/2601097.2601143
+LA  - en
+KW  - 仿生与机构
+KW  - 机构综合与协同设计
+KW  - 期刊论文
+N1  - 从目标轨迹反求连杆机构，可借鉴到闭链腿足端轨迹的综合与优化。
+ER  - 
+
+TY  - MANSCPT
+TI  - Rapid Co-design of Task-Specialized Whegged Robots for Ad-Hoc Needs
+AU  - Madabushi, Varun
+AU  - Popek, Katie M.
+AU  - Knuth, Craig
+AU  - Mullins, Galen
+AU  - Bittner, Brian A.
+PY  - 2024
+M3  - arXiv preprint 2405.05096
+UR  - https://arxiv.org/abs/2405.05096
+LA  - en
+KW  - 仿生与机构
+KW  - 机构综合与协同设计
+KW  - Sim-to-Real
+KW  - 轮腿与腿部重构
+KW  - 预印本
+N1  - 按任务同时优化轮足机器人的结构与控制，关注从仿真搜索到快速制造的流程。
+ER  - 
+
+TY  - JOUR
+TI  - 面向机器人系统的虚实迁移强化学习综述
+AU  - 林谦
+AU  - 余超
+AU  - 伍夏威
+AU  - 董银昭
+AU  - 徐昕
+AU  - 张强
+AU  - 郭宪
+PY  - 2024
+T2  - 软件学报
+VL  - 35
+IS  - 2
+SP  - 711
+EP  - 738
+DO  - 10.13328/j.cnki.jos.007006
+UR  - https://www.jos.org.cn/jos/article/abstract/7006?st=article_issue
+LA  - zh-CN
+KW  - Sim-to-Real
+KW  - 虚实迁移综述
+KW  - 期刊论文
+KW  - 优先读
+KW  - 综述与导读
+KW  - 中文
+N1  - 从信息流向梳理模型优化、知识迁移和虚实迭代，适合先用中文建立概念框架。
+ER  - 
+
+TY  - JOUR
+TI  - The Reality Gap in Robotics: Challenges, Solutions, and Best Practices
+AU  - Aljalbout, Elie
+AU  - Xing, Jiaxu
+AU  - Romero, Angel
+AU  - Akinola, Iretiayo
+AU  - Garrett, Caelan Reed
+AU  - Heiden, Eric
+AU  - Gupta, Abhishek
+AU  - Hermans, Tucker
+AU  - Narang, Yashraj
+AU  - Fox, Dieter
+AU  - Scaramuzza, Davide
+AU  - Ramos, Fabio
+PY  - 2026
+T2  - Annual Review of Control, Robotics, and Autonomous Systems
+VL  - 9
+IS  - 1
+SP  - 403
+EP  - 432
+DO  - 10.1146/annurev-control-031924-100130
+UR  - https://doi.org/10.1146/annurev-control-031924-100130
+LA  - en
+KW  - Sim-to-Real
+KW  - 虚实迁移综述
+KW  - 期刊论文
+KW  - 优先读
+KW  - 综述与导读
+KW  - 2025–2026
+KW  - 2026
+N1  - 首选英文综述。按动力学、感知、执行器和系统设计定位误差，再选择迁移方法和评价指标。 另见 https://arxiv.org/abs/2510.20808
+ER  - 
+
+TY  - CONF
+TI  - Sim-to-Real Transfer in Deep Reinforcement Learning for Robotics: a Survey
+AU  - Zhao, Wenshuai
+AU  - Queralta, Jorge Pena
+AU  - Westerlund, Tomi
+PY  - 2020
+T2  - 2020 IEEE Symposium Series on Computational Intelligence (SSCI)
+C3  - 2020 IEEE Symposium Series on Computational Intelligence (SSCI)
+SP  - 737
+EP  - 744
+DO  - 10.1109/SSCI47803.2020.9308468
+UR  - https://doi.org/10.1109/SSCI47803.2020.9308468
+LA  - en
+KW  - Sim-to-Real
+KW  - 虚实迁移综述
+KW  - 会议论文
+KW  - 综述与导读
+KW  - Crossref 被引≥500
+N1  - 短篇入门，快速区分域随机化、域适应、模仿学习、元学习和知识蒸馏。 另见 https://arxiv.org/abs/2009.13303
+ER  - 
+
+TY  - JOUR
+TI  - Transferring policy of deep reinforcement learning from simulation to reality for robotics
+AU  - Ju, Hao
+AU  - Juan, Rongshun
+AU  - Gomez, Randy
+AU  - Nakamura, Keisuke
+AU  - Li, Guangliang
+PY  - 2022
+T2  - Nature Machine Intelligence
+VL  - 4
+IS  - 12
+SP  - 1077
+EP  - 1087
+DO  - 10.1038/s42256-022-00573-6
+UR  - https://doi.org/10.1038/s42256-022-00573-6
+LA  - en
+KW  - Sim-to-Real
+KW  - 虚实迁移综述
+KW  - 期刊论文
+KW  - 综述与导读
+N1  - 用示意图串联多种策略迁移思路，适合了解每种方法需要哪些真实数据。
+ER  - 
+
+TY  - JOUR
+TI  - Crossing the Reality Gap: A Survey on Sim-to-Real Transferability of Robot Controllers in Reinforcement Learning
+AU  - Salvato, Erica
+AU  - Fenu, Gianfranco
+AU  - Medvet, Eric
+AU  - Pellegrino, Felice Andrea
+PY  - 2021
+T2  - IEEE Access
+VL  - 9
+SP  - 153171
+EP  - 153187
+DO  - 10.1109/ACCESS.2021.3126658
+UR  - https://doi.org/10.1109/ACCESS.2021.3126658
+LA  - en
+KW  - Sim-to-Real
+KW  - 虚实迁移综述
+KW  - 期刊论文
+KW  - 综述与导读
+N1  - 以机器人控制器为中心，对比域随机化、对抗强化学习和迁移学习的适用条件。
+ER  - 
+
+TY  - JOUR
+TI  - Robot Learning From Randomized Simulations: A Review
+AU  - Muratore, Fabio
+AU  - Ramos, Fabio
+AU  - Turk, Greg
+AU  - Yu, Wenhao
+AU  - Gienger, Michael
+AU  - Peters, Jan
+PY  - 2022
+T2  - Frontiers in Robotics and AI
+VL  - 9
+SP  - 799893
+DO  - 10.3389/frobt.2022.799893
+UR  - https://doi.org/10.3389/frobt.2022.799893
+LA  - en
+KW  - Sim-to-Real
+KW  - 虚实迁移综述
+KW  - 期刊论文
+KW  - 优先读
+KW  - 综述与导读
+N1  - 域随机化专题综述，适合查找应随机化哪些参数、如何选择分布和更新范围。 另见 https://arxiv.org/abs/2111.00956
+ER  - 
+
+TY  - JOUR
+TI  - Sim2Real in Robotics and Automation: Applications and Challenges
+AU  - Hofer, Sebastian
+AU  - Bekris, Kostas
+AU  - Handa, Ankur
+AU  - Gamboa, Juan Camilo
+AU  - Mozifian, Melissa
+AU  - Golemo, Florian
+AU  - Atkeson, Chris
+AU  - Fox, Dieter
+AU  - Goldberg, Ken
+AU  - Leonard, John
+AU  - Karen Liu, C.
+AU  - Peters, Jan
+AU  - Song, Shuran
+AU  - Welinder, Peter
+AU  - White, Martha
+PY  - 2021
+T2  - IEEE Transactions on Automation Science and Engineering
+VL  - 18
+IS  - 2
+SP  - 398
+EP  - 400
+DO  - 10.1109/TASE.2021.3064065
+UR  - https://doi.org/10.1109/TASE.2021.3064065
+LA  - en
+KW  - Sim-to-Real
+KW  - 虚实迁移综述
+KW  - 期刊论文
+KW  - 综述与导读
+N1  - 从机器人和自动化应用出发，简要梳理仿真训练与真机部署之间的主要挑战。
+ER  - 
+
+TY  - CONF
+TI  - A Survey on Sim-to-Real Transfer Methods for Robotic Manipulation
+AU  - Pitkevich, Andrei
+AU  - Makarov, Ilya
+PY  - 2024
+T2  - 2024 IEEE 22nd Jubilee International Symposium on Intelligent Systems and Informatics (SISY)
+C3  - 2024 IEEE 22nd Jubilee International Symposium on Intelligent Systems and Informatics (SISY)
+SP  - 000259
+EP  - 000266
+DO  - 10.1109/SISY62279.2024.10737545
+UR  - https://doi.org/10.1109/SISY62279.2024.10737545
+LA  - en
+KW  - Sim-to-Real
+KW  - 虚实迁移综述
+KW  - 会议论文
+KW  - 综述与导读
+N1  - 聚焦机械臂操作，介绍视觉背景处理、三维表示和策略迁移。
+ER  - 
+
+TY  - JOUR
+TI  - Reinforcement learning in robotic systems : A review on sim-to-real transfer
+AU  - Tiwari, Rajesh
+AU  - Khapre, Shailesh
+AU  - Singh, Avantika
+PY  - 2026
+T2  - Robotics and Autonomous Systems
+VL  - 198
+SP  - 105327
+DO  - 10.1016/j.robot.2025.105327
+UR  - https://doi.org/10.1016/j.robot.2025.105327
+LA  - en
+KW  - Sim-to-Real
+KW  - 虚实迁移综述
+KW  - 期刊论文
+KW  - 综述与导读
+KW  - 2025–2026
+KW  - 2026
+N1  - 侧重物理仿真精度、执行器建模和机器人参数随机化，便于联系真实硬件。
+ER  - 
+
+TY  - JOUR
+TI  - A Survey of Robotic Navigation and Manipulation with Physics Simulators in the Era of Embodied AI
+AU  - Wong, Lik Hang Kenny
+AU  - Kang, Xueyang
+AU  - Bai, Kaixin
+AU  - Zhang, Jianwei
+PY  - 2026
+T2  - ACM Computing Surveys
+DO  - 10.1145/3856802
+UR  - https://doi.org/10.1145/3856802
+LA  - en
+KW  - Sim-to-Real
+KW  - 虚实迁移综述
+KW  - 期刊论文
+KW  - 综述与导读
+KW  - 2025–2026
+KW  - 2026
+N1  - 对照导航和操作任务，比较物理仿真器功能、硬件需求和评估指标。按在线发表年份收录，正式卷期排在之后。 另见 https://arxiv.org/abs/2505.01458
+ER  - 
+
+TY  - MANSCPT
+TI  - A Survey of Sim-to-Real Methods in RL: Progress, Prospects and Challenges with Foundation Models
+AU  - Da, Longchao
+AU  - Turnau, Justin
+AU  - Kutralingam, Thirulogasankar Pranav
+AU  - Velasquez, Alvaro
+AU  - Shakarian, Paulo
+AU  - Wei, Hua
+PY  - 2025
+M3  - arXiv preprint 2502.13187
+UR  - https://arxiv.org/abs/2502.13187
+LA  - en
+KW  - Sim-to-Real
+KW  - 虚实迁移综述
+KW  - 预印本
+KW  - 综述与导读
+KW  - 2025–2026
+N1  - 按强化学习问题的组成拆解虚实差异，讨论基础模型能在哪些环节发挥作用。
+ER  - 
+
+TY  - CHAP
+TI  - Noise and the reality gap: The use of simulation in evolutionary robotics
+AU  - Jakobi, Nick
+AU  - Husbands, Phil
+AU  - Harvey, Inman
+PY  - 1995
+T2  - Advances in Artificial Life
+SP  - 704
+EP  - 720
+DO  - 10.1007/3-540-59496-5_337
+UR  - https://doi.org/10.1007/3-540-59496-5_337
+LA  - en
+KW  - Sim-to-Real
+KW  - 历史与理论
+KW  - 论文章节
+N1  - 早期实验证据，观察改变仿真噪声如何影响控制器在实体机器人上的表现。
+ER  - 
+
+TY  - JOUR
+TI  - Evolutionary Robotics and the Radical Envelope-of-Noise Hypothesis
+AU  - Jakobi, Nick
+PY  - 1997
+T2  - Adaptive Behavior
+VL  - 6
+IS  - 2
+SP  - 325
+EP  - 368
+DO  - 10.1177/105971239700600205
+UR  - https://doi.org/10.1177/105971239700600205
+LA  - en
+KW  - Sim-to-Real
+KW  - 历史与理论
+KW  - 期刊论文
+N1  - 从早期进化机器人实验理解如何让控制器减少对仿真中特有细节的依赖。
+ER  - 
+
+TY  - JOUR
+TI  - The Transferability Approach: Crossing the Reality Gap in Evolutionary Robotics
+AU  - Koos, Sylvain
+AU  - Mouret, J-B
+AU  - Doncieux, S.
+PY  - 2013
+T2  - IEEE Transactions on Evolutionary Computation
+VL  - 17
+IS  - 1
+SP  - 122
+EP  - 145
+DO  - 10.1109/TEVC.2012.2185849
+UR  - https://doi.org/10.1109/TEVC.2012.2185849
+LA  - en
+KW  - Sim-to-Real
+KW  - 历史与理论
+KW  - 期刊论文
+N1  - 把仿真成绩和可迁移性作为两个优化目标，用少量真机实验估计策略的迁移潜力。
+ER  - 
+
+TY  - CONF
+TI  - Understanding Domain Randomization for Sim-to-real Transfer
+AU  - Chen, Xiaoyu
+AU  - Hu, Jiachen
+AU  - Jin, Chi
+AU  - Li, Lihong
+AU  - Wang, Liwei
+PY  - 2022
+T2  - International Conference on Learning Representations (ICLR 2022)
+C3  - International Conference on Learning Representations (ICLR 2022)
+UR  - https://openreview.net/forum?id=T8vZHIRTrY
+LA  - en
+KW  - Sim-to-Real
+KW  - 历史与理论
+KW  - 会议论文
+N1  - 理论进阶。讨论域随机化在什么假设下有效，以及利用历史观测为何有助于缩小差距。 另见 https://arxiv.org/abs/2110.03239
+ER  - 
+
+TY  - CONF
+TI  - Quantifying the Reality Gap in Robotic Manipulation Tasks
+AU  - Collins, Jack
+AU  - Howard, David
+AU  - Leitner, Jurgen
+PY  - 2019
+T2  - 2019 International Conference on Robotics and Automation (ICRA)
+C3  - 2019 International Conference on Robotics and Automation (ICRA)
+SP  - 6706
+EP  - 6712
+DO  - 10.1109/ICRA.2019.8793591
+UR  - https://doi.org/10.1109/ICRA.2019.8793591
+LA  - en
+KW  - Sim-to-Real
+KW  - 虚实评测与基准
+KW  - 会议论文
+N1  - 直接比较实体机械臂与多种仿真器的行为，学习如何量化动力学误差。 另见 https://arxiv.org/abs/1811.01484
+ER  - 
+
+TY  - JOUR
+TI  - Sim2Real Predictivity: Does Evaluation in Simulation Predict Real-World Performance?
+AU  - Kadian, Abhishek
+AU  - Truong, Joanne
+AU  - Gokaslan, Aaron
+AU  - Clegg, Alexander
+AU  - Wijmans, Erik
+AU  - Lee, Stefan
+AU  - Savva, Manolis
+AU  - Chernova, Sonia
+AU  - Batra, Dhruv
+PY  - 2020
+T2  - IEEE Robotics and Automation Letters
+VL  - 5
+IS  - 4
+SP  - 6670
+EP  - 6677
+DO  - 10.1109/LRA.2020.3013848
+UR  - https://doi.org/10.1109/LRA.2020.3013848
+LA  - en
+KW  - Sim-to-Real
+KW  - 虚实评测与基准
+KW  - 移动导航
+KW  - 期刊论文
+N1  - 以导航为例，检验仿真中不同策略的优劣排序能否预测真机表现。 另见 https://arxiv.org/abs/1912.06321
+ER  - 
+
+TY  - CONF
+TI  - Evaluating Real-World Robot Manipulation Policies in Simulation
+AU  - Li, Xuanlin
+AU  - Hsu, Kyle
+AU  - Gu, Jiayuan
+AU  - Mees, Oier
+AU  - Pertsch, Karl
+AU  - Walke, Homer Rich
+AU  - Fu, Chuyuan
+AU  - Lunawat, Ishikaa
+AU  - Sieh, Isabel
+AU  - Kirmani, Sean
+AU  - Levine, Sergey
+AU  - Wu, Jiajun
+AU  - Finn, Chelsea
+AU  - Su, Hao
+AU  - Vuong, Quan
+AU  - Xiao, Ted
+PY  - 2025
+T2  - Proceedings of the 8th Conference on Robot Learning
+C3  - Proceedings of the 8th Conference on Robot Learning
+VL  - 270
+SP  - 3705
+EP  - 3728
+UR  - https://proceedings.mlr.press/v270/li25c.html
+LA  - en
+KW  - Sim-to-Real
+KW  - 虚实评测与基准
+KW  - 会议论文
+KW  - 优先读
+KW  - 2025–2026
+N1  - SIMPLER 用超过 1500 次虚实配对评估，检验仿真能否反映真实操作策略对环境变化的敏感性。 另见 https://arxiv.org/abs/2405.05941
+ER  - 
+
+TY  - CONF
+TI  - Robot Policy Evaluation for Sim-to-Real Transfer: A Benchmarking Perspective
+AU  - Yang, Xuning
+AU  - Eppner, Clemens
+AU  - Tremblay, Jonathan
+AU  - Fox, Dieter
+AU  - Birchfield, Stan
+AU  - Ramos, Fabio
+PY  - 2025
+T2  - RSS 2025 Workshop on Robot Evaluation for the Real World
+C3  - RSS 2025 Workshop on Robot Evaluation for the Real World
+UR  - https://research.nvidia.com/publication/2025-06_robot-policy-evaluation-sim-real-transfer-benchmarking-perspective
+LA  - en
+KW  - Sim-to-Real
+KW  - 虚实评测与基准
+KW  - 研讨会论文
+KW  - 2025–2026
+N1  - 简短的研讨会观点文章，围绕视觉真实性、任务难度、场景扰动和虚实一致性设计测试。 另见 https://arxiv.org/abs/2508.11117
+ER  - 
+
+TY  - MANSCPT
+TI  - A Practical Recipe Towards Improving Sim-and-Real Correlation for VLA Evaluation
+AU  - Wang, Shuo
+AU  - Xu, Hanyuan
+AU  - Hu, Yingdong
+AU  - Lin, Fanqi
+AU  - Gao, Yang
+PY  - 2026
+M3  - arXiv preprint 2606.10366
+UR  - https://arxiv.org/abs/2606.10366
+LA  - en
+KW  - Sim-to-Real
+KW  - 虚实评测与基准
+KW  - 预印本
+KW  - 2025–2026
+KW  - 2026
+N1  - 比较不同仿真平台对视觉语言动作模型的排名、绝对得分及受扰后失败模式的预测能力。
+ER  - 
+
+TY  - MANSCPT
+TI  - X2Real: an eXtensive simulation benchmark for real-world generalist policies
+AU  - Ruan, Lian
+AU  - Yang, Jade
+AU  - Gao, Sherphylan
+AU  - Gao, Felix
+AU  - Liang, Kyson
+AU  - Liu, Galen
+AU  - Wu, Ligo
+AU  - Jin, Lane
+AU  - Gu, Guu
+AU  - Xie, Bevan
+AU  - Yan, Cloud
+AU  - Yuan, Zongzi
+AU  - Luo, Kino
+AU  - Chen, Emma
+AU  - Chen, Shuwen
+AU  - Ping, Yang
+AU  - Guo, Miles
+AU  - Sun, Rain
+AU  - Zhang, Kayden
+AU  - Du, Alex
+AU  - Wu, Ruihai
+AU  - Hao, Liang
+AU  - Li, Zhaoshuo
+AU  - Gan, Roy
+AU  - Wang, Hao
+AU  - Wang, Qian
+PY  - 2026
+M3  - arXiv preprint 2609.27449
+UR  - https://arxiv.org/abs/2609.27449
+LA  - en
+KW  - Sim-to-Real
+KW  - 虚实评测与基准
+KW  - 预印本
+KW  - 2025–2026
+KW  - 2026
+N1  - 从硬件校准、任务覆盖和训练测试隔离三个角度考察通用操作策略的评测设计。
+ER  - 
+
+TY  - MANSCPT
+TI  - Genie Sim Benchmark: Real-to-Sim Fidelity and Evaluation
+AU  - Yang, Di
+AU  - Huang, Da
+AU  - Lv, Yang
+AU  - Yang, Fan
+AU  - Lu, Yi
+AU  - Xing, Zheyuan
+AU  - Guo, Linting
+AU  - Shen, Jiaen
+AU  - Sun, Wenjun
+AU  - Yao, Maoqing
+AU  - Wang, Qian
+PY  - 2026
+M3  - arXiv preprint 2611.15020
+UR  - https://arxiv.org/abs/2611.15020
+LA  - en
+KW  - Sim-to-Real
+KW  - 虚实评测与基准
+KW  - 预印本
+KW  - 2025–2026
+KW  - 2026
+N1  - 把任务得分的虚实对照与关节位置、力矩及接触参数辨识结合，便于追查误差来源。
+ER  - 
+
+TY  - CONF
+TI  - Domain randomization for transferring deep neural networks from simulation to the real world
+AU  - Tobin, Josh
+AU  - Fong, Rachel
+AU  - Ray, Alex
+AU  - Schneider, Jonas
+AU  - Zaremba, Wojciech
+AU  - Abbeel, Pieter
+PY  - 2017
+T2  - 2017 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)
+C3  - 2017 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)
+SP  - 23
+EP  - 30
+DO  - 10.1109/IROS.2017.8202133
+UR  - https://doi.org/10.1109/IROS.2017.8202133
+LA  - en
+KW  - Sim-to-Real
+KW  - 域随机化
+KW  - 会议论文
+KW  - 优先读
+KW  - Crossref 被引≥500
+N1  - 从纹理、光照和相机位置入手，理解如何让模型减少对仿真画面细节的依赖。 另见 https://arxiv.org/abs/1703.06907
+ER  - 
+
+TY  - CONF
+TI  - Sim-to-Real Transfer of Robotic Control with Dynamics Randomization
+AU  - Peng, Xue Bin
+AU  - Andrychowicz, Marcin
+AU  - Zaremba, Wojciech
+AU  - Abbeel, Pieter
+PY  - 2018
+T2  - 2018 IEEE International Conference on Robotics and Automation (ICRA)
+C3  - 2018 IEEE International Conference on Robotics and Automation (ICRA)
+SP  - 3803
+EP  - 3810
+DO  - 10.1109/ICRA.2018.8460528
+UR  - https://doi.org/10.1109/ICRA.2018.8460528
+LA  - en
+KW  - Sim-to-Real
+KW  - 域随机化
+KW  - 会议论文
+KW  - 优先读
+KW  - Crossref 被引≥500
+N1  - 把随机化对象换成质量、摩擦和控制延迟，观察机械臂推物策略如何适应真机。 另见 https://arxiv.org/abs/1710.06537
+ER  - 
+
+TY  - JOUR
+TI  - Assessing Transferability From Simulation to Reality for Reinforcement Learning
+AU  - Muratore, Fabio
+AU  - Gienger, Michael
+AU  - Peters, Jan
+PY  - 2021
+T2  - IEEE Transactions on Pattern Analysis and Machine Intelligence
+VL  - 43
+IS  - 4
+SP  - 1172
+EP  - 1183
+DO  - 10.1109/tpami.2019.2952353
+UR  - https://doi.org/10.1109/tpami.2019.2952353
+LA  - en
+KW  - Sim-to-Real
+KW  - 域随机化
+KW  - 期刊论文
+N1  - SPOTA 另见 https://arxiv.org/abs/1907.04685
+ER  - 
+
+TY  - CONF
+TI  - Active Domain Randomization
+AU  - Mehta, Bhairav
+AU  - Diaz, Manfred
+AU  - Golemo, Florian
+AU  - Pal, Christopher J.
+AU  - Paull, Liam
+PY  - 2020
+T2  - Proceedings of the 3rd Conference on Robot Learning
+C3  - Proceedings of the 3rd Conference on Robot Learning
+VL  - 100
+SP  - 1162
+EP  - 1176
+UR  - https://proceedings.mlr.press/v100/mehta20a.html
+LA  - en
+KW  - Sim-to-Real
+KW  - 域随机化
+KW  - 会议论文
+N1  - 比较主动寻找困难环境与均匀采样，理解怎样选取训练分布。 另见 https://arxiv.org/abs/1904.04762
+ER  - 
+
+TY  - CONF
+TI  - Crossing the Gap: A Deep Dive into Zero-Shot Sim-to-Real Transfer for Dynamics
+AU  - Valassakis, Eugene
+AU  - Ding, Zihan
+AU  - Johns, Edward
+PY  - 2020
+T2  - 2020 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)
+C3  - 2020 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)
+SP  - 5372
+EP  - 5379
+DO  - 10.1109/iros45743.2020.9341617
+UR  - https://doi.org/10.1109/iros45743.2020.9341617
+LA  - en
+KW  - Sim-to-Real
+KW  - 域随机化
+KW  - 会议论文
+N1  - 用随机外力、物理参数随机化和循环网络做实机对照，思考哪些复杂设计真正有用。 另见 https://arxiv.org/abs/2008.06686
+ER  - 
+
+TY  - CONF
+TI  - Domain Randomization via Entropy Maximization
+AU  - Tiboni, Gabriele
+AU  - Klink, Pascal
+AU  - Peters, Jan
+AU  - Tommasi, Tatiana
+AU  - D'Eramo, Carlo
+AU  - Chalvatzaki, Georgia
+PY  - 2024
+T2  - International Conference on Learning Representations (ICLR 2024)
+C3  - International Conference on Learning Representations (ICLR 2024)
+UR  - https://proceedings.iclr.cc/paper_files/paper/2024/hash/56adf9cb91aedfa41ce24398782a012f-Abstract-Conference.html
+LA  - en
+KW  - Sim-to-Real
+KW  - 域随机化
+KW  - 会议论文
+N1  - DORAEMON 另见 https://arxiv.org/abs/2311.01885
+ER  - 
+
+TY  - CONF
+TI  - Statistical Guarantees for Offline Domain Randomization
+AU  - Fickinger, Arnaud
+AU  - Bendahi, Abderrahim
+AU  - Russell, Stuart
+PY  - 2026
+T2  - International Conference on Learning Representations (ICLR 2026)
+C3  - International Conference on Learning Representations (ICLR 2026)
+UR  - https://proceedings.iclr.cc/paper_files/paper/2026/hash/bf8373748bfd6b8418b3917fc0fab602-Abstract-Conference.html
+LA  - en
+KW  - Sim-to-Real
+KW  - 域随机化
+KW  - 会议论文
+KW  - 2025–2026
+KW  - 2026
+N1  - 从理论假设和性能界入手，思考离线数据何时能支持域随机化。 另见 https://arxiv.org/abs/2506.10133
+ER  - 
+
+TY  - CONF
+TI  - Preparing for the Unknown: Learning a Universal Policy with Online System Identification
+AU  - Yu, Wenhao
+AU  - Tan, Jie
+AU  - Karen Liu, C.
+AU  - Turk, Greg
+PY  - 2017
+T2  - Robotics: Science and Systems XIII
+C3  - Robotics: Science and Systems XIII
+DO  - 10.15607/rss.2017.xiii.048
+UR  - https://doi.org/10.15607/rss.2017.xiii.048
+LA  - en
+KW  - Sim-to-Real
+KW  - 系统辨识与仿真校准
+KW  - 会议论文
+N1  - 了解如何根据最近一段状态和动作在线估计物理参数，再用估计结果控制机器人。 另见 https://arxiv.org/abs/1702.02453
+ER  - 
+
+TY  - CONF
+TI  - Closing the Sim-to-Real Loop: Adapting Simulation Randomization with Real World Experience
+AU  - Chebotar, Yevgen
+AU  - Handa, Ankur
+AU  - Makoviychuk, Viktor
+AU  - Macklin, Miles
+AU  - Issac, Jan
+AU  - Ratliff, Nathan
+AU  - Fox, Dieter
+PY  - 2019
+T2  - 2019 International Conference on Robotics and Automation (ICRA)
+C3  - 2019 International Conference on Robotics and Automation (ICRA)
+SP  - 8973
+EP  - 8979
+DO  - 10.1109/icra.2019.8793789
+UR  - https://doi.org/10.1109/icra.2019.8793789
+LA  - en
+KW  - Sim-to-Real
+KW  - 系统辨识与仿真校准
+KW  - 会议论文
+KW  - 优先读
+N1  - SimOpt 另见 https://arxiv.org/abs/1810.05687
+ER  - 
+
+TY  - CONF
+TI  - BayesSim: Adaptive Domain Randomization Via Probabilistic Inference for Robotics Simulators
+AU  - Ramos, Fabio
+AU  - Possas, Rafael
+AU  - Fox, Dieter
+PY  - 2019
+T2  - Robotics: Science and Systems XV
+C3  - Robotics: Science and Systems XV
+DO  - 10.15607/rss.2019.xv.029
+UR  - https://doi.org/10.15607/rss.2019.xv.029
+LA  - en
+KW  - Sim-to-Real
+KW  - 系统辨识与仿真校准
+KW  - 会议论文
+N1  - BayesSim 另见 https://arxiv.org/abs/1906.01728
+ER  - 
+
+TY  - JOUR
+TI  - Data-Efficient Domain Randomization With Bayesian Optimization
+AU  - Muratore, Fabio
+AU  - Eilers, Christian
+AU  - Gienger, Michael
+AU  - Peters, Jan
+PY  - 2021
+T2  - IEEE Robotics and Automation Letters
+VL  - 6
+IS  - 2
+SP  - 911
+EP  - 918
+DO  - 10.1109/lra.2021.3052391
+UR  - https://doi.org/10.1109/lra.2021.3052391
+LA  - en
+KW  - Sim-to-Real
+KW  - 系统辨识与仿真校准
+KW  - 期刊论文
+N1  - 用贝叶斯优化寻找有用的仿真参数分布，关注需要多少次真机试验。 另见 https://arxiv.org/abs/2003.02471
+ER  - 
+
+TY  - MANSCPT
+TI  - Augmenting Differentiable Simulators with Neural Networks to Close the Sim2Real Gap
+AU  - Heiden, Eric
+AU  - Millard, David
+AU  - Coumans, Erwin
+AU  - Sukhatme, Gaurav S.
+PY  - 2020
+M3  - arXiv preprint 2007.06045
+UR  - https://arxiv.org/abs/2007.06045
+LA  - en
+KW  - Sim-to-Real
+KW  - 系统辨识与仿真校准
+KW  - 预印本
+N1  - 在可微模拟器里增加神经网络模块，关注其真实数据初步实验与仿真间迁移的不同证据。
+ER  - 
+
+TY  - JOUR
+TI  - DROID: Minimizing the Reality Gap Using Single-Shot Human Demonstration
+AU  - Tsai, Ya-Yen
+AU  - Xu, Hui
+AU  - Ding, Zihan
+AU  - Zhang, Chong
+AU  - Johns, Edward
+AU  - Huang, Bidan
+PY  - 2021
+T2  - IEEE Robotics and Automation Letters
+VL  - 6
+IS  - 2
+SP  - 3168
+EP  - 3175
+DO  - 10.1109/lra.2021.3062311
+UR  - https://doi.org/10.1109/lra.2021.3062311
+LA  - en
+KW  - Sim-to-Real
+KW  - 系统辨识与仿真校准
+KW  - 期刊论文
+N1  - DROID 另见 https://arxiv.org/abs/2102.11003
+ER  - 
+
+TY  - CONF
+TI  - Auto-Tuned Sim-to-Real Transfer
+AU  - Du, Yuqing
+AU  - Watkins, Olivia
+AU  - Darrell, Trevor
+AU  - Abbeel, Pieter
+AU  - Pathak, Deepak
+PY  - 2021
+T2  - 2021 IEEE International Conference on Robotics and Automation (ICRA)
+C3  - 2021 IEEE International Conference on Robotics and Automation (ICRA)
+SP  - 1290
+EP  - 1296
+DO  - 10.1109/icra48506.2021.9562091
+UR  - https://doi.org/10.1109/icra48506.2021.9562091
+LA  - en
+KW  - Sim-to-Real
+KW  - 系统辨识与仿真校准
+KW  - 会议论文
+N1  - 从真实观测中判断仿真参数偏大还是偏小，减少手工调参。 另见 https://arxiv.org/abs/2104.07662
+ER  - 
+
+TY  - JOUR
+TI  - DROPO: Sim-to-real transfer with offline domain randomization
+AU  - Tiboni, Gabriele
+AU  - Arndt, Karol
+AU  - Kyrki, Ville
+PY  - 2023
+T2  - Robotics and Autonomous Systems
+VL  - 166
+SP  - 104432
+DO  - 10.1016/j.robot.2023.104432
+UR  - https://doi.org/10.1016/j.robot.2023.104432
+LA  - en
+KW  - Sim-to-Real
+KW  - 系统辨识与仿真校准
+KW  - 期刊论文
+KW  - 优先读
+N1  - DROPO 另见 https://arxiv.org/abs/2201.08434
+ER  - 
+
+TY  - CONF
+TI  - DrEureka: Language Model Guided Sim-To-Real Transfer
+AU  - Ma, Yecheng
+AU  - Liang, William
+AU  - Wang, Hung-Ju
+AU  - Zhu, Yuke
+AU  - Fan, Linxi
+AU  - Bastani, Osbert
+AU  - Jayaraman, Dinesh
+PY  - 2024
+T2  - Robotics: Science and Systems XX
+C3  - Robotics: Science and Systems XX
+DO  - 10.15607/rss.2024.xx.094
+UR  - https://doi.org/10.15607/rss.2024.xx.094
+LA  - en
+KW  - Sim-to-Real
+KW  - 系统辨识与仿真校准
+KW  - 会议论文
+N1  - DrEureka 另见 https://arxiv.org/abs/2406.01967
+ER  - 
+
+TY  - MANSCPT
+TI  - Simulator Adaptation for Sim-to-Real Learning of Legged Locomotion via Proprioceptive Distribution Matching
+AU  - Dao, Jeremy
+AU  - Fern, Alan
+PY  - 2026
+M3  - arXiv preprint 2604.11090
+UR  - https://arxiv.org/abs/2604.11090
+LA  - en
+KW  - Sim-to-Real
+KW  - 系统辨识与仿真校准
+KW  - 四足与执行器
+KW  - 预印本
+KW  - 2025–2026
+KW  - 2026
+N1  - 借助本体感觉的分布差异调整仿真器，适合与逐条匹配真机轨迹的方法对读。
+ER  - 
+
+TY  - MANSCPT
+TI  - Actuator Reality Shaping for Zero-Shot Sim-to-Real Robot Learning
+AU  - Yamamori, Satoshi
+AU  - Ishihara, Koji
+AU  - Minamikawa, Kenjiro
+AU  - Ohmori, Ryosei
+AU  - Yasaki, Taiyo
+AU  - Sugimoto, Norikazu
+AU  - Morimoto, Jun
+PY  - 2026
+M3  - arXiv preprint 2607.02205
+UR  - https://arxiv.org/abs/2607.02205
+LA  - en
+KW  - Sim-to-Real
+KW  - 系统辨识与仿真校准
+KW  - 四足与执行器
+KW  - 预印本
+KW  - 2025–2026
+KW  - 2026
+N1  - 研究如何改变真实电机的响应，使其更接近仿真中的执行器模型。可与仿真辨识方法对照。
+ER  - 
+
+TY  - MANSCPT
+TI  - Online Sim-to-Real Adaptation via Closed-Loop System Modeling
+AU  - Huang, Yuhao
+AU  - Moore, Samuel A.
+AU  - Chen, Boyuan
+PY  - 2026
+M3  - arXiv preprint 2609.28878
+UR  - https://arxiv.org/abs/2609.28878
+LA  - en
+KW  - Sim-to-Real
+KW  - 系统辨识与仿真校准
+KW  - 预印本
+KW  - 2025–2026
+KW  - 2026
+N1  - 通过闭环系统建模在线适应虚实差距，重点看反馈控制的作用。
+ER  - 
+
+TY  - MANSCPT
+TI  - Informationally Decoupled Trajectory Design for Sim-to-Real System Identification
+AU  - Shin, Sangwoo
+AU  - Anilkumar, Ashvin
+AU  - Gao, Ryan
+AU  - Hanna, Josiah P.
+PY  - 2026
+M3  - arXiv preprint 2610.10905
+UR  - https://arxiv.org/abs/2610.10905
+LA  - en
+KW  - Sim-to-Real
+KW  - 系统辨识与仿真校准
+KW  - 预印本
+KW  - 2025–2026
+KW  - 2026
+N1  - 考察辨识轨迹的设计如何影响参数可辨识性，适合规划真机采样实验。
+ER  - 
+
+TY  - CONF
+TI  - CAD2RL: Real Single-Image Flight Without a Single Real Image
+AU  - Sadeghi, Fereshteh
+AU  - Levine, Sergey
+PY  - 2017
+T2  - Robotics: Science and Systems XIII
+C3  - Robotics: Science and Systems XIII
+DO  - 10.15607/rss.2017.xiii.034
+UR  - https://doi.org/10.15607/rss.2017.xiii.034
+LA  - en
+KW  - Sim-to-Real
+KW  - 视觉适配与场景重建
+KW  - 无人机迁移
+KW  - 会议论文
+N1  - 用合成图像训练飞行避障策略，是早期视觉零样本迁移案例。 另见 https://arxiv.org/abs/1611.04201
+ER  - 
+
+TY  - CONF
+TI  - Self-Supervised Sim-to-Real Adaptation for Visual Robotic Manipulation
+AU  - Jeong, Rae
+AU  - Aytar, Yusuf
+AU  - Khosid, David
+AU  - Zhou, Yuxiang
+AU  - Kay, Jackie
+AU  - Lampe, Thomas
+AU  - Bousmalis, Konstantinos
+AU  - Nori, Francesco
+PY  - 2020
+T2  - 2020 IEEE International Conference on Robotics and Automation (ICRA)
+C3  - 2020 IEEE International Conference on Robotics and Automation (ICRA)
+SP  - 2718
+EP  - 2724
+DO  - 10.1109/icra40945.2020.9197326
+UR  - https://doi.org/10.1109/icra40945.2020.9197326
+LA  - en
+KW  - Sim-to-Real
+KW  - 视觉适配与场景重建
+KW  - 会议论文
+N1  - 看真实图像如何在自监督训练中帮助机械臂适应相机与场景变化。 另见 https://arxiv.org/abs/1910.09470
+ER  - 
+
+TY  - CONF
+TI  - RetinaGAN: An Object-aware Approach to Sim-to-Real Transfer
+AU  - Ho, Daniel
+AU  - Rao, Kanishka
+AU  - Xu, Zhuo
+AU  - Jang, Eric
+AU  - Khansari, Mohi
+AU  - Bai, Yunfei
+PY  - 2021
+T2  - 2021 IEEE International Conference on Robotics and Automation (ICRA)
+C3  - 2021 IEEE International Conference on Robotics and Automation (ICRA)
+SP  - 10920
+EP  - 10926
+DO  - 10.1109/icra48506.2021.9561157
+UR  - https://doi.org/10.1109/icra48506.2021.9561157
+LA  - en
+KW  - Sim-to-Real
+KW  - 视觉适配与场景重建
+KW  - 会议论文
+N1  - RetinaGAN 另见 https://arxiv.org/abs/2011.03148
+ER  - 
+
+TY  - CONF
+TI  - Learning Visual Parkour from Generated Images
+AU  - Yu, Alan
+AU  - Yang, Ge
+AU  - Choi, Ran
+AU  - Ravan, Yajvan
+AU  - Leonard, John
+AU  - Isola, Phillip
+PY  - 2025
+T2  - Proceedings of the 8th Conference on Robot Learning
+C3  - Proceedings of the 8th Conference on Robot Learning
+VL  - 270
+SP  - 2500
+EP  - 2516
+UR  - https://proceedings.mlr.press/v270/yu25b.html
+LA  - en
+KW  - Sim-to-Real
+KW  - 视觉适配与场景重建
+KW  - 四足与执行器
+KW  - 会议论文
+KW  - 2025–2026
+N1  - LucidSim 另见 https://arxiv.org/abs/2411.00083
+ER  - 
+
+TY  - MANSCPT
+TI  - RoboGSim: A Real2Sim2Real Robotic Gaussian Splatting Simulator
+AU  - Li, Xinhai
+AU  - Li, Jialin
+AU  - Zhang, Ziheng
+AU  - Zhang, Rui
+AU  - Jia, Fan
+AU  - Wang, Tiancai
+AU  - Fan, Haoqiang
+AU  - Tseng, Kuo-Kun
+AU  - Wang, Ruiping
+PY  - 2024
+M3  - arXiv preprint 2411.11839
+UR  - https://arxiv.org/abs/2411.11839
+LA  - en
+KW  - Sim-to-Real
+KW  - 视觉适配与场景重建
+KW  - 预印本
+N1  - 看高斯泼溅场景如何和物理引擎结合，支持机器人操作的仿真训练。
+ER  - 
+
+TY  - MANSCPT
+TI  - GaussGym: An open-source real-to-sim framework for learning locomotion from pixels
+AU  - Escontrela, Alejandro
+AU  - Kerr, Justin
+AU  - Allshire, Arthur
+AU  - Frey, Jonas
+AU  - Duan, Rocky
+AU  - Sferrazza, Carmelo
+AU  - Abbeel, Pieter
+PY  - 2025
+M3  - arXiv preprint 2510.15352
+UR  - https://arxiv.org/abs/2510.15352
+LA  - en
+KW  - Sim-to-Real
+KW  - 视觉适配与场景重建
+KW  - 预印本
+KW  - 2025–2026
+N1  - 从真实场景构建视觉仿真环境，关注像素输入下的运动控制迁移。
+ER  - 
+
+TY  - MANSCPT
+TI  - INVAR: Randomization-Invariant Visual Representations for Zero-Shot Sim-to-Real
+AU  - Jiang, Sunshine
+AU  - Cheng, Shuo
+AU  - Hogan, Francois Robert
+AU  - Chang, Matthew
+AU  - Wu, Tingfan
+AU  - Malik, Jitendra
+AU  - Liu, Karen
+AU  - Shafiullah, Nur Muhammad Mahi
+AU  - Sharma, Akash
+PY  - 2026
+M3  - arXiv preprint 2612.23888
+UR  - https://arxiv.org/abs/2612.23888
+LA  - en
+KW  - Sim-to-Real
+KW  - 视觉适配与场景重建
+KW  - 预印本
+KW  - 2025–2026
+KW  - 2026
+N1  - 研究如何主动学习对随机化不敏感的视觉表征，适合与早期域随机化对照。
+ER  - 
+
+TY  - CONF
+TI  - Sim2Real Transfer for Reinforcement Learning without Dynamics Randomization
+AU  - Kaspar, Manuel
+AU  - Munoz Osorio, Juan D.
+AU  - Bock, Juergen
+PY  - 2020
+T2  - 2020 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)
+C3  - 2020 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)
+SP  - 4383
+EP  - 4388
+DO  - 10.1109/iros45743.2020.9341260
+UR  - https://doi.org/10.1109/iros45743.2020.9341260
+LA  - en
+KW  - Sim-to-Real
+KW  - 策略适配与迁移成本
+KW  - 会议论文
+N1  - 在机械臂插孔任务中结合系统辨识和操作空间控制，检验不做动力学随机化能否迁移。 另见 https://arxiv.org/abs/2002.11635
+ER  - 
+
+TY  - CONF
+TI  - Overcoming the Sim-to-Real Gap: Leveraging Simulation to Learn to Explore for Real-World RL
+AU  - Wagenmaker, Andrew
+AU  - Huang, Kevin
+AU  - Ke, Liyiming
+AU  - Jamieson, Kevin
+AU  - Gupta, Abhishek
+PY  - 2024
+T2  - Advances in Neural Information Processing Systems 37
+C3  - Advances in Neural Information Processing Systems 37
+SP  - 78715
+EP  - 78765
+DO  - 10.52202/079017-2500
+UR  - https://doi.org/10.52202/079017-2500
+LA  - en
+KW  - Sim-to-Real
+KW  - 策略适配与迁移成本
+KW  - 会议论文
+N1  - 用仿真学习探索策略，观察它能否提高真机强化学习的样本效率。 另见 https://arxiv.org/abs/2410.20254
+ER  - 
+
+TY  - MANSCPT
+TI  - Simulation Distillation: Pretraining World Models in Simulation for Rapid Real-World Adaptation
+AU  - Levy, Jacob
+AU  - Westenbroek, Tyler
+AU  - Huang, Kevin
+AU  - Palafox, Fernando
+AU  - Yin, Patrick
+AU  - Omidshafiei, Shayegan
+AU  - Kim, Dong-Ki
+AU  - Gupta, Abhishek
+AU  - Fridovich-Keil, David
+PY  - 2026
+M3  - arXiv preprint 2603.15759
+UR  - https://arxiv.org/abs/2603.15759
+LA  - en
+KW  - Sim-to-Real
+KW  - 策略适配与迁移成本
+KW  - 预印本
+KW  - 2025–2026
+KW  - 2026
+N1  - 用仿真预训练世界模型，重点看迁移到真实系统时需要多少数据。
+ER  - 
+
+TY  - MANSCPT
+TI  - How Should a Simulation-to-Reality Transfer Budget Be Spent?
+AU  - Rizvi, Syed Hamzah
+AU  - Tomar, Yash Vardhan
+PY  - 2026
+M3  - arXiv preprint 2606.22062
+UR  - https://arxiv.org/abs/2606.22062
+LA  - en
+KW  - Sim-to-Real
+KW  - 策略适配与迁移成本
+KW  - 预印本
+KW  - 2025–2026
+KW  - 2026
+N1  - 在摆系统的仿真对仿真实验中，比较用于辨识的测量预算与随机化范围。结果尚需真机验证。
+ER  - 
+
+TY  - MANSCPT
+TI  - Sim-to-Real Policy Repair using Weight-Space Programming
+AU  - Raza, Minahil
+AU  - Xing, Yunsen
+AU  - Javed, Muhammed Gohar
+AU  - Pajarinen, Joni
+PY  - 2026
+M3  - arXiv preprint 2612.17806
+UR  - https://arxiv.org/abs/2612.17806
+LA  - en
+KW  - Sim-to-Real
+KW  - 策略适配与迁移成本
+KW  - 预印本
+KW  - 2025–2026
+KW  - 2026
+N1  - 研究已训练策略在真机失败后的权重修正方法，关注适用的变化范围。
+ER  - 
+
+TY  - CONF
+TI  - Soft Robots Learn to Crawl: Jointly Optimizing Design and Control with Sim-to-Real Transfer
+AU  - Schaff, Charles
+AU  - Sedal, Audrey
+AU  - Walter, Matthew R.
+PY  - 2022
+T2  - Robotics: Science and Systems XVIII
+C3  - Robotics: Science and Systems XVIII
+DO  - 10.15607/rss.2022.xviii.062
+UR  - https://doi.org/10.15607/rss.2022.xviii.062
+LA  - en
+KW  - Sim-to-Real
+KW  - 柔性体与医疗操作
+KW  - 机构综合与协同设计
+KW  - 会议论文
+N1  - 把软体机器人的机械设计和控制联合优化，观察实物制造后的性能差异。 另见 https://arxiv.org/abs/2202.04575
+ER  - 
+
+TY  - JOUR
+TI  - Sim-to-Real Transfer for Visual Reinforcement Learning of Deformable Object Manipulation for Robot-Assisted Surgery
+AU  - Scheikl, Paul Maria
+AU  - Tagliabue, Eleonora
+AU  - Gyenes, Balazs
+AU  - Wagner, Martin
+AU  - Dall'Alba, Diego
+AU  - Fiorini, Paolo
+AU  - Mathis-Ullrich, Franziska
+PY  - 2023
+T2  - IEEE Robotics and Automation Letters
+VL  - 8
+IS  - 2
+SP  - 560
+EP  - 567
+DO  - 10.1109/lra.2022.3227873
+UR  - https://doi.org/10.1109/lra.2022.3227873
+LA  - en
+KW  - Sim-to-Real
+KW  - 柔性体与医疗操作
+KW  - 期刊论文
+N1  - 看手术机器人如何处理可变形物体与视觉反馈同时带来的迁移困难。 另见 https://arxiv.org/abs/2406.06092
+ER  - 
+
+TY  - CONF
+TI  - SOFTMAP: Sim2Real Soft Robot Forward Modeling via Topological Mesh Alignment and Physics Prior
+AU  - Ma, Ziyong
+AU  - Yoo, Uksang
+AU  - Francis, Jonathan
+AU  - Zhi, Weiming
+AU  - Ichnowski, Jeffrey
+AU  - Oh, Jean
+PY  - 2026
+T2  - 2026 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)
+C3  - 2026 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)
+SP  - 6325
+EP  - 6332
+DO  - 10.1109/iros61738.2026.11777027
+UR  - https://doi.org/10.1109/iros61738.2026.11777027
+LA  - en
+KW  - Sim-to-Real
+KW  - 柔性体与医疗操作
+KW  - 会议论文
+KW  - 2025–2026
+KW  - 2026
+N1  - 从网格和物理先验切入软体机器人建模，关注形变预测的虚实差距。 另见 https://arxiv.org/abs/2603.19384
+ER  - 
+
+TY  - MANSCPT
+TI  - Isaac Gym: High Performance GPU-Based Physics Simulation For Robot Learning
+AU  - Makoviychuk, Viktor
+AU  - Wawrzyniak, Lukasz
+AU  - Guo, Yunrong
+AU  - Lu, Michelle
+AU  - Storey, Kier
+AU  - Macklin, Miles
+AU  - Hoeller, David
+AU  - Rudin, Nikita
+AU  - Allshire, Arthur
+AU  - Handa, Ankur
+AU  - State, Gavriel
+PY  - 2021
+M3  - arXiv preprint 2108.10470
+UR  - https://arxiv.org/abs/2108.10470
+LA  - en
+KW  - Sim-to-Real
+KW  - 仿真平台
+KW  - 预印本
+N1  - 理解在
+ER  - 
+
+TY  - CONF
+TI  - Demonstrating MuJoCo Playground
+AU  - Zakka, Kevin
+AU  - Tabanpour, Baruch
+AU  - Liao, Qiayuan
+AU  - Haiderbhai, Mustafa
+AU  - Holt, Samuel
+AU  - Luo, Jing
+AU  - Allshire, Arthur
+AU  - Frey, Erik
+AU  - Sreenath, Koushil
+AU  - Kahrs, Lueder
+AU  - Sferrazza, Carmelo
+AU  - Tassa, Yuval
+AU  - Abbeel, Pieter
+PY  - 2025
+T2  - Robotics: Science and Systems XXI
+C3  - Robotics: Science and Systems XXI
+DO  - 10.15607/rss.2025.xxi.020
+UR  - https://doi.org/10.15607/rss.2025.xxi.020
+LA  - en
+KW  - Sim-to-Real
+KW  - 仿真平台
+KW  - 会议论文
+KW  - 2025–2026
+N1  - 看 MuJoCo Playground 如何支持并行训练，并在真实机器人上演示策略迁移。 另见 https://arxiv.org/abs/2502.08844
+ER  - 
+
+TY  - MANSCPT
+TI  - Isaac Lab: A GPU-Accelerated Simulation Framework for Multi-Modal Robot Learning
+AU  - NVIDIA
+AU  - :
+AU  - Mittal, Mayank
+AU  - Roth, Pascal
+AU  - Tigue, James
+AU  - Richard, Antoine
+AU  - Zhang, Octi
+AU  - Du, Peter
+AU  - Serrano-Muñoz, Antonio
+AU  - Yao, Xinjie
+AU  - Zurbrügg, René
+AU  - Rudin, Nikita
+AU  - Wawrzyniak, Lukasz
+AU  - Rakhsha, Milad
+AU  - Denzler, Alain
+AU  - Heiden, Eric
+AU  - Borovicka, Ales
+AU  - Ahmed, Ossama
+AU  - Akinola, Iretiayo
+AU  - Anwar, Abrar
+AU  - Carlson, Mark T.
+AU  - Feng, Ji Yuan
+AU  - Garg, Animesh
+AU  - Gasoto, Renato
+AU  - Gulich, Lionel
+AU  - Guo, Yijie
+AU  - Gussert, M.
+AU  - Hansen, Alex
+AU  - Kulkarni, Mihir
+AU  - Li, Chenran
+AU  - Liu, Wei
+AU  - Makoviychuk, Viktor
+AU  - Malczyk, Grzegorz
+AU  - Mazhar, Hammad
+AU  - Moghani, Masoud
+AU  - Murali, Adithyavairavan
+AU  - Noseworthy, Michael
+AU  - Poddubny, Alexander
+AU  - Ratliff, Nathan
+AU  - Rehberg, Welf
+AU  - Schwarke, Clemens
+AU  - Singh, Ritvik
+AU  - Smith, James Latham
+AU  - Tang, Bingjie
+AU  - Thaker, Ruchik
+AU  - Trepte, Matthew
+AU  - Van Wyk, Karl
+AU  - Yu, Fangzhou
+AU  - Millane, Alex
+AU  - Ramasamy, Vikram
+AU  - Steiner, Remo
+AU  - Subramanian, Sangeeta
+AU  - Volk, Clemens
+AU  - Chen, CY
+AU  - Jawale, Neel
+AU  - Kuruttukulam, Ashwin Varghese
+AU  - Lin, Michael A.
+AU  - Mandlekar, Ajay
+AU  - Patzwaldt, Karsten
+AU  - Welsh, John
+AU  - Zhao, Huihua
+AU  - Anes, Fatima
+AU  - Lafleche, Jean-Francois
+AU  - Moënne-Loccoz, Nicolas
+AU  - Park, Soowan
+AU  - Stepinski, Rob
+AU  - Van Gelder, Dirk
+AU  - Amevor, Chris
+AU  - Carius, Jan
+AU  - Chang, Jumyung
+AU  - Chen, Anka He
+AU  - Ciechomski, Pablo de Heras
+AU  - Daviet, Gilles
+AU  - Mohajerani, Mohammad
+AU  - von Muralt, Julia
+AU  - Reutskyy, Viktor
+AU  - Sauter, Michael
+AU  - Schirm, Simon
+AU  - Shi, Eric L.
+AU  - Terdiman, Pierre
+AU  - Vilella, Kenny
+AU  - Widmer, Tobias
+AU  - Yeoman, Gordon
+AU  - Chen, Tiffany
+AU  - Grizan, Sergey
+AU  - Li, Cathy
+AU  - Li, Lotus
+AU  - Smith, Connor
+AU  - Wiltz, Rafael
+AU  - Alexis, Kostas
+AU  - Chang, Yan
+AU  - Chu, David
+AU  - Fan, Linxi "Jim"
+AU  - Farshidian, Farbod
+AU  - Handa, Ankur
+AU  - Huang, Spencer
+AU  - Hutter, Marco
+AU  - Narang, Yashraj
+AU  - Pouya, Soha
+AU  - Sheng, Shiwei
+AU  - Zhu, Yuke
+AU  - Macklin, Miles
+AU  - Moravanszky, Adam
+AU  - Reist, Philipp
+AU  - Guo, Yunrong
+AU  - Hoeller, David
+AU  - State, Gavriel
+PY  - 2025
+M3  - arXiv preprint 2511.04831
+UR  - https://arxiv.org/abs/2511.04831
+LA  - en
+KW  - Sim-to-Real
+KW  - 仿真平台
+KW  - 预印本
+KW  - 2025–2026
+N1  - 了解
+ER  - 
+
+TY  - MANSCPT
+TI  - Beyond Imitation: Reinforcement Learning-Based Sim-Real Co-Training for VLA Models
+AU  - Shi, Liangzhi
+AU  - Chen, Shuaihang
+AU  - Gao, Feng
+AU  - Chen, Yinuo
+AU  - Chen, Kang
+AU  - Zhang, Tonghe
+AU  - Zang, Hongzhi
+AU  - Zhou, Jiakai
+AU  - Zhang, Weinan
+AU  - Yu, Chao
+AU  - Wang, Yu
+PY  - 2026
+M3  - arXiv preprint 2602.12628
+UR  - https://arxiv.org/abs/2602.12628
+LA  - en
+KW  - Sim-to-Real
+KW  - 大模型与合成数据
+KW  - 预印本
+KW  - 2025–2026
+KW  - 2026
+N1  - 比较仿真与真实数据协同训练对视觉语言动作模型的影响。
+ER  - 
+
+TY  - MANSCPT
+TI  - Scaling Sim-to-Real VLA Reinforcement Learning with Generative 3D Worlds
+AU  - Choi, Andrew
+AU  - Wang, Xinjie
+AU  - Su, Zhizhong
+AU  - Xu, Wei
+PY  - 2026
+M3  - arXiv preprint 2603.18532
+UR  - https://arxiv.org/abs/2603.18532
+LA  - en
+KW  - Sim-to-Real
+KW  - 大模型与合成数据
+KW  - 预印本
+KW  - 2025–2026
+KW  - 2026
+N1  - 将生成式三维场景与强化学习结合，考察场景覆盖对真机泛化的作用。
+ER  - 
+
+TY  - MANSCPT
+TI  - Validity Matters: Few-Shot Adaptive Curation of Simulation Trajectories for Sim-to-Real Robot Imitation Learning
+AU  - Wang, Shanshan
+AU  - Yu, Anlan
+AU  - Chen, Zaishu
+AU  - Lyu, Wenjun
+AU  - Wang, Haotian
+AU  - Duan, Sijing
+AU  - Ding, Yi
+AU  - Liu, Yunhuai
+AU  - Zhang, Desheng
+PY  - 2026
+M3  - arXiv preprint 2612.01738
+UR  - https://arxiv.org/abs/2612.01738
+LA  - en
+KW  - Sim-to-Real
+KW  - 大模型与合成数据
+KW  - 预印本
+KW  - 2025–2026
+KW  - 2026
+N1  - 讨论如何用少量真实示例筛选仿真轨迹，重点比较数据质量和数据量。
+ER  - 
+
+TY  - MANSCPT
+TI  - InSpatio-R2S2R: An Open-Source Real-to-Sim-to-Real System for Learning Robot Manipulation from Simulation
+AU  - InSpatio Team
+AU  - Xu, Bo
+AU  - Nie, Buqing
+AU  - Liu, Chupeng
+AU  - Zhang, Guofeng
+AU  - Liu, Haomin
+AU  - Li, Haoyang
+AU  - Ji, Haoyu
+AU  - Zhang, Heng
+AU  - Liu, Jialin
+AU  - Wang, Miaoyue
+AU  - Wang, Nan
+AU  - Shen, Qianfan
+AU  - Chen, Shuang
+AU  - Xie, Weijian
+AU  - Hao, Yantong
+AU  - Zhu, Yicheng
+AU  - Wang, Yifu
+AU  - Tian, Yinchen
+AU  - Chen, Yuhang
+AU  - Yuan, Zihao
+PY  - 2026
+M3  - arXiv preprint 2612.21930
+UR  - https://arxiv.org/abs/2612.21930
+LA  - en
+KW  - Sim-to-Real
+KW  - 大模型与合成数据
+KW  - 预印本
+KW  - 2025–2026
+KW  - 2026
+N1  - 关注真实场景重建、仿真训练和双臂实机验证如何串联。
+ER  - 
+
+TY  - JOUR
+TI  - Grounded action transformation for sim-to-real reinforcement learning
+AU  - Hanna, Josiah P.
+AU  - Desai, Siddharth
+AU  - Karnan, Haresh
+AU  - Warnell, Garrett
+AU  - Stone, Peter
+PY  - 2021
+T2  - Machine Learning
+VL  - 110
+IS  - 9
+SP  - 2469
+EP  - 2499
+DO  - 10.1007/s10994-021-05982-z
+UR  - https://doi.org/10.1007/s10994-021-05982-z
+LA  - en
+KW  - Sim-to-Real
+KW  - 策略适配与迁移成本
+KW  - 期刊论文
+N1  - 用真实系统的反馈学习动作映射，理解如何在不改动物理引擎的情况下修正仿真。
+ER  - 
+
+TY  - CONF
+TI  - Sim-to-Real: Learning Agile Locomotion For Quadruped Robots
+AU  - Tan, Jie
+AU  - Zhang, Tingnan
+AU  - Coumans, Erwin
+AU  - Iscen, Atil
+AU  - Bai, Yunfei
+AU  - Hafner, Danijar
+AU  - Bohez, Steven
+AU  - Vanhoucke, Vincent
+PY  - 2018
+T2  - Robotics: Science and Systems XIV
+C3  - Robotics: Science and Systems XIV
+DO  - 10.15607/RSS.2018.XIV.010
+UR  - https://doi.org/10.15607/RSS.2018.XIV.010
+LA  - en
+KW  - Sim-to-Real
+KW  - 四足与执行器
+KW  - 会议论文
+KW  - 优先读
+KW  - Crossref 被引≥500
+N1  - 从电机、控制延迟和动力学随机化入门，理解仿真中学会的步态为何会在真机上失效。 另见 https://arxiv.org/abs/1804.10332
+ER  - 
+
+TY  - JOUR
+TI  - Learning agile and dynamic motor skills for legged robots
+AU  - Hwangbo, Jemin
+AU  - Lee, Joonho
+AU  - Dosovitskiy, Alexey
+AU  - Bellicoso, Dario
+AU  - Tsounis, Vassilios
+AU  - Koltun, Vladlen
+AU  - Hutter, Marco
+PY  - 2019
+T2  - Science Robotics
+VL  - 4
+IS  - 26
+SP  - eaau5872
+DO  - 10.1126/scirobotics.aau5872
+UR  - https://doi.org/10.1126/scirobotics.aau5872
+LA  - en
+KW  - Sim-to-Real
+KW  - 四足与执行器
+KW  - 期刊论文
+KW  - 优先读
+KW  - Crossref 被引≥500
+N1  - 用真实执行器数据训练神经网络模型，观察硬件建模如何支持四足机器人运动控制。 另见 https://arxiv.org/abs/1901.08652
+ER  - 
+
+TY  - JOUR
+TI  - Learning quadrupedal locomotion over challenging terrain
+AU  - Lee, Joonho
+AU  - Hwangbo, Jemin
+AU  - Wellhausen, Lorenz
+AU  - Koltun, Vladlen
+AU  - Hutter, Marco
+PY  - 2020
+T2  - Science Robotics
+VL  - 5
+IS  - 47
+SP  - eabc5986
+DO  - 10.1126/scirobotics.abc5986
+UR  - https://doi.org/10.1126/scirobotics.abc5986
+LA  - en
+KW  - Sim-to-Real
+KW  - 四足与执行器
+KW  - 期刊论文
+KW  - Crossref 被引≥500
+N1  - 研究如何利用仿真中的特权信息，训练仅凭本体感觉在复杂地形上行走的策略。 另见 https://arxiv.org/abs/2010.11251
+ER  - 
+
+TY  - CONF
+TI  - Dynamics Randomization Revisited: A Case Study for Quadrupedal Locomotion
+AU  - Xie, Zhaoming
+AU  - Da, Xingye
+AU  - van de Panne, Michiel
+AU  - Babich, Buck
+AU  - Garg, Animesh
+PY  - 2021
+T2  - 2021 IEEE International Conference on Robotics and Automation (ICRA)
+C3  - 2021 IEEE International Conference on Robotics and Automation (ICRA)
+SP  - 4955
+EP  - 4961
+DO  - 10.1109/ICRA48506.2021.9560837
+UR  - https://doi.org/10.1109/ICRA48506.2021.9560837
+LA  - en
+KW  - Sim-to-Real
+KW  - 四足与执行器
+KW  - 会议论文
+N1  - 以四足步行为例，检验何时需要动力学随机化及其可能带来的性能代价。 另见 https://arxiv.org/abs/2011.02404
+ER  - 
+
+TY  - CONF
+TI  - RMA: Rapid Motor Adaptation for Legged Robots
+AU  - Kumar, Ashish
+AU  - Fu, Zipeng
+AU  - Pathak, Deepak
+AU  - Malik, Jitendra
+PY  - 2021
+T2  - Robotics: Science and Systems XVII
+C3  - Robotics: Science and Systems XVII
+DO  - 10.15607/RSS.2021.XVII.011
+UR  - https://doi.org/10.15607/RSS.2021.XVII.011
+LA  - en
+KW  - Sim-to-Real
+KW  - 四足与执行器
+KW  - 会议论文
+KW  - 优先读
+KW  - Crossref 被引≥500
+N1  - 理解机器人如何从近期运动记录推断地形和载荷变化，并在运行中调整策略。 另见 https://arxiv.org/abs/2107.04034
+ER  - 
+
+TY  - CONF
+TI  - Learning to Walk in Minutes Using Massively Parallel Deep Reinforcement Learning
+AU  - Rudin, Nikita
+AU  - Hoeller, David
+AU  - Reist, Philipp
+AU  - Hutter, Marco
+PY  - 2022
+T2  - Proceedings of the 5th Conference on Robot Learning
+C3  - Proceedings of the 5th Conference on Robot Learning
+VL  - 164
+SP  - 91
+EP  - 100
+UR  - https://proceedings.mlr.press/v164/rudin22a.html
+LA  - en
+KW  - Sim-to-Real
+KW  - 四足与执行器
+KW  - 会议论文
+N1  - 展示大规模并行仿真和课程学习如何缩短步态训练时间，并检验真机效果。 另见 https://arxiv.org/abs/2109.11978
+ER  - 
+
+TY  - JOUR
+TI  - Learning robust perceptive locomotion for quadrupedal robots in the wild
+AU  - Miki, Takahiro
+AU  - Lee, Joonho
+AU  - Hwangbo, Jemin
+AU  - Wellhausen, Lorenz
+AU  - Koltun, Vladlen
+AU  - Hutter, Marco
+PY  - 2022
+T2  - Science Robotics
+VL  - 7
+IS  - 62
+SP  - eabk2822
+DO  - 10.1126/scirobotics.abk2822
+UR  - https://doi.org/10.1126/scirobotics.abk2822
+LA  - en
+KW  - Sim-to-Real
+KW  - 四足与执行器
+KW  - 期刊论文
+KW  - Crossref 被引≥500
+N1  - 综合地形感知和本体感觉，应对真实环境中深度传感器的噪声与失效。 另见 https://arxiv.org/abs/2201.08117
+ER  - 
+
+TY  - CONF
+TI  - Walk These Ways: Tuning Robot Control for Generalization with Multiplicity of Behavior
+AU  - Margolis, Gabriel B.
+AU  - Agrawal, Pulkit
+PY  - 2023
+T2  - Proceedings of the 6th Conference on Robot Learning
+C3  - Proceedings of the 6th Conference on Robot Learning
+VL  - 205
+SP  - 22
+EP  - 31
+UR  - https://proceedings.mlr.press/v205/margolis23a.html
+LA  - en
+KW  - Sim-to-Real
+KW  - 四足与执行器
+KW  - 会议论文
+N1  - 用多种可调步态提高策略在陌生地形中的适用性。 另见 https://arxiv.org/abs/2212.03238
+ER  - 
+
+TY  - JOUR
+TI  - Learning quadrupedal locomotion on deformable terrain
+AU  - Choi, Suyoung
+AU  - Ji, Gwanghyeon
+AU  - Park, Jeongsoo
+AU  - Kim, Hyeongjun
+AU  - Mun, Juhyeok
+AU  - Lee, Jeong Hyun
+AU  - Hwangbo, Jemin
+PY  - 2023
+T2  - Science Robotics
+VL  - 8
+IS  - 74
+SP  - eade2256
+DO  - 10.1126/scirobotics.ade2256
+UR  - https://doi.org/10.1126/scirobotics.ade2256
+LA  - en
+KW  - Sim-to-Real
+KW  - 四足与执行器
+KW  - 期刊论文
+N1  - 探讨足端陷入软沙时的接触建模，并用真实沙地奔跑检验迁移。
+ER  - 
+
+TY  - JOUR
+TI  - ANYmal parkour: Learning agile navigation for quadrupedal robots
+AU  - Hoeller, David
+AU  - Rudin, Nikita
+AU  - Sako, Dhionis
+AU  - Hutter, Marco
+PY  - 2024
+T2  - Science Robotics
+VL  - 9
+IS  - 88
+SP  - eadi7566
+DO  - 10.1126/scirobotics.adi7566
+UR  - https://doi.org/10.1126/scirobotics.adi7566
+LA  - en
+KW  - Sim-to-Real
+KW  - 四足与执行器
+KW  - 期刊论文
+N1  - 将跑酷技能、感知和高层导航组合起来，在真实障碍物上检验迁移。 另见 https://arxiv.org/abs/2306.14874
+ER  - 
+
+TY  - CONF
+TI  - Sampling-based System Identification with Active Exploration for Legged Sim2Real Learning
+AU  - Sobanbabu, Nikhil
+AU  - He, Guanqi
+AU  - He, Tairan
+AU  - Yang, Yuxiang
+AU  - Shi, Guanya
+PY  - 2025
+T2  - Proceedings of the 9th Conference on Robot Learning
+C3  - Proceedings of the 9th Conference on Robot Learning
+VL  - 305
+SP  - 578
+EP  - 598
+UR  - https://proceedings.mlr.press/v305/sobanbabu25a.html
+LA  - en
+KW  - Sim-to-Real
+KW  - 四足与执行器
+KW  - 系统辨识与仿真校准
+KW  - 会议论文
+KW  - 2025–2026
+N1  - 通过主动选择真机探索动作提高参数辨识效率，适合研究如何节约实验数据。 另见 https://arxiv.org/abs/2505.14266
+ER  - 
+
+TY  - JOUR
+TI  - Towards bridging the gap: Systematic sim-to-real transfer for diverse legged robots
+AU  - Bjelonic, Filip
+AU  - Tischhauser, Fabian
+AU  - Hutter, Marco
+PY  - 2026
+T2  - The International Journal of Robotics Research
+DO  - 10.1177/02783649261459628
+UR  - https://doi.org/10.1177/02783649261459628
+LA  - en
+KW  - Sim-to-Real
+KW  - 四足与执行器
+KW  - 期刊论文
+KW  - 优先读
+KW  - 2025–2026
+KW  - 2026
+N1  - 从单个执行器、悬空轨迹到地面运动分层验证系统辨识，并跨平台评估能效。 另见 https://arxiv.org/abs/2509.06342
+ER  - 
+
+TY  - JOUR
+TI  - Agile perceptive multiskill locomotion for quadrupedal robots in the wild
+AU  - Kang, Jun-Gill
+AU  - Park, Jaehyun
+AU  - Song, Tae-Gyu
+AU  - Kim, Joon-Ha
+AU  - Hong, Seungwoo
+AU  - Park, Hae-Won
+PY  - 2026
+T2  - Science Robotics
+VL  - 11
+IS  - 116
+SP  - eadz7397
+DO  - 10.1126/scirobotics.adz7397
+UR  - https://doi.org/10.1126/scirobotics.adz7397
+LA  - en
+KW  - Sim-to-Real
+KW  - 四足与执行器
+KW  - 期刊论文
+KW  - 2025–2026
+KW  - 2026
+N1  - 考察简化二维动力学得到的动作先验，怎样用于三维复杂地形的多技能实机控制。 另见 https://arxiv.org/abs/2607.13579
+ER  - 
+
+TY  - MANSCPT
+TI  - DAS-Sim2Real: A Decoupled Actuator--Spring Sim2Real Framework for Reinforcement Learning with High-Reduction-Ratio, Low-Stiffness Series Elastic Actuators
+AU  - Endo, Manabu
+AU  - Koda, Yuta
+AU  - Nagatsuka, Norio
+PY  - 2026
+M3  - arXiv preprint 2612.28140
+UR  - https://arxiv.org/abs/2612.28140
+LA  - en
+KW  - Sim-to-Real
+KW  - 四足与执行器
+KW  - 并联腿与驱动
+KW  - 仿生跳跃与储能
+KW  - 预印本
+KW  - 2025–2026
+KW  - 2026
+N1  - 研究串联弹性执行器与弹簧的解耦建模。仅在三自由度单腿平台做了短时跳跃测试。
+ER  - 
+
+TY  - CONF
+TI  - Sim-to-Real Learning of All Common Bipedal Gaits via Periodic Reward Composition
+AU  - Siekmann, Jonah
+AU  - Godse, Yesh
+AU  - Fern, Alan
+AU  - Hurst, Jonathan
+PY  - 2021
+T2  - 2021 IEEE International Conference on Robotics and Automation (ICRA)
+C3  - 2021 IEEE International Conference on Robotics and Automation (ICRA)
+SP  - 7309
+EP  - 7315
+DO  - 10.1109/ICRA48506.2021.9561814
+UR  - https://doi.org/10.1109/ICRA48506.2021.9561814
+LA  - en
+KW  - Sim-to-Real
+KW  - 双足与人形迁移
+KW  - 会议论文
+N1  - 通过周期奖励在真实双足机器人上学习多种步态，适合分析奖励设计的作用。 另见 https://arxiv.org/abs/2011.01387
+ER  - 
+
+TY  - JOUR
+TI  - Real-world humanoid locomotion with reinforcement learning
+AU  - Radosavovic, Ilija
+AU  - Xiao, Tete
+AU  - Zhang, Bike
+AU  - Darrell, Trevor
+AU  - Malik, Jitendra
+AU  - Sreenath, Koushil
+PY  - 2024
+T2  - Science Robotics
+VL  - 9
+IS  - 89
+SP  - eadi9579
+DO  - 10.1126/scirobotics.adi9579
+UR  - https://doi.org/10.1126/scirobotics.adi9579
+LA  - en
+KW  - Sim-to-Real
+KW  - 双足与人形迁移
+KW  - 期刊论文
+N1  - 利用长时间运动历史适应环境，展示人形机器人在复杂地面上的实机表现。 另见 https://arxiv.org/abs/2303.03381
+ER  - 
+
+TY  - JOUR
+TI  - Learning agile soccer skills for a bipedal robot with deep reinforcement learning
+AU  - Haarnoja, Tuomas
+AU  - Moran, Ben
+AU  - Lever, Guy
+AU  - Huang, Sandy H.
+AU  - Tirumala, Dhruva
+AU  - Humplik, Jan
+AU  - Wulfmeier, Markus
+AU  - Tunyasuvunakool, Saran
+AU  - Siegel, Noah Y.
+AU  - Hafner, Roland
+AU  - Bloesch, Michael
+AU  - Hartikainen, Kristian
+AU  - Byravan, Arunkumar
+AU  - Hasenclever, Leonard
+AU  - Tassa, Yuval
+AU  - Sadeghi, Fereshteh
+AU  - Batchelor, Nathan
+AU  - Casarini, Federico
+AU  - Saliceti, Stefano
+AU  - Game, Charles
+AU  - Sreendra, Neil
+AU  - Patel, Kushal
+AU  - Gwira, Marlon
+AU  - Huber, Andrea
+AU  - Hurley, Nicole
+AU  - Nori, Francesco
+AU  - Hadsell, Raia
+AU  - Heess, Nicolas
+PY  - 2024
+T2  - Science Robotics
+VL  - 9
+IS  - 89
+SP  - eadi8022
+DO  - 10.1126/scirobotics.adi8022
+UR  - https://doi.org/10.1126/scirobotics.adi8022
+LA  - en
+KW  - Sim-to-Real
+KW  - 双足与人形迁移
+KW  - 期刊论文
+N1  - 将仿真足球对抗策略部署到小型双足机器人，观察起身、踢球等快速动作的迁移。 另见 https://arxiv.org/abs/2304.13653
+ER  - 
+
+TY  - MANSCPT
+TI  - Humanoid-Gym: Reinforcement Learning for Humanoid Robot with Zero-Shot Sim2Real Transfer
+AU  - Gu, Xinyang
+AU  - Wang, Yen-Jen
+AU  - Chen, Jianyu
+PY  - 2024
+M3  - arXiv preprint 2404.05695
+UR  - https://arxiv.org/abs/2404.05695
+LA  - en
+KW  - Sim-to-Real
+KW  - 双足与人形迁移
+KW  - 预印本
+N1  - 开源人形机器人训练框架，可沿着跨仿真器测试、实机部署的流程复现。
+ER  - 
+
+TY  - CONF
+TI  - ASAP: Aligning Simulation and Real-World Physics for Learning Agile Humanoid Whole-Body Skills
+AU  - He, Tairan
+AU  - Gao, Jiawei
+AU  - Xiao, Wenli
+AU  - Zhang, Yuanhang
+AU  - Wang, Zi
+AU  - Wang, Jiashun
+AU  - Luo, Zhengyi
+AU  - He, Guanqi
+AU  - Sobanbabu, Nikhil
+AU  - Pan, Chaoyi
+AU  - Yi, Zeji
+AU  - Qu, Guannan
+AU  - Kitani, Kris
+AU  - Hodgins, Jessica
+AU  - Fan, Linxi
+AU  - Zhu, Yuke
+AU  - Liu, Changliu
+AU  - Shi, Guanya
+PY  - 2025
+T2  - Robotics: Science and Systems XXI
+C3  - Robotics: Science and Systems XXI
+DO  - 10.15607/RSS.2025.XXI.066
+UR  - https://doi.org/10.15607/RSS.2025.XXI.066
+LA  - en
+KW  - Sim-to-Real
+KW  - 双足与人形迁移
+KW  - 会议论文
+KW  - 优先读
+KW  - 2025–2026
+N1  - 从实机轨迹学习动作修正模型，将其放回仿真器，改善全身动作跟踪。 另见 https://arxiv.org/abs/2502.01143
+ER  - 
+
+TY  - JOUR
+TI  - BeyondMimic: From motion tracking to versatile humanoid control via guided diffusion
+AU  - Liao, Qiayuan
+AU  - Truong, Takara E.
+AU  - Huang, Xiaoyu
+AU  - Gao, Yuman
+AU  - Tevet, Guy
+AU  - Sreenath, Koushil
+AU  - Liu, C. Karen
+PY  - 2026
+T2  - Science Robotics
+VL  - 11
+IS  - 117
+SP  - eadx8924
+DO  - 10.1126/scirobotics.adx8924
+UR  - https://doi.org/10.1126/scirobotics.adx8924
+LA  - en
+KW  - Sim-to-Real
+KW  - 双足与人形迁移
+KW  - 期刊论文
+KW  - 2025–2026
+KW  - 2026
+N1  - 把运动跟踪技能压缩到扩散模型中，检验新任务向真实人形机器人的迁移。 另见 https://arxiv.org/abs/2508.08241
+ER  - 
+
+TY  - CONF
+TI  - VIRAL: Visual Sim-to-Real at Scale for Humanoid Loco-Manipulation
+AU  - He, Tairan
+AU  - Wang, Zi
+AU  - Xue, Haoru
+AU  - Ben, Qingwei
+AU  - Luo, Zhengyi
+AU  - Xiao, Wenli
+AU  - Yuan, Ye
+AU  - Da, Xingye
+AU  - Castañeda, Fernando
+AU  - Sastry, Shankar
+AU  - Liu, Changliu
+AU  - Shi, Guanya
+AU  - Fan, Linxi Jim
+AU  - Zhu, Yuke
+PY  - 2026
+T2  - 2026 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+C3  - 2026 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+SP  - 13379
+EP  - 13390
+DO  - 10.1109/cvpr54509.2026.01255
+UR  - https://doi.org/10.1109/cvpr54509.2026.01255
+LA  - en
+KW  - Sim-to-Real
+KW  - 双足与人形迁移
+KW  - 会议论文
+KW  - 2025–2026
+KW  - 2026
+N1  - 把仿真中的特权教师策略蒸馏到视觉策略，并对齐相机和灵巧手以实现移动操作。 另见 https://arxiv.org/abs/2511.15200
+ER  - 
+
+TY  - JOUR
+TI  - Learning vision-driven reactive soccer skills for humanoid robots
+AU  - Wang, Yushi
+AU  - Luo, Changsheng
+AU  - Chen, Penghui
+AU  - Liu, Jianran
+AU  - Sun, Weijian
+AU  - Guo, Tong
+AU  - Yang, Kechang
+AU  - Hu, Biao
+AU  - Zhang, Yangang
+AU  - Zhao, Mingguo
+PY  - 2026
+T2  - Science Robotics
+VL  - 11
+IS  - 117
+SP  - eaed1152
+DO  - 10.1126/scirobotics.aed1152
+UR  - https://doi.org/10.1126/scirobotics.aed1152
+LA  - en
+KW  - Sim-to-Real
+KW  - 双足与人形迁移
+KW  - 期刊论文
+KW  - 2025–2026
+KW  - 2026
+N1  - 在仿真训练中主动加入视觉噪声和漏检，检验实机追球及踢球的可靠性。 另见 https://arxiv.org/abs/2511.03996
+ER  - 
+
+TY  - MANSCPT
+TI  - Contact-UAN: Unsupervised Actuator Networks as a Residual World Model for Humanoid Control
+AU  - Fey, Nolan
+AU  - Nguyen, Khai
+AU  - Prabhu, Yash
+AU  - Margolis, Gabriel B.
+AU  - Agrawal, Pulkit
+PY  - 2026
+M3  - arXiv preprint 2610.18991
+UR  - https://arxiv.org/abs/2610.18991
+LA  - en
+KW  - Sim-to-Real
+KW  - 双足与人形迁移
+KW  - 预印本
+KW  - 2025–2026
+KW  - 2026
+N1  - 研究足地接触初始化怎样影响执行器辨识，重点考察力和冲量的迁移。
+ER  - 
+
+TY  - MANSCPT
+TI  - TMA: Sim-to-Real Forceful Humanoid Manipulation via Tactile-Driven Motor Adaptation
+AU  - Chen, Yiting
+AU  - Yu, Kelin
+AU  - Kaingade, Sarthak
+AU  - Trinh, Bryan
+AU  - Hang, Kaiyu
+AU  - Martin-martin, Roberto
+AU  - Fazeli, Nima
+AU  - Wu, X. Alice
+PY  - 2026
+M3  - arXiv preprint 2611.18976
+UR  - https://arxiv.org/abs/2611.18976
+LA  - en
+KW  - Sim-to-Real
+KW  - 双足与人形迁移
+KW  - 预印本
+KW  - 2025–2026
+KW  - 2026
+N1  - 利用触觉历史在线调整多指发力，通过人形机器人转动门把手评估迁移。
+ER  - 
+
+TY  - MANSCPT
+TI  - What Matters for Sim-to-Real Locomotion on Your Newly Built Humanoid
+AU  - Hu, Ariel Bowen
+AU  - Singh, Ishneet Sukhvinder
+AU  - Kumeresh, Jasshan
+AU  - Lim, Zhi Yoong
+AU  - Garcia, Alejandro Elias
+AU  - Yip, Jia Qi
+AU  - Arguel, Selim
+PY  - 2026
+M3  - arXiv preprint 2612.03747
+UR  - https://arxiv.org/abs/2612.03747
+LA  - en
+KW  - Sim-to-Real
+KW  - 双足与人形迁移
+KW  - 预印本
+KW  - 2025–2026
+KW  - 2026
+N1  - 从自制人形机器人的固件和控制接口出发，记录哪些误差需要显式建模。
+ER  - 
+
+TY  - JOUR
+TI  - Deep Drone Racing: From Simulation to Reality With Domain Randomization
+AU  - Loquercio, Antonio
+AU  - Kaufmann, Elia
+AU  - Ranftl, Rene
+AU  - Dosovitskiy, Alexey
+AU  - Koltun, Vladlen
+AU  - Scaramuzza, Davide
+PY  - 2020
+T2  - IEEE Transactions on Robotics
+VL  - 36
+IS  - 1
+SP  - 1
+EP  - 14
+DO  - 10.1109/TRO.2019.2942989
+UR  - https://doi.org/10.1109/TRO.2019.2942989
+LA  - en
+KW  - Sim-to-Real
+KW  - 无人机迁移
+KW  - 期刊论文
+N1  - 在无人机竞速中考察场景外观随机化对真实视觉导航的贡献。 另见 https://arxiv.org/abs/1905.09727
+ER  - 
+
+TY  - CONF
+TI  - Deep Drone Acrobatics
+AU  - Kaufmann, Elia
+AU  - Loquercio, Antonio
+AU  - Ranftl, Rene
+AU  - Müller, Matthias
+AU  - Koltun, Vladlen
+AU  - Scaramuzza, Davide
+PY  - 2020
+T2  - Robotics: Science and Systems XVI
+C3  - Robotics: Science and Systems XVI
+DO  - 10.15607/RSS.2020.XVI.040
+UR  - https://doi.org/10.15607/RSS.2020.XVI.040
+LA  - en
+KW  - Sim-to-Real
+KW  - 无人机迁移
+KW  - 会议论文
+N1  - 以高动态特技飞行为例，说明如何选择中间感知表示以缩小仿真与现实的差距。 另见 https://arxiv.org/abs/2006.05768
+ER  - 
+
+TY  - JOUR
+TI  - Learning high-speed flight in the wild
+AU  - Loquercio, Antonio
+AU  - Kaufmann, Elia
+AU  - Ranftl, René
+AU  - Müller, Matthias
+AU  - Koltun, Vladlen
+AU  - Scaramuzza, Davide
+PY  - 2021
+T2  - Science Robotics
+VL  - 6
+IS  - 59
+SP  - eabg5810
+DO  - 10.1126/scirobotics.abg5810
+UR  - https://doi.org/10.1126/scirobotics.abg5810
+LA  - en
+KW  - Sim-to-Real
+KW  - 无人机迁移
+KW  - 期刊论文
+N1  - 借助仿真专家训练视觉避障策略，在真实复杂场景中验证高速飞行。 另见 https://arxiv.org/abs/2110.05113
+ER  - 
+
+TY  - JOUR
+TI  - Champion-level drone racing using deep reinforcement learning
+AU  - Kaufmann, Elia
+AU  - Bauersfeld, Leonard
+AU  - Loquercio, Antonio
+AU  - Müller, Matthias
+AU  - Koltun, Vladlen
+AU  - Scaramuzza, Davide
+PY  - 2023
+T2  - Nature
+VL  - 620
+IS  - 7976
+SP  - 982
+EP  - 987
+DO  - 10.1038/s41586-023-06419-4
+UR  - https://doi.org/10.1038/s41586-023-06419-4
+LA  - en
+KW  - Sim-to-Real
+KW  - 无人机迁移
+KW  - 期刊论文
+KW  - Crossref 被引≥500
+N1  - 用实飞数据校正仿真与现实的差异，并在真实比赛中检验感知和控制系统。
+ER  - 
+
+TY  - JOUR
+TI  - Sim-to-Real Transfer in Reinforcement Learning for Maneuver Control of a Variable-Pitch MAV
+AU  - Wang, Zhikun
+AU  - Zhao, Shiyu
+PY  - 2025
+T2  - IEEE Transactions on Industrial Electronics
+VL  - 72
+IS  - 10
+SP  - 10445
+EP  - 10454
+DO  - 10.1109/TIE.2025.3558030
+UR  - https://doi.org/10.1109/TIE.2025.3558030
+LA  - en
+KW  - Sim-to-Real
+KW  - 无人机迁移
+KW  - 期刊论文
+KW  - 2025–2026
+N1  - 针对变距螺旋桨微型飞行器，分析复杂执行机构给强化学习迁移带来的困难。 另见 https://arxiv.org/abs/2504.07694
+ER  - 
+
+TY  - MANSCPT
+TI  - Stereo-Planner: Learning Stereo-to-Trajectory Planning for Zero-Shot Sim-to-Real Quadrotor Navigation
+AU  - Shen, Hongming
+AU  - Lu, Junjie
+AU  - Chen, Xun
+AU  - Wang, Wei
+AU  - Xu, Xinhang
+AU  - Tian, Bailing
+AU  - Xie, Lihua
+PY  - 2026
+M3  - arXiv preprint 2610.15560
+UR  - https://arxiv.org/abs/2610.15560
+LA  - en
+KW  - Sim-to-Real
+KW  - 无人机迁移
+KW  - 预印本
+KW  - 2025–2026
+KW  - 2026
+N1  - 从双目图像直接生成四旋翼轨迹，考察端到端视觉规划的零样本迁移。
+ER  - 
+
+TY  - CONF
+TI  - RARA: Zero-shot Sim2Real Visual Navigation with Following Foreground Cues
+AU  - Kelchtermans, Klaas
+AU  - Tuytelaars, Tinne
+PY  - 2022
+T2  - 2022 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)
+C3  - 2022 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)
+SP  - 1704
+EP  - 1710
+DO  - 10.1109/IROS47612.2022.9982066
+UR  - https://doi.org/10.1109/IROS47612.2022.9982066
+LA  - en
+KW  - Sim-to-Real
+KW  - 移动导航
+KW  - 会议论文
+N1  - 用前景线索降低场景背景变化对真实视觉导航的干扰。 另见 https://arxiv.org/abs/2201.02798
+ER  - 
+
+TY  - CONF
+TI  - Rethinking Sim2Real: Lower Fidelity Simulation Leads to Higher Sim2Real Transfer in Navigation
+AU  - Truong, Joanne
+AU  - Rudolph, Max
+AU  - Yokoyama, Naoki Harrison
+AU  - Chernova, Sonia
+AU  - Batra, Dhruv
+AU  - Rai, Akshara
+PY  - 2023
+T2  - Proceedings of the 6th Conference on Robot Learning
+C3  - Proceedings of the 6th Conference on Robot Learning
+VL  - 205
+SP  - 859
+EP  - 870
+UR  - https://proceedings.mlr.press/v205/truong23a.html
+LA  - en
+KW  - Sim-to-Real
+KW  - 移动导航
+KW  - 会议论文
+N1  - 比较运动学与动力学仿真在导航中的收益，讨论固定算力下保真度与样本量的权衡。 另见 https://arxiv.org/abs/2207.10821
+ER  - 
+
+TY  - JOUR
+TI  - Learning robust autonomous navigation and locomotion for wheeled-legged robots
+AU  - Lee, Joonho
+AU  - Bjelonic, Marko
+AU  - Reske, Alexander
+AU  - Wellhausen, Lorenz
+AU  - Miki, Takahiro
+AU  - Hutter, Marco
+PY  - 2024
+T2  - Science Robotics
+VL  - 9
+IS  - 89
+SP  - eadi9641
+DO  - 10.1126/scirobotics.adi9641
+UR  - https://doi.org/10.1126/scirobotics.adi9641
+LA  - en
+KW  - Sim-to-Real
+KW  - 移动导航
+KW  - 轮腿与腿部重构
+KW  - 期刊论文
+N1  - 将高层导航和底层轮腿控制分层训练，在真实户外场景验证泛化。 另见 https://arxiv.org/abs/2405.01792
+ER  - 
+
+TY  - MANSCPT
+TI  - EIDA: Execution-Interface Dynamics Adaptation for Real-to-Sim-to-Real Robot Navigation
+AU  - Qian, Yiwei
+AU  - Wang, Shanze
+AU  - Hu, Qingyuan
+AU  - Zhang, Xinming
+AU  - Zhang, Wei
+PY  - 2026
+M3  - arXiv preprint 2610.01219
+UR  - https://arxiv.org/abs/2610.01219
+LA  - en
+KW  - Sim-to-Real
+KW  - 移动导航
+KW  - 预印本
+KW  - 2025–2026
+KW  - 2026
+N1  - 利用真机数据拟合速度指令到运动反馈的关系，绕开逐个执行器建模的成本。
+ER  - 
+
+TY  - CONF
+TI  - Sim-to-Real Transfer of Vision-Language Navigation in Continuous Environments Using an Ackermann-Steered Mobile Robot
+AU  - Abeywansa, Chalindu
+AU  - Gunasekara, Sahan
+AU  - De Silva, Devindi
+AU  - Dissanayake, Seniru
+AU  - Rodrigo, Ranga
+AU  - Jayasekara, Peshala
+PY  - 2026
+T2  - 2026 12th International Conference on Control, Automation and Robotics (ICCAR)
+C3  - 2026 12th International Conference on Control, Automation and Robotics (ICCAR)
+SP  - 77
+EP  - 84
+DO  - 10.1109/ICCAR69571.2026.11549553
+UR  - https://doi.org/10.1109/ICCAR69571.2026.11549553
+LA  - en
+KW  - Sim-to-Real
+KW  - 移动导航
+KW  - 会议论文
+KW  - 2025–2026
+KW  - 2026
+N1  - 将连续环境下的视觉语言导航迁移到阿克曼转向小车，分析真实传感与运动约束。 另见 https://arxiv.org/abs/2610.07192
+ER  - 
+
+TY  - CONF
+TI  - Sim-to-Real Robot Learning from Pixels with Progressive Nets
+AU  - Rusu, Andrei A.
+AU  - Večerík, Matej
+AU  - Rothörl, Thomas
+AU  - Heess, Nicolas
+AU  - Pascanu, Razvan
+AU  - Hadsell, Raia
+PY  - 2017
+T2  - Proceedings of the 1st Conference on Robot Learning
+C3  - Proceedings of the 1st Conference on Robot Learning
+VL  - 78
+SP  - 262
+EP  - 270
+UR  - https://proceedings.mlr.press/v78/rusu17a.html
+LA  - en
+KW  - Sim-to-Real
+KW  - 视觉抓取与柔性物操作
+KW  - 会议论文
+N1  - 渐进式神经网络如何复用仿真中学到的视觉特征和控制策略，减少实机训练量。 另见 https://arxiv.org/abs/1610.04286
+ER  - 
+
+TY  - CONF
+TI  - Dex-Net 2.0: Deep Learning to Plan Robust Grasps with Synthetic Point Clouds and Analytic Grasp Metrics
+AU  - Mahler, Jeffrey
+AU  - Liang, Jacky
+AU  - Niyaz, Sherdil
+AU  - Laskey, Michael
+AU  - Doan, Richard
+AU  - Liu, Xinyu
+AU  - Aparicio, Juan
+AU  - Goldberg, Ken
+PY  - 2017
+T2  - Robotics: Science and Systems XIII
+C3  - Robotics: Science and Systems XIII
+DO  - 10.15607/RSS.2017.XIII.058
+UR  - https://doi.org/10.15607/RSS.2017.XIII.058
+LA  - en
+KW  - Sim-to-Real
+KW  - 视觉抓取与柔性物操作
+KW  - 会议论文
+KW  - Crossref 被引≥500
+N1  - 以合成深度图和解析抓取指标训练抓取规划器，是研究仿真监督数据的经典起点。 另见 https://arxiv.org/abs/1703.09312
+ER  - 
+
+TY  - CONF
+TI  - Using Simulation and Domain Adaptation to Improve Efficiency of Deep Robotic Grasping
+AU  - Bousmalis, Konstantinos
+AU  - Irpan, Alex
+AU  - Wohlhart, Paul
+AU  - Bai, Yunfei
+AU  - Kelcey, Matthew
+AU  - Kalakrishnan, Mrinal
+AU  - Downs, Laura
+AU  - Ibarz, Julian
+AU  - Pastor, Peter
+AU  - Konolige, Kurt
+AU  - Levine, Sergey
+AU  - Vanhoucke, Vincent
+PY  - 2018
+T2  - 2018 IEEE International Conference on Robotics and Automation (ICRA)
+C3  - 2018 IEEE International Conference on Robotics and Automation (ICRA)
+SP  - 4243
+EP  - 4250
+DO  - 10.1109/ICRA.2018.8460875
+UR  - https://doi.org/10.1109/ICRA.2018.8460875
+LA  - en
+KW  - Sim-to-Real
+KW  - 视觉抓取与柔性物操作
+KW  - 会议论文
+N1  - 比较仿真样本、真实抓取样本和视觉域适应对抓取成功率的影响。 另见 https://arxiv.org/abs/1709.07857
+ER  - 
+
+TY  - CONF
+TI  - Sim-To-Real via Sim-To-Sim: Data-Efficient Robotic Grasping via Randomized-To-Canonical Adaptation Networks
+AU  - James, Stephen
+AU  - Wohlhart, Paul
+AU  - Kalakrishnan, Mrinal
+AU  - Kalashnikov, Dmitry
+AU  - Irpan, Alex
+AU  - Ibarz, Julian
+AU  - Levine, Sergey
+AU  - Hadsell, Raia
+AU  - Bousmalis, Konstantinos
+PY  - 2019
+T2  - 2019 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+C3  - 2019 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+SP  - 12619
+EP  - 12629
+DO  - 10.1109/CVPR.2019.01291
+UR  - https://doi.org/10.1109/CVPR.2019.01291
+LA  - en
+KW  - Sim-to-Real
+KW  - 视觉抓取与柔性物操作
+KW  - 会议论文
+N1  - 把随机化场景映射到统一的仿真外观，考察视觉迁移能节省多少真机数据。 另见 https://arxiv.org/abs/1812.07252
+ER  - 
+
+TY  - CONF
+TI  - Sim-to-Real Reinforcement Learning for Deformable Object Manipulation
+AU  - Matas, Jan
+AU  - James, Stephen
+AU  - Davison, Andrew J.
+PY  - 2018
+T2  - Proceedings of the 2nd Conference on Robot Learning
+C3  - Proceedings of the 2nd Conference on Robot Learning
+VL  - 87
+SP  - 734
+EP  - 743
+UR  - https://proceedings.mlr.press/v87/matas18a.html
+LA  - en
+KW  - Sim-to-Real
+KW  - 视觉抓取与柔性物操作
+KW  - 会议论文
+N1  - 用布料折叠和悬挂任务理解柔性体仿真中的域随机化。 另见 https://arxiv.org/abs/1806.07851
+ER  - 
+
+TY  - CONF
+TI  - FlingBot: The Unreasonable Effectiveness of Dynamic Manipulation for Cloth Unfolding
+AU  - Ha, Huy
+AU  - Song, Shuran
+PY  - 2022
+T2  - Proceedings of the 5th Conference on Robot Learning
+C3  - Proceedings of the 5th Conference on Robot Learning
+VL  - 164
+SP  - 24
+EP  - 33
+UR  - https://proceedings.mlr.press/v164/ha22a.html
+LA  - en
+KW  - Sim-to-Real
+KW  - 视觉抓取与柔性物操作
+KW  - 会议论文
+N1  - 研究双臂高速抖开布料的动态动作如何从仿真迁移至真机。 另见 https://arxiv.org/abs/2105.03655
+ER  - 
+
+TY  - JOUR
+TI  - Benchmarking the Sim-to-Real Gap in Cloth Manipulation
+AU  - Blanco-Mulero, David
+AU  - Barbany, Oriol
+AU  - Alcan, Gokhan
+AU  - Colomé, Adrià
+AU  - Torras, Carme
+AU  - Kyrki, Ville
+PY  - 2024
+T2  - IEEE Robotics and Automation Letters
+VL  - 9
+IS  - 3
+SP  - 2981
+EP  - 2988
+DO  - 10.1109/LRA.2024.3360814
+UR  - https://doi.org/10.1109/LRA.2024.3360814
+LA  - en
+KW  - Sim-to-Real
+KW  - 视觉抓取与柔性物操作
+KW  - 期刊论文
+N1  - 基于真实布料运动，对比 MuJoCo、Bullet、Flex 和 SOFA 四种仿真器的误差。 另见 https://arxiv.org/abs/2310.09543
+ER  - 
+
+TY  - JOUR
+TI  - Learning dexterous in-hand manipulation
+AU  - OpenAI
+AU  - Andrychowicz, Marcin
+AU  - Baker, Bowen
+AU  - Chociej, Maciek
+AU  - Józefowicz, Rafal
+AU  - McGrew, Bob
+AU  - Pachocki, Jakub
+AU  - Petron, Arthur
+AU  - Plappert, Matthias
+AU  - Powell, Glenn
+AU  - Ray, Alex
+AU  - Schneider, Jonas
+AU  - Sidor, Szymon
+AU  - Tobin, Josh
+AU  - Welinder, Peter
+AU  - Weng, Lilian
+AU  - Zaremba, Wojciech
+PY  - 2020
+T2  - The International Journal of Robotics Research
+VL  - 39
+IS  - 1
+SP  - 3
+EP  - 20
+DO  - 10.1177/0278364919887447
+UR  - https://doi.org/10.1177/0278364919887447
+LA  - en
+KW  - Sim-to-Real
+KW  - 灵巧操作
+KW  - 期刊论文
+KW  - 优先读
+KW  - Crossref 被引≥500
+N1  - OpenAI 将纯仿真训练的灵巧手翻转策略部署到真机，适合学习视觉和物理参数随机化。 另见 https://arxiv.org/abs/1808.00177
+ER  - 
+
+TY  - MANSCPT
+TI  - Solving Rubik's Cube with a Robot Hand
+AU  - OpenAI
+AU  - Akkaya, Ilge
+AU  - Andrychowicz, Marcin
+AU  - Chociej, Maciek
+AU  - Litwin, Mateusz
+AU  - McGrew, Bob
+AU  - Petron, Arthur
+AU  - Paino, Alex
+AU  - Plappert, Matthias
+AU  - Powell, Glenn
+AU  - Ribas, Raphael
+AU  - Schneider, Jonas
+AU  - Tezak, Nikolas
+AU  - Tworek, Jerry
+AU  - Welinder, Peter
+AU  - Weng, Lilian
+AU  - Yuan, Qiming
+AU  - Zaremba, Wojciech
+AU  - Zhang, Lei
+PY  - 2019
+M3  - arXiv preprint 1910.07113
+UR  - https://arxiv.org/abs/1910.07113
+LA  - en
+KW  - Sim-to-Real
+KW  - 灵巧操作
+KW  - 域随机化
+KW  - 预印本
+N1  - 自动域随机化的代表作，展示如何逐步扩大训练环境变化范围以完成魔方操作。
+ER  - 
+
+TY  - CONF
+TI  - DeXtreme: Transfer of Agile In-hand Manipulation from Simulation to Reality
+AU  - Handa, Ankur
+AU  - Allshire, Arthur
+AU  - Makoviychuk, Viktor
+AU  - Petrenko, Aleksei
+AU  - Singh, Ritvik
+AU  - Liu, Jingzhou
+AU  - Makoviichuk, Denys
+AU  - Van Wyk, Karl
+AU  - Zhurkevich, Alexander
+AU  - Sundaralingam, Balakumar
+AU  - Narang, Yashraj
+PY  - 2023
+T2  - 2023 IEEE International Conference on Robotics and Automation (ICRA)
+C3  - 2023 IEEE International Conference on Robotics and Automation (ICRA)
+SP  - 5977
+EP  - 5984
+DO  - 10.1109/ICRA48891.2023.10160216
+UR  - https://doi.org/10.1109/ICRA48891.2023.10160216
+LA  - en
+KW  - Sim-to-Real
+KW  - 灵巧操作
+KW  - 会议论文
+N1  - 分析 GPU 并行仿真、视觉估计和控制策略如何共同支撑灵巧手部署。 另见 https://arxiv.org/abs/2210.13702
+ER  - 
+
+TY  - CONF
+TI  - In-Hand Object Rotation via Rapid Motor Adaptation
+AU  - Qi, Haozhi
+AU  - Kumar, Ashish
+AU  - Calandra, Roberto
+AU  - Ma, Yi
+AU  - Malik, Jitendra
+PY  - 2023
+T2  - Proceedings of the 6th Conference on Robot Learning
+C3  - Proceedings of the 6th Conference on Robot Learning
+VL  - 205
+SP  - 1722
+EP  - 1732
+UR  - https://proceedings.mlr.press/v205/qi23a.html
+LA  - en
+KW  - Sim-to-Real
+KW  - 灵巧操作
+KW  - 会议论文
+N1  - 仅用本体感知历史在线适应物体差异，考察从圆柱体训练推广到多种真实物体。 另见 https://arxiv.org/abs/2210.04887
+ER  - 
+
+TY  - CONF
+TI  - DexPoint: Generalizable Point Cloud Reinforcement Learning for Sim-to-Real Dexterous Manipulation
+AU  - Qin, Yuzhe
+AU  - Huang, Binghao
+AU  - Yin, Zhao-Heng
+AU  - Su, Hao
+AU  - Wang, Xiaolong
+PY  - 2023
+T2  - Proceedings of the 6th Conference on Robot Learning
+C3  - Proceedings of the 6th Conference on Robot Learning
+VL  - 205
+SP  - 594
+EP  - 605
+UR  - https://proceedings.mlr.press/v205/qin23a.html
+LA  - en
+KW  - Sim-to-Real
+KW  - 灵巧操作
+KW  - 会议论文
+N1  - 以点云为观察量，研究灵巧操作策略迁移到陌生物体和真实场景的能力。 另见 https://arxiv.org/abs/2211.09423
+ER  - 
+
+TY  - CONF
+TI  - Tactile Sim-to-Real Policy Transfer via Real-to-Sim Image Translation
+AU  - Church, Alex
+AU  - Lloyd, John
+AU  - hadsell, raia
+AU  - Lepora, Nathan F.
+PY  - 2022
+T2  - Proceedings of the 5th Conference on Robot Learning
+C3  - Proceedings of the 5th Conference on Robot Learning
+VL  - 164
+SP  - 1645
+EP  - 1654
+UR  - https://proceedings.mlr.press/v164/church22a.html
+LA  - en
+KW  - Sim-to-Real
+KW  - 触觉迁移
+KW  - 会议论文
+N1  - 将真实触觉图像转换成仿真深度图，帮助复用仿真中学到的触觉控制策略。 另见 https://arxiv.org/abs/2106.08796
+ER  - 
+
+TY  - CONF
+TI  - Learning Purely Tactile In-Hand Manipulation with a Torque-Controlled Hand
+AU  - Sievers, Leon
+AU  - Pitz, Johannes
+AU  - Bauml, Berthold
+PY  - 2022
+T2  - 2022 International Conference on Robotics and Automation (ICRA)
+C3  - 2022 International Conference on Robotics and Automation (ICRA)
+SP  - 2745
+EP  - 2751
+DO  - 10.1109/ICRA46639.2022.9812093
+UR  - https://doi.org/10.1109/ICRA46639.2022.9812093
+LA  - en
+KW  - Sim-to-Real
+KW  - 触觉迁移
+KW  - 会议论文
+N1  - 分析精确动力学辨识与课程学习在力矩控制灵巧手上的作用。 另见 https://arxiv.org/abs/2204.03698
+ER  - 
+
+TY  - CONF
+TI  - Rotating without Seeing: Towards In-hand Dexterity through Touch
+AU  - Yin, Zhao-Heng
+AU  - Huang, Binghao
+AU  - Qin, Yuzhe
+AU  - Chen, Qifeng
+AU  - Wang, Xiaolong
+PY  - 2023
+T2  - Robotics: Science and Systems XIX
+C3  - Robotics: Science and Systems XIX
+DO  - 10.15607/RSS.2023.XIX.036
+UR  - https://doi.org/10.15607/RSS.2023.XIX.036
+LA  - en
+KW  - Sim-to-Real
+KW  - 触觉迁移
+KW  - 会议论文
+N1  - 通过消融实验分析无视觉条件下触觉如何帮助灵巧手旋转新物体。 另见 https://arxiv.org/abs/2303.10880
+ER  - 
+
+TY  - CONF
+TI  - Sim2Real Manipulation on Unknown Objects with Tactile-based Reinforcement Learning
+AU  - Su, Entong
+AU  - Jia, Chengzhe
+AU  - Qin, Yuzhe
+AU  - Zhou, Wenxuan
+AU  - Macaluso, Annabella
+AU  - Huang, Binghao
+AU  - Wang, Xiaolong
+PY  - 2024
+T2  - 2024 IEEE International Conference on Robotics and Automation (ICRA)
+C3  - 2024 IEEE International Conference on Robotics and Automation (ICRA)
+SP  - 9234
+EP  - 9241
+DO  - 10.1109/ICRA57147.2024.10611113
+UR  - https://doi.org/10.1109/ICRA57147.2024.10611113
+LA  - en
+KW  - Sim-to-Real
+KW  - 触觉迁移
+KW  - 会议论文
+N1  - 比较不同触觉表征对真机转动物体任务的影响。 另见 https://arxiv.org/abs/2403.12170
+ER  - 
+
+TY  - CONF
+TI  - AnyRotate: Gravity-Invariant In-Hand Object Rotation with Sim-to-Real Touch
+AU  - Yang, Max
+AU  - lu, chenghua
+AU  - Church, Alex
+AU  - Lin, Yijiong
+AU  - Ford, Christopher J.
+AU  - Li, Haoran
+AU  - Psomopoulou, Efi
+AU  - Barton, David A.W.
+AU  - Lepora, Nathan F.
+PY  - 2025
+T2  - Proceedings of the 8th Conference on Robot Learning
+C3  - Proceedings of the 8th Conference on Robot Learning
+VL  - 270
+SP  - 4727
+EP  - 4747
+UR  - https://proceedings.mlr.press/v270/yang25c.html
+LA  - en
+KW  - Sim-to-Real
+KW  - 触觉迁移
+KW  - 会议论文
+KW  - 2025–2026
+N1  - 考察重力方向变化时，多指触觉反馈如何帮助检测抓取失稳。 另见 https://arxiv.org/abs/2405.07391
+ER  - 
+
+TY  - CONF
+TI  - Sim2Real 2 : Actively Building Explicit Physics Model for Precise Articulated Object Manipulation
+AU  - Ma, Liqian
+AU  - Meng, Jiaojiao
+AU  - Liu, Shuntao
+AU  - Chen, Weihang
+AU  - Xu, Jing
+AU  - Chen, Rui
+PY  - 2023
+T2  - 2023 IEEE International Conference on Robotics and Automation (ICRA)
+C3  - 2023 IEEE International Conference on Robotics and Automation (ICRA)
+SP  - 11698
+EP  - 11704
+DO  - 10.1109/ICRA48891.2023.10160370
+UR  - https://doi.org/10.1109/ICRA48891.2023.10160370
+LA  - en
+KW  - Sim-to-Real
+KW  - 接触操作与场景重建
+KW  - 会议论文
+N1  - 主动探索带关节物体，建立显式物理模型并用于精确操控。 另见 https://arxiv.org/abs/2302.10693
+ER  - 
+
+TY  - CONF
+TI  - IndustReal: Transferring Contact-Rich Assembly Tasks from Simulation to Reality
+AU  - Tang, Bingjie
+AU  - Lin, Michael
+AU  - Akinola, Iretiayo
+AU  - Handa, Ankur
+AU  - Sukhatme, Gaurav
+AU  - Ramos, Fabio
+AU  - Fox, Dieter
+AU  - Narang, Yashraj
+PY  - 2023
+T2  - Robotics: Science and Systems XIX
+C3  - Robotics: Science and Systems XIX
+DO  - 10.15607/RSS.2023.XIX.039
+UR  - https://doi.org/10.15607/RSS.2023.XIX.039
+LA  - en
+KW  - Sim-to-Real
+KW  - 接触操作与场景重建
+KW  - 会议论文
+KW  - 优先读
+N1  - 以精密装配为例，分析接触仿真误差、奖励设计、课程学习和真机控制的关系。 另见 https://arxiv.org/abs/2305.17110
+ER  - 
+
+TY  - CONF
+TI  - Reconciling Reality through Simulation: A Real-To-Sim-to-Real Approach for Robust Manipulation
+AU  - Villasevil, Marcel
+AU  - Simeonov, Anthony
+AU  - Li, Zechu
+AU  - Chan, April
+AU  - Chen, Tao
+AU  - Gupta, Abhishek
+AU  - Agrawal, Pulkit
+PY  - 2024
+T2  - Robotics: Science and Systems XX
+C3  - Robotics: Science and Systems XX
+DO  - 10.15607/RSS.2024.XX.015
+UR  - https://doi.org/10.15607/RSS.2024.XX.015
+LA  - en
+KW  - Sim-to-Real
+KW  - 接触操作与场景重建
+KW  - 视觉适配与场景重建
+KW  - 会议论文
+KW  - 优先读
+N1  - RialTo 从少量实景数据构建数字孪生，再在仿真中强化模仿学习策略。 另见 https://arxiv.org/abs/2403.03949
+ER  - 
+
+TY  - CONF
+TI  - RoboCasa: Large-Scale Simulation of Household Tasks for Generalist Robots
+AU  - Nasiriany, Soroush
+AU  - Maddukuri, Abhiram
+AU  - Zhang, Lance
+AU  - Parikh, Adeet
+AU  - Lo, Aaron
+AU  - Joshi, Abhishek
+AU  - Mandlekar, Ajay
+AU  - Zhu, Yuke
+PY  - 2024
+T2  - Robotics: Science and Systems XX
+C3  - Robotics: Science and Systems XX
+DO  - 10.15607/RSS.2024.XX.050
+UR  - https://doi.org/10.15607/RSS.2024.XX.050
+LA  - en
+KW  - Sim-to-Real
+KW  - 接触操作与场景重建
+KW  - 会议论文
+N1  - 研究合成演示规模和场景多样性对家务操作策略的影响，连接仿真数据与真实任务。 另见 https://arxiv.org/abs/2406.02523
+ER  - 
+
+TY  - CONF
+TI  - DexMimicGen: Automated Data Generation for Bimanual Dexterous Manipulation via Imitation Learning
+AU  - Jiang, Zhenyu
+AU  - Xie, Yuqi
+AU  - Lin, Kevin
+AU  - Xu, Zhenjia
+AU  - Wan, Weikang
+AU  - Mandlekar, Ajay
+AU  - Fan, Linxi Jim
+AU  - Zhu, Yuke
+PY  - 2025
+T2  - 2025 IEEE International Conference on Robotics and Automation (ICRA)
+C3  - 2025 IEEE International Conference on Robotics and Automation (ICRA)
+SP  - 16923
+EP  - 16930
+DO  - 10.1109/ICRA55743.2025.11127809
+UR  - https://doi.org/10.1109/ICRA55743.2025.11127809
+LA  - en
+KW  - Sim-to-Real
+KW  - 大模型与合成数据
+KW  - 会议论文
+KW  - 2025–2026
+N1  - 从少量演示扩增双臂灵巧操作数据，并在真实人形机器人分拣任务上验证。 另见 https://arxiv.org/abs/2410.24185
+ER  - 
+
+TY  - CONF
+TI  - DexGraspNet 2.0: Learning Generative Dexterous Grasping in Large-scale Synthetic Cluttered Scenes
+AU  - Zhang, Jialiang
+AU  - Liu, Haoran
+AU  - Li, Danshi
+AU  - Yu, XinQiang
+AU  - Geng, Haoran
+AU  - Ding, Yufei
+AU  - Chen, Jiayi
+AU  - Wang, He
+PY  - 2025
+T2  - Proceedings of the 8th Conference on Robot Learning
+C3  - Proceedings of the 8th Conference on Robot Learning
+VL  - 270
+SP  - 5106
+EP  - 5133
+UR  - https://proceedings.mlr.press/v270/zhang25j.html
+LA  - en
+KW  - Sim-to-Real
+KW  - 灵巧操作
+KW  - 会议论文
+KW  - 2025–2026
+N1  - 结合合成杂乱场景、局部几何和测试时深度恢复，研究灵巧手零样本抓取。 另见 https://arxiv.org/abs/2410.23004
+ER  - 
+
+TY  - CONF
+TI  - ReBot: Scaling Robot Learning with Real-to-Sim-to-Real Robotic Video Synthesis
+AU  - Fang, Yu
+AU  - Yang, Yue
+AU  - Zhu, Xinghao
+AU  - Zheng, Kaiyuan
+AU  - Bertasius, Gedas
+AU  - Szafir, Daniel
+AU  - Ding, Mingyu
+PY  - 2025
+T2  - 2025 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)
+C3  - 2025 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)
+SP  - 11351
+EP  - 11358
+DO  - 10.1109/IROS60139.2025.11246305
+UR  - https://doi.org/10.1109/IROS60139.2025.11246305
+LA  - en
+KW  - Sim-to-Real
+KW  - 大模型与合成数据
+KW  - 会议论文
+KW  - 2025–2026
+N1  - 利用实景和仿真合成机器人视频，检验数据扩增对 Octo 和 OpenVLA 的作用。 另见 https://arxiv.org/abs/2503.14526
+ER  - 
+
+TY  - CONF
+TI  - Crossing the Human-Robot Embodiment Gap with Sim-to-Real RL using One Human Demonstration
+AU  - Lum, Tyler Ga Wei
+AU  - Lee, Olivia Y.
+AU  - Liu, Karen
+AU  - Bohg, Jeannette
+PY  - 2025
+T2  - Proceedings of the 9th Conference on Robot Learning
+C3  - Proceedings of the 9th Conference on Robot Learning
+VL  - 305
+SP  - 4418
+EP  - 4441
+UR  - https://proceedings.mlr.press/v305/lum25a.html
+LA  - en
+KW  - Sim-to-Real
+KW  - 大模型与合成数据
+KW  - 会议论文
+KW  - 2025–2026
+N1  - 用单次人类演示引导仿真强化学习，分析人手到机器人手的动作迁移。 另见 https://arxiv.org/abs/2504.12609
+ER  - 
+
+TY  - CONF
+TI  - Best of Sim and Real: Decoupled Visuomotor Manipulation via Learning Control in Simulation and Perception in Real
+AU  - Huang, Jialei
+AU  - Yin, Zhaoheng
+AU  - Hu, Yingdong
+AU  - Wang, Shuo
+AU  - Lin, Xingyu
+AU  - Gao, Yang
+PY  - 2026
+T2  - 2026 IEEE International Conference on Robotics and Automation (ICRA)
+C3  - 2026 IEEE International Conference on Robotics and Automation (ICRA)
+SP  - 12883
+EP  - 12890
+DO  - 10.1109/ICRA57385.2026.11697545
+UR  - https://doi.org/10.1109/ICRA57385.2026.11697545
+LA  - en
+KW  - Sim-to-Real
+KW  - 大模型与合成数据
+KW  - 会议论文
+KW  - 2025–2026
+KW  - 2026
+N1  - 将仿真控制训练与真实感知对齐分开，检验物体位置和尺寸变化下的泛化。 另见 https://arxiv.org/abs/2509.25747
+ER  - 
+
+TY  - MANSCPT
+TI  - D-REX: Differentiable Real-to-Sim-to-Real Engine for Learning Dexterous Grasping
+AU  - Lou, Haozhe
+AU  - Zhang, Mingtong
+AU  - Geng, Haoran
+AU  - Zhou, Hanyang
+AU  - He, Sicheng
+AU  - Gao, Zhiyuan
+AU  - Zhao, Siheng
+AU  - Mao, Jiageng
+AU  - Abbeel, Pieter
+AU  - Malik, Jitendra
+AU  - Seita, Daniel
+AU  - Wang, Yue
+PY  - 2026
+M3  - arXiv preprint 2603.01151
+UR  - https://arxiv.org/abs/2603.01151
+LA  - en
+KW  - Sim-to-Real
+KW  - 灵巧操作
+KW  - 预印本
+KW  - 2025–2026
+KW  - 2026
+N1  - 利用真实视觉和控制信号辨识物体质量，分析物理参数精度对抓取力控制的影响。
+ER  - 
+
+TY  - CHAP
+TI  - Grounding Sim-to-Real Generalization in Robotic Manipulation: An Empirical Study with Vision-Language-Action Models
+AU  - Jin, Ruixing
+AU  - Zhu, Zicheng
+AU  - Ouyang, Ruixiang
+AU  - Xu, Sheng
+AU  - Yue, Bo
+AU  - Wu, Zhizheng
+AU  - Liu, Guiliang
+PY  - 2026
+T2  - Computer Vision – ECCV 2026
+SP  - 20
+EP  - 37
+DO  - 10.1007/978-3-032-37602-2_2
+UR  - https://doi.org/10.1007/978-3-032-37602-2_2
+LA  - en
+KW  - Sim-to-Real
+KW  - 大模型与合成数据
+KW  - 论文章节
+KW  - 优先读
+KW  - 2025–2026
+KW  - 2026
+N1  - 通过上万次真机试验，比较随机化、渲染、物理建模和强化学习对视觉语言动作模型迁移的影响。 另见 https://arxiv.org/abs/2603.22876
+ER  - 
+
+TY  - MANSCPT
+TI  - Efficient Sim-to-Real Transfer of World-Action Models from Synthetic Priors
+AU  - Wang, Zixing
+AU  - Sivakumar, Kausik
+AU  - Shang, Jinghuan
+AU  - Hu, Yafei
+AU  - Xie, Zhaoming
+AU  - Gong, Ran
+AU  - Zhang, Xiaohan
+AU  - Schmeckpeper, Karl
+PY  - 2026
+M3  - arXiv preprint 2606.31101
+UR  - https://arxiv.org/abs/2606.31101
+LA  - en
+KW  - Sim-to-Real
+KW  - 大模型与合成数据
+KW  - 预印本
+KW  - 2025–2026
+KW  - 2026
+N1  - 研究世界动作模型如何借助合成演示零样本迁移到提起物体、拉抽屉和取放任务。
+ER  - 
+
+TY  - MANSCPT
+TI  - Tactile Sim2Real without Tactile Simulation via Bottlenecked Latent Reconstruction
+AU  - Yang, Fan
+AU  - Wi, Youngsun
+AU  - Yu, Jinhao
+AU  - Fazeli, Nima
+AU  - Berenson, Dmitry
+PY  - 2026
+M3  - arXiv preprint 2608.15897
+UR  - https://arxiv.org/abs/2608.15897
+LA  - en
+KW  - Sim-to-Real
+KW  - 触觉迁移
+KW  - 预印本
+KW  - 2025–2026
+KW  - 2026
+N1  - 在潜在特征空间对齐真实触觉与仿真接触信息，减少对特定传感器模拟的依赖。
+ER  - 
+
+TY  - MANSCPT
+TI  - ReDex: Repairing Sim-to-Real Dexterous Policies by Finger-Level Compliant Interaction
+AU  - Li, Jinzhou
+AU  - Tabatabaee, Hadi
+AU  - Yu, Kelin
+AU  - Sun, Yuyin
+AU  - Kuo, Cheng-Hao
+AU  - Martín-Martín, Roberto
+AU  - Fazeli, Nima
+AU  - Wu, X. Alice
+AU  - Cheng, Xianyi
+PY  - 2026
+M3  - arXiv preprint 2610.07525
+UR  - https://arxiv.org/abs/2610.07525
+LA  - en
+KW  - Sim-to-Real
+KW  - 灵巧操作
+KW  - 预印本
+KW  - 2025–2026
+KW  - 2026
+N1  - 针对接触时机和力调节误差，用人工指级修正和触觉观察改进仿真训练的灵巧手策略。
+ER  - 
+
+TY  - MANSCPT
+TI  - Factorized Tactile Representation and Control for Sim-to-Real Manipulation
+AU  - Shang, Siqi
+AU  - Aumann, Bianca
+AU  - Brady, Tye
+AU  - Migdal, Joshua
+AU  - Padir, Taskin
+PY  - 2026
+M3  - arXiv preprint 2610.10510
+UR  - https://arxiv.org/abs/2610.10510
+LA  - en
+KW  - Sim-to-Real
+KW  - 触觉迁移
+KW  - 预印本
+KW  - 2025–2026
+KW  - 2026
+N1  - 分开表示接触几何、力分布和时间变化，在力控和插孔任务中检验迁移效果。
+ER  - 
+
+TY  - MANSCPT
+TI  - SMART: Zero-Shot Sim-to-Real Articulated Object Manipulation via Large-Scale Synthetic Pretraining
+AU  - Ao, Jicong
+AU  - Jiang, Shuhan
+AU  - Zhong, Yuling
+AU  - Liu, Yanwen
+AU  - Gao, Yuhan
+AU  - Zhao, Jiangyuan
+AU  - Zhang, Yang
+AU  - Zhu, Shiqiang
+AU  - Bai, Chenjia
+AU  - Li, Xuelong
+PY  - 2026
+M3  - arXiv preprint 2610.07652
+UR  - https://arxiv.org/abs/2610.07652
+LA  - en
+KW  - Sim-to-Real
+KW  - 大模型与合成数据
+KW  - 预印本
+KW  - 2025–2026
+KW  - 2026
+N1  - 用百万级合成演示预训练视觉语言动作模型，考察其对带关节物体的零样本操作。
+ER  - 
+
+TY  - MANSCPT
+TI  - SimVLA: Zero-Shot Sim-to-Real VLA Learning for Mobile Manipulation
+AU  - Baik, Kyoungin
+AU  - Lee, Youngwoon
+PY  - 2026
+M3  - arXiv preprint 2610.11248
+UR  - https://arxiv.org/abs/2610.11248
+LA  - en
+KW  - Sim-to-Real
+KW  - 大模型与合成数据
+KW  - 预印本
+KW  - 2025–2026
+KW  - 2026
+N1  - 使用仿真动作数据和视觉问答监督训练移动操作策略，在真实补货、倾倒和清洁任务上测试。
+ER  - 
+
+TY  - MANSCPT
+TI  - RoboCodeVerse: Scaling Sim-Verified Articulated Assets as Code for Robot Manipulation
+AU  - Zeng, Ziyao
+AU  - Yu, Xinlei
+AU  - Gao, Yipeng
+AU  - Wang, Zeqing
+AU  - Sun, Xiatao
+AU  - Wang, Hao
+AU  - Gao, Shenyuan
+AU  - Guo, Ziyu
+AU  - Tian, Yuan
+AU  - Wang, Zihan
+AU  - Yang, Fengyu
+AU  - Zhang, Renrui
+AU  - Ge, Yunhao
+AU  - Culbertson, Heather
+AU  - Rakita, Daniel
+PY  - 2026
+M3  - arXiv preprint 2612.10470
+UR  - https://arxiv.org/abs/2612.10470
+LA  - en
+KW  - Sim-to-Real
+KW  - 大模型与合成数据
+KW  - 预印本
+KW  - 2025–2026
+KW  - 2026
+N1  - 通过代码生成并在仿真中核验带关节物体模型，考察物体种类规模和真机迁移的关系。
+ER  - 
+
