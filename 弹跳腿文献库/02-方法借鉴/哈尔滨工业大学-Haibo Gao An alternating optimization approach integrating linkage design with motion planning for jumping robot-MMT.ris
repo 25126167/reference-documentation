@@ -1,0 +1,24 @@
+TY  - JOUR
+TI  - An alternating optimization approach integrating linkage design with motion planning for jumping robot
+AU  - Gao, Haibo
+AU  - Shan, Kaizheng
+AU  - Wang, Shengjun
+AU  - Han, Liangliang
+AU  - Yao, Jie
+AU  - Yu, Haitao
+PY  - 2023
+T2  - Mechanism and Machine Theory
+J2  - MMT
+VL  - 185
+SP  - 105332
+DO  - 10.1016/j.mechmachtheory.2023.105332
+UR  - https://doi.org/10.1016/j.mechmachtheory.2023.105332
+LA  - en
+KW  - 弹跳腿
+KW  - 02-方法借鉴
+KW  - MMT
+KW  - 机构与运动联合优化
+KW  - 机构综合
+N1  - 一作署名单位为哈尔滨工业大学。通过交替优化联动机构参数和运动规划。可把本项目受几何约束的尺寸优化与预紧量扫描分开叙述，再评估二者是否相互影响。
+ER  - 
+

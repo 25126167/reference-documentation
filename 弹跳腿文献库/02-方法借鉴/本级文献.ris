@@ -1,0 +1,1548 @@
+TY  - THES
+TI  - Dynamics and energy efficiency of jumping systems
+AU  - Lo, Kwok Cheung John
+PY  - 2023
+PB  - The University of Manchester
+M3  - PhD thesis
+UR  - https://research.manchester.ac.uk/en/studentTheses/dynamics-and-energy-efficiency-of-jumping-systems/
+LA  - en
+KW  - 弹跳腿
+KW  - 02-方法借鉴
+KW  - PhD
+KW  - 弹簧布局与离地建模
+KW  - 弹性储能
+KW  - 起跳与测量
+N1  - 一作署名单位为曼彻斯特大学。第 5 章从第 67 页起讨论非线性弹簧，5.3.3 节专论弹簧方向与数量。第 6 章从第 86 页起分析多体系统的离地条件，可参考 6.4 节的试验设计。 全文来源 https://pure.manchester.ac.uk/ws/portalfiles/portal/353786417/FULL_TEXT.PDF
+ER  - 
+
+TY  - JOUR
+TI  - A Flea Beetle-Inspired Combustion-Powered Jumping Robot
+AU  - Sun, Zonghui
+AU  - Zhang, Tianhao
+AU  - Zong, Le
+AU  - Yang, Pingping
+AU  - Li, Wenjie
+AU  - Huang, Zhengzhong
+AU  - Zhang, Guoteng
+AU  - Ge, Siqin
+PY  - 2025
+T2  - Journal of Bionic Engineering
+J2  - JBE
+VL  - 22
+IS  - 4
+SP  - 1622
+EP  - 1636
+DO  - 10.1007/s42235-025-00726-4
+UR  - https://doi.org/10.1007/s42235-025-00726-4
+LA  - en
+KW  - 弹跳腿
+KW  - 02-方法借鉴
+KW  - JBE
+KW  - 跳甲仿生与旋转损失
+KW  - 弹性储能
+KW  - 起跳与测量
+N1  - 一作署名单位为中科院动物研究所。从跳甲起跳行为发展燃烧驱动样机。可借鉴其对起跳方向和转动能量的关注，分析自由跳姿态偏差，比较时单列动力来源。
+ER  - 
+
+TY  - JOUR
+TI  - Comparative Study on Load-Carrying Capacity of Insect-Scale Microrobots with Rear-Leg Actuation and Front-Leg Actuation Configurations
+AU  - Wei, Lizhao
+AU  - Zhan, Wencheng
+AU  - Yu, Xian
+AU  - Yan, Feng
+AU  - Wang, Haoxuan
+AU  - Leng, Jiaming
+AU  - Xu, Heming
+AU  - Cai, Pei
+AU  - Yan, Xiaojun
+AU  - Liu, Zhiwei
+PY  - 2025
+T2  - Journal of Bionic Engineering
+J2  - JBE
+VL  - 22
+IS  - 5
+SP  - 2383
+EP  - 2395
+DO  - 10.1007/s42235-025-00763-z
+UR  - https://doi.org/10.1007/s42235-025-00763-z
+LA  - en
+KW  - 弹跳腿
+KW  - 02-方法借鉴
+KW  - JBE
+KW  - 负载能力与构型
+KW  - 机构综合
+KW  - 起跳与测量
+KW  - 带载性能
+N1  - 一作署名单位为北京航空航天大学。通过仿真与试验比较前后腿驱动的微型机器人在不同载荷下的运动表现。可借鉴横轴使用负载质量比的比较方式，文中的奔跑速度不宜直接换算为跳高。
+ER  - 
+
+TY  - JOUR
+TI  - Design and Experimental Study of Special Elastic Leg Joint for Quadruped Robots
+AU  - Hua, Zisen
+AU  - Chen, Chi
+AU  - Rong, Xuewen
+AU  - Li, Yibin
+PY  - 2025
+T2  - Journal of Bionic Engineering
+J2  - JBE
+VL  - 22
+IS  - 2
+SP  - 642
+EP  - 653
+DO  - 10.1007/s42235-024-00640-1
+UR  - https://doi.org/10.1007/s42235-024-00640-1
+LA  - en
+KW  - 弹跳腿
+KW  - 02-方法借鉴
+KW  - JBE
+KW  - 关节弹性与单腿试验
+KW  - 机构综合
+KW  - 弹性储能
+KW  - 起跳与测量
+N1  - 一作署名单位为安徽理工大学。分析弹性元件变形、足地接触力与缓冲行程之间的关系，并搭建单腿试验台。可参照其思路校验六杆机构的静态力与位移映射。
+ER  - 
+
+TY  - JOUR
+TI  - Simulating the GRF of Humanoid Robot Vertical Jumping Using a Simplified Model with a Foot Structure for Foot Design
+AU  - Yi, Chuanku
+AU  - Chen, Xuechao
+AU  - Zhang, Yu
+AU  - Yu, Zhangguo
+AU  - Qi, Haoxiang
+AU  - Liu, Yaliang
+AU  - Huang, Qiang
+PY  - 2024
+T2  - Journal of Bionic Engineering
+J2  - JBE
+VL  - 21
+IS  - 1
+SP  - 112
+EP  - 125
+DO  - 10.1007/s42235-023-00429-8
+UR  - https://doi.org/10.1007/s42235-023-00429-8
+LA  - en
+KW  - 弹跳腿
+KW  - 02-方法借鉴
+KW  - JBE
+KW  - 足端结构与支反力
+KW  - 起跳与测量
+N1  - 一作署名单位为北京理工大学。将足部结构纳入简化跳跃模型，分析地面反力并验证落地缓冲。可用于设计足垫对照和辨识接触力波形，蹬地峰和落地峰应分别报告。
+ER  - 
+
+TY  - JOUR
+TI  - An Untethered Miniature Soft Jumping Robot Inspired by Quadrupeds
+AU  - Zhong, Tianliang
+AU  - Wei, Fanan
+AU  - Zhai, Zhushan
+AU  - Yang, Wenguang
+PY  - 2023
+T2  - Journal of Bionic Engineering
+J2  - JBE
+VL  - 20
+IS  - 4
+SP  - 1467
+EP  - 1480
+DO  - 10.1007/s42235-023-00342-0
+UR  - https://doi.org/10.1007/s42235-023-00342-0
+LA  - en
+KW  - 弹跳腿
+KW  - 02-方法借鉴
+KW  - JBE
+KW  - 微型软体跳跃
+KW  - 起跳与测量
+N1  - 一作署名单位为福州大学。以外加磁场驱动单腿软体样机实现连续跳跃。可作驱动方式分类的例子，比较单位质量性能时应注明外部供能及是否携带能源。
+ER  - 
+
+TY  - JOUR
+TI  - Research on Bionic Jumping and Soft Landing of Single Leg System in Quadruped Robot
+AU  - Zhang, Jinzhu
+AU  - Li, Miao
+AU  - Cao, Jiandong
+AU  - Dou, Yuhan
+AU  - Xiong, Xiaoyan
+PY  - 2023
+T2  - Journal of Bionic Engineering
+J2  - JBE
+VL  - 20
+IS  - 5
+SP  - 2088
+EP  - 2107
+DO  - 10.1007/s42235-023-00360-y
+UR  - https://doi.org/10.1007/s42235-023-00360-y
+LA  - en
+KW  - 弹跳腿
+KW  - 02-方法借鉴
+KW  - JBE
+KW  - 单腿动量与跳高
+KW  - 弹性储能
+KW  - 起跳与测量
+N1  - 一作署名单位为太原理工大学。研究单腿各构件在跳跃中的动能和动量变化及软着陆规划。可用于解释为何杆件动能与主体竖直动能应分开统计，并标注主动控制条件。
+ER  - 
+
+TY  - JOUR
+TI  - Dyno-Kinematic Leg Design for High Energy Robotic Locomotion
+AU  - Austin, Max
+AU  - Brown, Jason
+AU  - Nicholson, John
+AU  - Clark, Jonathan
+PY  - 2023
+T2  - Journal of Mechanisms and Robotics
+J2  - JMR
+VL  - 15
+IS  - 3
+SP  - 031001
+DO  - 10.1115/1.4055998
+UR  - https://doi.org/10.1115/1.4055998
+LA  - en
+KW  - 弹跳腿
+KW  - 02-方法借鉴
+KW  - JMR
+KW  - 动力学约束下的腿部设计
+KW  - 弹性储能
+KW  - 带载性能
+N1  - 一作署名单位为佛罗里达州立大学。提出按动态任务评价腿部工作空间的设计方法。可从几何可达行程进一步筛出满足力和速度要求的行程，讨论负载增加时的有效工作区间。
+ER  - 
+
+TY  - JOUR
+TI  - A High-Speed Launching Mechanism Inspired by a Slingshot Spider’s Web
+AU  - Bates, Tom
+AU  - Gerig, John
+AU  - Avitia, Manuel
+AU  - Waldvogel, Gunnar
+AU  - Legesse, Tesfay
+AU  - Washington, Justin
+AU  - Bhounsule, Pranav A.
+PY  - 2022
+T2  - Journal of Bionic Engineering
+J2  - JBE
+VL  - 19
+IS  - 2
+SP  - 440
+EP  - 447
+DO  - 10.1007/s42235-022-00165-5
+UR  - https://doi.org/10.1007/s42235-022-00165-5
+LA  - en
+KW  - 弹跳腿
+KW  - 02-方法借鉴
+KW  - JBE
+KW  - 预加载与高速释放
+KW  - 弹性储能
+KW  - 锁止与传动
+KW  - 起跳与测量
+N1  - 一作署名单位为伊利诺伊大学芝加哥分校。用多根弹性管构成锥形弹射机构，研究预载与释放性能。可借鉴其多弹性元件的对照方法，考察相同预载下三簧储能及运动件惯量的影响。 可获取的版本为作者稿，引用以出版记录为准。 全文来源 https://pab47.github.io/papers/2022Bates_HighSpeed.pdf
+ER  - 
+
+TY  - JOUR
+TI  - Novel Methodology for Inflection Circle-Based Synthesis of Straight Line Crank Rocker Mechanism
+AU  - Shiwalkar, P. B.
+AU  - Moghe, S. D.
+AU  - Modak, J. P.
+PY  - 2022
+T2  - Journal of Mechanisms and Robotics
+J2  - JMR
+VL  - 14
+IS  - 5
+SP  - 055001
+DO  - 10.1115/1.4053373
+UR  - https://doi.org/10.1115/1.4053373
+LA  - en
+KW  - 弹跳腿
+KW  - 02-方法借鉴
+KW  - JMR
+KW  - 近直线机构综合
+KW  - 机构综合
+N1  - 一作署名单位为拉姆德奥巴巴工程与管理学院。用拐点圆综合含近直线段的曲柄摇杆机构。可把四杆基机构与六杆放大后的有效行程、直线方向及偏差放入同一张设计对比表。
+ER  - 
+
+TY  - JOUR
+TI  - Locomotion Identification Method of one-DOF Six-Bar for Jumping Robot
+AU  - Shun, Gui
+PY  - 2021
+T2  - Journal of Mechanisms and Robotics
+J2  - JMR
+SP  - 1
+EP  - 20
+DO  - 10.1115/1.4052698
+UR  - https://doi.org/10.1115/1.4052698
+LA  - en
+KW  - 弹跳腿
+KW  - 02-方法借鉴
+KW  - JMR
+KW  - 单自由度六杆辨识
+KW  - 机构综合
+N1  - 一作署名单位为南洋理工大学。用狨猴跳跃数据辨识 Watt I 六杆参数并制作样机。可借鉴目标轨迹、约束与损失函数的定义。Crossref 仅有在线稿记录，正式引用前应核对出版状态。
+ER  - 
+
+TY  - JOUR
+TI  - An Articulated Closed Kinematic Chain Planar Robotic Leg for High-Speed Locomotion
+AU  - Liu, Yujiong
+AU  - Ben-Tzvi, Pinhas
+PY  - 2020
+T2  - Journal of Mechanisms and Robotics
+J2  - JMR
+VL  - 12
+IS  - 4
+SP  - 041003
+DO  - 10.1115/1.4045689
+UR  - https://doi.org/10.1115/1.4045689
+LA  - en
+KW  - 弹跳腿
+KW  - 02-方法借鉴
+KW  - JMR
+KW  - 单自由度闭链腿
+KW  - 机构综合
+KW  - 起跳与测量
+N1  - 一作署名单位为弗吉尼亚理工大学。单驱动轻量六杆耦合髋膝运动，并通过参数优化生成足端轨迹。可参考其区分闭链动力学仿真验证和样机轨迹测量的写法。 全文来源 https://par.nsf.gov/servlets/purl/10155493
+ER  - 
+
+TY  - JOUR
+TI  - Nonlinear Stiffness Analysis of Spring-Loaded Inverted Slider Crank Mechanisms With a Unified Model
+AU  - Li, Zhongyi
+AU  - Bai, Shaoping
+AU  - Chen, Weihai
+AU  - Zhang, Jianbin
+PY  - 2020
+T2  - Journal of Mechanisms and Robotics
+J2  - JMR
+VL  - 12
+IS  - 3
+SP  - 031011
+DO  - 10.1115/1.4045649
+UR  - https://doi.org/10.1115/1.4045649
+LA  - en
+KW  - 弹跳腿
+KW  - 02-方法借鉴
+KW  - JMR
+KW  - 多弹簧与等效刚度
+KW  - 机构综合
+KW  - 弹性储能
+N1  - 一作署名单位为奥尔堡大学。给出不同装簧方案的统一刚度模型，并逐个分析弹簧对总体刚度的贡献。可在六杆上逐簧绘制势能、等效输出力和刚度，注意原文采用倒置曲柄滑块。
+ER  - 
+
+TY  - JOUR
+TI  - Energy-Optimal Hopping in Parallel and Series Elastic One-Dimensional Monopeds
+AU  - Yesilevskiy, Yevgeniy
+AU  - Gan, Zhenyu
+AU  - David Remy, C.
+PY  - 2018
+T2  - Journal of Mechanisms and Robotics
+J2  - JMR
+VL  - 10
+IS  - 3
+SP  - 031008
+DO  - 10.1115/1.4039496
+UR  - https://doi.org/10.1115/1.4039496
+LA  - en
+KW  - 弹跳腿
+KW  - 02-方法借鉴
+KW  - JMR
+KW  - 弹性布置与能耗口径
+KW  - 弹性储能
+N1  - 一作署名单位为密歇根大学安娜堡分校。在一维单腿跳跃模型中比较串联与并联弹性驱动，最优选择随损耗和目标函数而变。建议分列电能、机械功和初始弹性势能，标清各项效率的分母。
+ER  - 
+
+TY  - JOUR
+TI  - A parallel actuated pantograph leg for high-speed locomotion
+AU  - Guo, Wei
+AU  - Cai, Changrong
+AU  - Li, Mantian
+AU  - Zha, Fusheng
+AU  - Wang, Pengfei
+AU  - Wang, Kenan
+PY  - 2017
+T2  - Journal of Bionic Engineering
+J2  - JBE
+VL  - 14
+IS  - 2
+SP  - 202
+EP  - 217
+DO  - 10.1016/s1672-6529(16)60391-8
+UR  - https://doi.org/10.1016/s1672-6529(16)60391-8
+LA  - en
+KW  - 弹跳腿
+KW  - 02-方法借鉴
+KW  - JBE
+KW  - 受电弓放大机构
+KW  - 机构综合
+N1  - 一作署名单位为哈尔滨工业大学。研究并联驱动受电弓腿控制点与足端的位置和力传递。可在机构设计一节同时展示位移放大与力传递比，说明放大行程的代价。
+ER  - 
+
+TY  - JOUR
+TI  - Homotopy Directed Optimization to Design a Six-Bar Linkage for a Lower Limb With a Natural Ankle Trajectory
+AU  - Tsuge, Brandon Y.
+AU  - Plecnik, Mark M.
+AU  - Michael McCarthy, J.
+PY  - 2016
+T2  - Journal of Mechanisms and Robotics
+J2  - JMR
+VL  - 8
+IS  - 6
+SP  - 061009
+DO  - 10.1115/1.4034141
+UR  - https://doi.org/10.1115/1.4034141
+LA  - en
+KW  - 弹跳腿
+KW  - 02-方法借鉴
+KW  - JMR
+KW  - 六杆轨迹优化
+KW  - 机构综合
+N1  - 一作署名单位为加州大学欧文分校。将少量精确点综合与密集目标点优化结合，生成踝关节轨迹。可用于解释为何在优化选点之外还要对整段蹬伸行程报告最大横向误差。 全文来源 https://escholarship.org/content/qt814867p9/qt814867p9.pdf?t=nt4grv
+ER  - 
+
+TY  - JOUR
+TI  - Fabrication of Composite and Sheet Metal Laminated Bistable Jumping Mechanism
+AU  - Jung, Sun-Pill
+AU  - Jung, Gwang-Pil
+AU  - Koh, Je-Sung
+AU  - Lee, Dae-Young
+AU  - Cho, Kyu-Jin
+PY  - 2015
+T2  - Journal of Mechanisms and Robotics
+J2  - JMR
+VL  - 7
+IS  - 2
+SP  - 021010
+DO  - 10.1115/1.4029489
+UR  - https://doi.org/10.1115/1.4029489
+LA  - en
+KW  - 弹跳腿
+KW  - 02-方法借鉴
+KW  - JMR
+KW  - 双稳态储释能
+KW  - 弹性储能
+KW  - 锁止与传动
+KW  - 起跳与测量
+N1  - 一作署名单位为首尔大学。用层压金属片弹簧和双稳态机构实现突跳，报告储能、初始离地速度及跳高。适合用作锁止释放之外的结构对照，并说明储能与跳高如何分别测得。 全文来源 https://c5576de1-f270-437c-a14a-d91644d127f5.filesusr.com/ugd/f7839e_851180eaba2f4432b89515aa1cbb1f2c.pdf
+ER  - 
+
+TY  - JOUR
+TI  - Singularity-Based Four-Bar Linkage Mechanism for Impulsive Torque With High Energy Efficiency
+AU  - Mashimo, Tomoaki
+AU  - Urakubo, Takateru
+AU  - Kanade, Takeo
+PY  - 2015
+T2  - Journal of Mechanisms and Robotics
+J2  - JMR
+VL  - 7
+IS  - 3
+SP  - 031002
+DO  - 10.1115/1.4028930
+UR  - https://doi.org/10.1115/1.4028930
+LA  - en
+KW  - 弹跳腿
+KW  - 02-方法借鉴
+KW  - JMR
+KW  - 瞬时力矩与奇异位形
+KW  - 机构综合
+KW  - 弹性储能
+KW  - 锁止与传动
+N1  - 一作署名单位为丰桥技术科学大学。四杆机构利用奇异位形附近的传动特性产生冲击力矩，并与同尺寸平行四边形机构比较。可借鉴其基准机构选择及电流、输出力矩的分开评价。
+ER  - 
+
+TY  - JOUR
+TI  - A Bio-Inspired Hopping Kangaroo Robot with an Active Tail
+AU  - Liu, Guan-Horng
+AU  - Lin, Hou-Yi
+AU  - Lin, Huai-Yu
+AU  - Chen, Shao-Tuan
+AU  - Lin, Pei-Chun
+PY  - 2014
+T2  - Journal of Bionic Engineering
+J2  - JBE
+VL  - 11
+IS  - 4
+SP  - 541
+EP  - 555
+DO  - 10.1016/s1672-6529(14)60066-4
+UR  - https://doi.org/10.1016/s1672-6529(14)60066-4
+LA  - en
+KW  - 弹跳腿
+KW  - 02-方法借鉴
+KW  - JBE
+KW  - 空中姿态与俯仰
+KW  - 弹性储能
+KW  - 起跳与测量
+N1  - 一作署名单位为台湾大学。利用滚动弹簧倒立摆模型描述连续弹跳，并以主动尾部补偿俯仰。可作为自由跳实验中测量机身角度、解释偏转的参照。 全文来源 http://peichunlin.me.ntu.edu.tw/Homepage/research/Publication/Journal%20papers/2014%20JBE.pdf
+ER  - 
+
+TY  - JOUR
+TI  - The Mechanics and Trajectory Control in Locust Jumping
+AU  - Han, Longbao
+AU  - Wang, Zhouyi
+AU  - Ji, Aihong
+AU  - Dai, Zhendong
+PY  - 2013
+T2  - Journal of Bionic Engineering
+J2  - JBE
+VL  - 10
+IS  - 2
+SP  - 194
+EP  - 200
+DO  - 10.1016/s1672-6529(13)60215-2
+UR  - https://doi.org/10.1016/s1672-6529(13)60215-2
+LA  - en
+KW  - 弹跳腿
+KW  - 02-方法借鉴
+KW  - JBE
+KW  - 高速录像与地面反力
+KW  - 起跳与测量
+N1  - 一作署名单位为南京航空航天大学。结合高速录像和后腿反力测量研究蝗虫起跳方向。可同步记录初始位姿、接触力与离地角，引用时一并核对勘误 10.1016/S1672-6529(14)60032-9。
+ER  - 
+
+TY  - JOUR
+TI  - Full Rotatability and Singularity of Six-Bar and Geared Five-Bar Linkages
+AU  - Ting, Kwun-Lon
+AU  - Wang, Jun
+AU  - Xue, Changyu
+AU  - Currie, Kenneth R.
+PY  - 2010
+T2  - Journal of Mechanisms and Robotics
+J2  - JMR
+VL  - 2
+IS  - 1
+SP  - 011011
+DO  - 10.1115/1.4000517
+UR  - https://doi.org/10.1115/1.4000517
+LA  - en
+KW  - 弹跳腿
+KW  - 02-方法借鉴
+KW  - JMR
+KW  - 六杆死点与分支
+KW  - 机构综合
+KW  - 锁止与传动
+N1  - 一作署名单位为田纳西理工大学。讨论六杆及齿轮五杆各装配分支上的死点识别。可在尺寸优化后检查实际压缩至释放区间是否连续可达，区别于要求输入整周回转。
+ER  - 
+
+TY  - JOUR
+TI  - A Bio-Inspired Synchronization Gear for Motion Uncertainty of Parallel-Spring Jumping Robots: Modeling, Design, and Verification
+AU  - Yang, Yang
+AU  - Kong, Deyi
+AU  - Wei, Yuliang
+AU  - Bian, Shiyuan
+AU  - Su, Zhengguo
+PY  - 2026
+T2  - IEEE Robotics and Automation Letters
+J2  - RA-L
+DO  - 10.1109/lra.2026.3762832
+UR  - https://doi.org/10.1109/lra.2026.3762832
+LA  - en
+KW  - 弹跳腿
+KW  - 02-方法借鉴
+KW  - RA-L
+KW  - 并联弹簧支路同步
+KW  - 弹性储能
+KW  - 锁止与传动
+KW  - 起跳与测量
+N1  - 一作署名单位为安庆师范大学。研究制造偏差引起的双支路变形不对称及齿轮同步。可提示装配误差对自由跳姿态的影响。2026 年已有在线记录，Crossref 卷期为 2027 年 2 月，引用前核对正式期次。
+ER  - 
+
+TY  - JOUR
+TI  - Hybrid locomotion at the insect scale: Combined flying and jumping for enhanced efficiency and versatility
+AU  - Hsiao, Yi-Hsuan
+AU  - Bai, Songnan
+AU  - Guan, Zhongtao
+AU  - Kim, Suhan
+AU  - Ren, Zhijian
+AU  - Chirarattananon, Pakpong
+AU  - Chen, Yufeng
+PY  - 2025
+T2  - Science Advances
+J2  - Sci Adv
+VL  - 11
+IS  - 15
+SP  - eadu4474
+DO  - 10.1126/sciadv.adu4474
+UR  - https://doi.org/10.1126/sciadv.adu4474
+LA  - en
+KW  - 弹跳腿
+KW  - 02-方法借鉴
+KW  - Sci Adv
+KW  - 载荷与功耗对照
+KW  - 弹性储能
+KW  - 起跳与测量
+KW  - 带载性能
+KW  - 扑翼与跳飞
+N1  - 一作署名单位为麻省理工学院。伸缩腿配合扑翼实现连续跳跃，并测量功耗及负载能力。比较时应分别标注外接供电、跳跃频率和单次弹射的能量口径。 全文来源 https://pmc-oa-opendata.s3.amazonaws.com/PMC11980840.1/PMC11980840.1.pdf
+ER  - 
+
+TY  - JOUR
+TI  - Design and control of jumping microrobots with torque reversal latches
+AU  - Skowronski, Nolan
+AU  - Malek Pour, Mohammadamin
+AU  - Singh, Shashwat
+AU  - Longo, Sarah J
+AU  - St Pierre, Ryan
+PY  - 2024
+T2  - Bioinspiration & Biomimetics
+J2  - BB
+VL  - 19
+IS  - 4
+SP  - 046007
+DO  - 10.1088/1748-3190/ad46b9
+UR  - https://doi.org/10.1088/1748-3190/ad46b9
+LA  - en
+KW  - 弹跳腿
+KW  - 02-方法借鉴
+KW  - BB
+KW  - 力矩反向解锁
+KW  - 弹性储能
+KW  - 锁止与传动
+N1  - 一作署名单位为纽约州立大学布法罗分校。用力矩反向触发研究电机与弹簧匹配对跳跃可调性的影响。可对比不完全齿轮的最后啮合位置与解锁条件。 全文来源 https://iopscience.iop.org/article/10.1088/1748-3190/ad46b9/pdf
+ER  - 
+
+TY  - JOUR
+TI  - Fast ground-to-air transition with avian-inspired multifunctional legs
+AU  - Shin, Won Dong
+AU  - Phan, Hoang-Vu
+AU  - Daley, Monica A.
+AU  - Ijspeert, Auke J.
+AU  - Floreano, Dario
+PY  - 2024
+T2  - Nature
+J2  - Nature
+VL  - 636
+IS  - 8041
+SP  - 86
+EP  - 91
+DO  - 10.1038/s41586-024-08228-9
+UR  - https://doi.org/10.1038/s41586-024-08228-9
+LA  - en
+KW  - 弹跳腿
+KW  - 02-方法借鉴
+KW  - Nature
+KW  - 带载起飞与扭簧
+KW  - 机构综合
+KW  - 弹性储能
+KW  - 带载性能
+KW  - 扑翼与跳飞
+N1  - 一作署名单位为洛桑联邦理工学院。RAVEN 将踝关节扭簧与飞行平台集成。可参考对照不同起飞方式的速度和能耗，但需标明其采用螺旋桨推进的固定翼构型。 可获取的版本为预印本，引用以出版记录为准。 全文来源 https://arxiv.org/pdf/2412.02389
+ER  - 
+
+TY  - JOUR
+TI  - A compliant leg design combining pantograph structure with leaf springs
+AU  - Wang, Boxing
+AU  - Zhang, Kunting
+AU  - Ma, Xueyan
+AU  - Jia, Lihao
+PY  - 2024
+T2  - Robotica
+J2  - Robotica
+VL  - 42
+IS  - 2
+SP  - 332
+EP  - 346
+DO  - 10.1017/s0263574723001443
+UR  - https://doi.org/10.1017/s0263574723001443
+LA  - en
+KW  - 弹跳腿
+KW  - 02-方法借鉴
+KW  - Robotica
+KW  - 受电弓与簧下惯量
+KW  - 机构综合
+KW  - 弹性储能
+N1  - 一作署名单位为中科院自动化研究所。用带板簧的受电弓腿研究质量集中与接触力估计。可解释位移放大对远端惯量的要求，并将弹性形变与几何轨迹偏差分开。
+ER  - 
+
+TY  - JOUR
+TI  - 仿婴猴单腿弹跳机器人结构设计与实现
+AU  - 李, 静
+AU  - 李, 贵
+AU  - 孙, 伟
+AU  - 陈, 浩祚
+AU  - 叶, 茂
+AU  - 李, 镕合
+PY  - 2023
+T2  - 机械传动
+J2  - JMT
+VL  - 47
+IS  - 11
+SP  - 43
+EP  - 48
+DO  - 10.16578/j.issn.1004.2539.2023.11.007
+UR  - https://www.jxcd.net.cn/zh/article/doi/10.16578/j.issn.1004.2539.2023.11.007/
+LA  - zh-CN
+KW  - 弹跳腿
+KW  - 02-方法借鉴
+KW  - JMT
+KW  - 单腿轨迹优化
+KW  - 机构综合
+KW  - 起跳与测量
+N1  - 一作署名单位为武汉科技大学。由 Stephenson 六杆原理构建平面八杆并优化足端轨迹。可对照杆长约束与姿态控制分工，明确哪些稳定性来自几何设计。 全文来源 https://www.jxcd.net.cn/rc-pub/front/front-article/download/44815277/lowqualitypdf/Structural%20Design%20and%20Implementation%20of%20Simulating%20Galago%20Senegalensis%20Monkey%20Single-leg%20Jumping%20Robots.pdf
+ER  - 
+
+TY  - JOUR
+TI  - Adapting small jumping robots to compliant environments
+AU  - Divi, Sathvik
+AU  - Reynaga, Crystal
+AU  - Azizi, Emanuel
+AU  - Bergbreiter, Sarah
+PY  - 2023
+T2  - Journal of The Royal Society Interface
+J2  - JRSI
+VL  - 20
+IS  - 200
+SP  - 20220778
+DO  - 10.1098/rsif.2022.0778
+UR  - https://doi.org/10.1098/rsif.2022.0778
+LA  - en
+KW  - 弹跳腿
+KW  - 02-方法借鉴
+KW  - JRSI
+KW  - 地面柔顺性与跳高
+KW  - 锁止与传动
+KW  - 起跳与测量
+N1  - 一作署名单位为卡内基梅隆大学。分析柔顺地面上锁止释放与支撑反力的相互作用。实验表宜记录足垫材料、力台覆层及固定方式，控制地面吸能造成的差异。 网页全文打印版，页码与期刊版可能不同。 全文来源 https://pmc.ncbi.nlm.nih.gov/articles/PMC9974292/
+ER  - 
+
+TY  - JOUR
+TI  - An alternating optimization approach integrating linkage design with motion planning for jumping robot
+AU  - Gao, Haibo
+AU  - Shan, Kaizheng
+AU  - Wang, Shengjun
+AU  - Han, Liangliang
+AU  - Yao, Jie
+AU  - Yu, Haitao
+PY  - 2023
+T2  - Mechanism and Machine Theory
+J2  - MMT
+VL  - 185
+SP  - 105332
+DO  - 10.1016/j.mechmachtheory.2023.105332
+UR  - https://doi.org/10.1016/j.mechmachtheory.2023.105332
+LA  - en
+KW  - 弹跳腿
+KW  - 02-方法借鉴
+KW  - MMT
+KW  - 机构与运动联合优化
+KW  - 机构综合
+N1  - 一作署名单位为哈尔滨工业大学。通过交替优化联动机构参数和运动规划。可把本项目受几何约束的尺寸优化与预紧量扫描分开叙述，再评估二者是否相互影响。
+ER  - 
+
+TY  - JOUR
+TI  - Miniature soft jumping robots made by additive manufacturing
+AU  - Tsai, Samuel
+AU  - Wang, Qiong
+AU  - Wang, Yuzhe
+AU  - King, William P
+AU  - Tawfick, Sameh
+PY  - 2023
+T2  - Smart Materials and Structures
+J2  - SMS
+VL  - 32
+IS  - 10
+SP  - 105022
+DO  - 10.1088/1361-665x/acf41e
+UR  - https://doi.org/10.1088/1361-665x/acf41e
+LA  - en
+KW  - 弹跳腿
+KW  - 02-方法借鉴
+KW  - SMS
+KW  - 微型跳跃与测力
+KW  - 起跳与测量
+N1  - 一作署名单位为伊利诺伊大学厄巴纳-香槟分校。利用增材制造改变微型弹跳器几何并评价其运动。可借鉴归一化反力曲线的表达，注明装置材料与尺度差异。 全文来源 https://iopscience.iop.org/article/10.1088/1361-665x/acf41e/pdf
+ER  - 
+
+TY  - UNPB
+TI  - Elastic energy storage of spring-driven jumping robots
+AU  - Lo, John
+AU  - Parslew, Ben
+PY  - 2023
+M3  - Preprint
+DB  - arXiv
+AN  - 2311.02188
+DO  - 10.48550/arxiv.2311.02188
+UR  - https://arxiv.org/abs/2311.02188
+LA  - en
+KW  - 弹跳腿
+KW  - 02-方法借鉴
+KW  - arXiv
+KW  - 多弹簧与恒力目标
+KW  - 机构综合
+KW  - 弹性储能
+N1  - 一作署名单位为曼彻斯特大学。预印本从给定电机力下的储能面积分析菱形连杆与多种装簧方案。可借鉴力–位移整形思路，具体最优布置需按六杆几何重新推导。 全文来源 https://arxiv.org/pdf/2311.02188
+ER  - 
+
+TY  - JOUR
+TI  - 跳跃机器人能量转换的主动控制与试验测试
+AU  - 王, 建
+AU  - 缪, 龙
+AU  - 张, 文祥
+AU  - 王, 树坤
+PY  - 2022
+T2  - 中国机械工程
+J2  - CME
+VL  - 33
+IS  - 24
+SP  - 2961
+EP  - 2970
+DO  - 10.3969/j.issn.1004-132X.2022.24.007
+UR  - https://www.cmemo.org.cn/CN/10.3969/j.issn.1004-132X.2022.24.007
+LA  - zh-CN
+KW  - 弹跳腿
+KW  - 02-方法借鉴
+KW  - CME
+KW  - 传动与能量转换
+KW  - 弹性储能
+KW  - 锁止与传动
+KW  - 起跳与测量
+N1  - 一作署名单位为南京工程学院。通过非圆齿轮啮合调节能量存储与释放。可借鉴从目标能量曲线反推传动几何的方法，分析三只扭簧在不同角度区间的贡献。 全文来源 https://www.cmemo.org.cn/CN/article/downloadArticleFile.do?attachType=PDF&id=9057
+ER  - 
+
+TY  - JOUR
+TI  - A Tunable, Simplified Model for Biological Latch Mediated Spring Actuated Systems
+AU  - Cook, Andrés
+AU  - Pandhigunta, Kaanthi
+AU  - Acevedo, Mason A
+AU  - Walker, Adam
+AU  - Didcock, Rosalie L
+AU  - Castro, Jackson T
+AU  - O’Neill, Declan
+AU  - Acharya, Raghav
+AU  - Bhamla, M Saad
+AU  - Anderson, Philip S L
+AU  - Ilton, Mark
+PY  - 2022
+T2  - Integrative Organismal Biology
+J2  - IOB
+VL  - 4
+IS  - 1
+SP  - obac032
+DO  - 10.1093/iob/obac032
+UR  - https://doi.org/10.1093/iob/obac032
+LA  - en
+KW  - 弹跳腿
+KW  - 02-方法借鉴
+KW  - IOB
+KW  - 负载质量与简化动力学
+KW  - 机构综合
+KW  - 弹性储能
+KW  - 锁止与传动
+KW  - 带载性能
+N1  - 一作署名单位为哈维穆德学院。提出可调的电机、弹簧、锁扣和负载模型。可先扫负载和解锁速度，再与六杆全模型对照，定位简化模型忽略的转动惯量。 全文来源 https://pmc-oa-opendata.s3.amazonaws.com/PMC9434652.1/PMC9434652.1.pdf
+ER  - 
+
+TY  - JOUR
+TI  - Engineered jumpers overcome biological limits via work multiplication
+AU  - Hawkes, Elliot W.
+AU  - Xiao, Charles
+AU  - Peloquin, Richard-Alexandre
+AU  - Keeley, Christopher
+AU  - Begley, Matthew R.
+AU  - Pope, Morgan T.
+AU  - Niemeyer, Günter
+PY  - 2022
+T2  - Nature
+J2  - Nature
+VL  - 604
+IS  - 7907
+SP  - 657
+EP  - 661
+DO  - 10.1038/s41586-022-04606-3
+UR  - https://doi.org/10.1038/s41586-022-04606-3
+LA  - en
+KW  - 弹跳腿
+KW  - 02-方法借鉴
+KW  - Nature
+KW  - 储能累积与跨尺度比较
+KW  - 弹性储能
+KW  - 锁止与传动
+KW  - 带载性能
+N1  - 一作署名单位为加州大学圣巴巴拉分校。以多次驱动做功累积弹性能解释高跳跃能力。可用于引言区分储能上限与释放速度，并检查储能密度采用弹性件质量还是整机质量。 全文来源 https://escholarship.org/content/qt23q5p1qv/qt23q5p1qv.pdf
+ER  - 
+
+TY  - JOUR
+TI  - Design and Demonstration of a Flying-Squirrel-Inspired Jumping Robot with Two Modes
+AU  - Zhao, Fei
+AU  - Wang, Wei
+AU  - Wyrwa, Justyna
+AU  - Zhang, Jingtao
+AU  - Du, Wenxin
+AU  - Zhong, Pengyu
+PY  - 2021
+T2  - Applied Sciences
+J2  - Appl Sci
+VL  - 11
+IS  - 8
+SP  - 3362
+DO  - 10.3390/app11083362
+UR  - https://doi.org/10.3390/app11083362
+LA  - en
+KW  - 弹跳腿
+KW  - 02-方法借鉴
+KW  - Appl Sci
+KW  - 滑翔入口速度与姿态
+KW  - 起跳与测量
+KW  - 扑翼与跳飞
+N1  - 一作署名单位为北京航空航天大学。以两种跳跃模式满足地面推进或滑翔所需的初始状态。可把单一跳高判据扩展为离地速度和俯仰角范围。 全文来源 https://www.mdpi.com/2076-3417/11/8/3362/pdf?version=1617941655
+ER  - 
+
+TY  - JOUR
+TI  - Autonomous Flight Take-off in Flapping Wing Aerial Vehicles
+AU  - Hudson, Omuzi A.
+AU  - Fanni, Mohamed
+AU  - Ahmed, Sabah M.
+AU  - Sameh, Ahmed
+PY  - 2020
+T2  - Journal of Intelligent & Robotic Systems
+J2  - JINT
+VL  - 98
+IS  - 1
+SP  - 135
+EP  - 152
+DO  - 10.1007/s10846-019-01003-3
+UR  - https://doi.org/10.1007/s10846-019-01003-3
+LA  - en
+KW  - 弹跳腿
+KW  - 02-方法借鉴
+KW  - JINT
+KW  - 起飞需求与仿真
+KW  - 起跳与测量
+KW  - 扑翼与跳飞
+N1  - 一作署名单位为埃及日本科技大学。面向扑翼飞行器建立弹跳起飞仿真，讨论低空速下的气动支撑。可从飞行初始条件反推弹跳腿所需的离地速度。
+ER  - 
+
+TY  - JOUR
+TI  - 一种稳定跳跃型机器人的设计与空中姿态控制
+AU  - 陈, 子明
+AU  - 卢, 杰
+AU  - 邓, 朋
+AU  - 郭, 玉
+AU  - 李, 艳文
+PY  - 2020
+T2  - 机械工程学报
+J2  - JME
+VL  - 56
+IS  - 23
+SP  - 34
+EP  - 44
+DO  - 10.3901/JME.2020.23.034
+UR  - https://doi.org/10.3901/JME.2020.23.034
+LA  - zh-CN
+KW  - 弹跳腿
+KW  - 02-方法借鉴
+KW  - JME
+KW  - 近直线足迹
+KW  - 弹性储能
+KW  - 锁止与传动
+KW  - 起跳与测量
+N1  - 一作署名单位为燕山大学。八杆采用近直线轨迹优化与卷绳离合储能。可对照轨迹残差评价，并将起跳稳定性与腾空后的主动调姿分开讨论。
+ER  - 
+
+TY  - JOUR
+TI  - Design and demonstration of a bio-inspired flapping-wing-assisted jumping robot
+AU  - Truong, Ngoc Thien
+AU  - Phan, Hoang Vu
+AU  - Park, Hoon Cheol
+PY  - 2019
+T2  - Bioinspiration & Biomimetics
+J2  - BB
+VL  - 14
+IS  - 3
+SP  - 036010
+DO  - 10.1088/1748-3190/aafff5
+UR  - https://doi.org/10.1088/1748-3190/aafff5
+LA  - en
+KW  - 弹跳腿
+KW  - 02-方法借鉴
+KW  - BB
+KW  - 有无扑翼对照
+KW  - 起跳与测量
+KW  - 扑翼与跳飞
+N1  - 一作署名单位为韩国建国大学。Jump-flapper 共用一个电机驱动跳跃与扑翼，并比较有无扑翼辅助时的跳高。若后续做整机试验，可在同质量条件下切换扑翼开关。
+ER  - 
+
+TY  - JOUR
+TI  - Hybrid Inspired Research on the Flying-Jumping Locomotion of Locusts Using Robot Counterpart
+AU  - Wei, Dunwen
+AU  - Gao, Tao
+AU  - Li, Zhaoxin
+AU  - Mo, Xiaojuan
+AU  - Zheng, Shuqin
+AU  - Zhou, Cong
+PY  - 2019
+T2  - Frontiers in Neurorobotics
+J2  - Front Neurorobot
+VL  - 13
+SP  - 87
+DO  - 10.3389/fnbot.2019.00087
+UR  - https://doi.org/10.3389/fnbot.2019.00087
+LA  - en
+KW  - 弹跳腿
+KW  - 02-方法借鉴
+KW  - Front Neurorobot
+KW  - 仿生跳飞与接触
+KW  - 扑翼与跳飞
+N1  - 一作署名单位为电子科技大学。研究腿刺与扑翼对蝗虫跳飞的影响，并与机器人对照。可将足底摩擦和翼驱动状态作为两个独立实验因素。 全文来源 https://www.frontiersin.org/journals/neurorobotics/articles/10.3389/fnbot.2019.00087/pdf
+ER  - 
+
+TY  - JOUR
+TI  - Structure design of a miniature and jumping robot for search and rescue
+AU  - Wang, Xueying
+AU  - Yang, Xiaojing
+PY  - 2019
+T2  - The Journal of Engineering
+J2  - J Eng
+VL  - 2019
+IS  - 13
+SP  - 219
+EP  - 224
+DO  - 10.1049/joe.2018.8952
+UR  - https://doi.org/10.1049/joe.2018.8952
+LA  - en
+KW  - 弹跳腿
+KW  - 02-方法借鉴
+KW  - J Eng
+KW  - 不完全齿轮传动
+KW  - 锁止与传动
+KW  - 带载性能
+N1  - 一作署名单位为昆明理工大学。给出履带式跳跃机器人的不完全齿轮机构和电机选型。可作为传动章节参考，单独检查最后啮合齿附近的载荷与脱开间隙。
+ER  - 
+
+TY  - JOUR
+TI  - Beyond power amplification: latch-mediated spring actuation is an emerging framework for the study of diverse elastic systems
+AU  - Longo, S. J.
+AU  - Cox, S. M.
+AU  - Azizi, E.
+AU  - Ilton, M.
+AU  - Olberding, J. P.
+AU  - St Pierre, R.
+AU  - Patek, S. N.
+PY  - 2019
+T2  - Journal of Experimental Biology
+J2  - J Exp Biol
+VL  - 222
+IS  - 15
+SP  - jeb197889
+DO  - 10.1242/jeb.197889
+UR  - https://doi.org/10.1242/jeb.197889
+LA  - en
+KW  - 弹跳腿
+KW  - 02-方法借鉴
+KW  - J Exp Biol
+KW  - 锁止介导弹簧驱动
+KW  - 弹性储能
+KW  - 锁止与传动
+KW  - 带载性能
+N1  - 一作署名单位为杜克大学。给出 LaMSA 概念和指标讨论。可用其术语描述载荷、储能元件与触发件，说明加载电机峰值功率和弹射功率的时间窗口。 在线 PDF 链接，尚未下载到本机。https://journals.biologists.com/jeb/article-pdf/222/15/jeb197889/1975553/jeb197889.pdf
+ER  - 
+
+TY  - JOUR
+TI  - 微小型跳跃机器人研究现状综述
+AU  - 莫, 小娟
+AU  - 葛, 文杰
+AU  - 赵, 东来
+AU  - 魏, 敦文
+PY  - 2019
+T2  - 机械工程学报
+J2  - JME
+VL  - 55
+IS  - 15
+SP  - 109
+EP  - 123
+DO  - 10.3901/JME.2019.15.109
+UR  - https://doi.org/10.3901/JME.2019.15.109
+LA  - zh-CN
+KW  - 弹跳腿
+KW  - 02-方法借鉴
+KW  - JME
+KW  - 跳跃机器人综述
+KW  - 起跳与测量
+KW  - 综述与生物原型
+N1  - 一作署名单位为西北工业大学。将微小型跳跃机器人的起跳、腾空及落地策略分开梳理。引言可据此界定间歇式跳跃研究，原型性能数据应回查对应原文。 全文来源 http://www.cjmenet.com.cn/CN/article/downloadArticleFile.do?attachType=PDF&id=1725
+ER  - 
+
+TY  - JOUR
+TI  - Modeling, analysis, and experiments of a pause-and-leap jumping robot during takeoff, flight, and landing buffering
+AU  - Yang, Qi
+AU  - Zhao, Jing
+AU  - Zhang, Ziqiang
+AU  - Chang, Bin
+AU  - Liu, Xingkun
+PY  - 2019
+T2  - Journal of Mechanical Science and Technology
+J2  - JMST
+VL  - 33
+IS  - 10
+SP  - 4963
+EP  - 4979
+DO  - 10.1007/s12206-019-0936-3
+UR  - https://doi.org/10.1007/s12206-019-0936-3
+LA  - en
+KW  - 弹跳腿
+KW  - 02-方法借鉴
+KW  - JMST
+KW  - 间歇跳跃与阶段建模
+KW  - 起跳与测量
+N1  - 一作署名单位为北京工业大学。覆盖间歇跳跃机器人的起跳、腾空及着陆缓冲。适合参考状态切换与试验验证写法，把离地状态作为弹道模型初值。 可获取的版本为作者稿，引用以出版记录为准。 全文来源 https://pure.hw.ac.uk/ws/files/25965573/Modeling_analysis_and_experiments_of_a_pause_and_leap_jumping_robot_during_takeoff_flight_and_landing_buffering.pdf
+ER  - 
+
+TY  - JOUR
+TI  - Jumping Movement of Biped Robot Using Closed Link Legs and Spring Mechanism
+AU  - Yamanaka, Yu
+AU  - Suzuki, Hiroshi
+AU  - Yasuno, Takashi
+PY  - 2019
+T2  - Journal of Signal Processing
+J2  - JSP
+VL  - 23
+IS  - 4
+SP  - 197
+EP  - 200
+DO  - 10.2299/jsp.23.197
+UR  - https://doi.org/10.2299/jsp.23.197
+LA  - en
+KW  - 弹跳腿
+KW  - 02-方法借鉴
+KW  - JSP
+KW  - 闭链腿与弹簧阻尼
+KW  - 机构综合
+KW  - 弹性储能
+KW  - 起跳与测量
+N1  - 一作署名单位为德岛大学。利用闭链腿和弹簧阻尼机构实现双足跳跃。可比较机构几何和阻尼对起跳时序的影响，注意左右腿的总反力口径。 全文来源 https://www.jstage.jst.go.jp/article/jsp/23/4/23_197/_pdf
+ER  - 
+
+TY  - JOUR
+TI  - 折叠翼弹跳机器人机构设计及运动性能分析
+AU  - 鲍, 延年
+AU  - 蒋, 海义
+AU  - 罗, 天洪
+AU  - 李, 忠涛
+PY  - 2019
+T2  - 机器人
+J2  - ROBOT
+VL  - 41
+IS  - 2
+SP  - 175
+EP  - 184
+DO  - 10.13973/j.cnki.robot.180113
+UR  - https://robot.sia.cn/article/doi/10.13973/j.cnki.robot.180113
+LA  - zh-CN
+KW  - 弹跳腿
+KW  - 02-方法借鉴
+KW  - ROBOT
+KW  - 带翼对照实验
+KW  - 机构综合
+KW  - 起跳与测量
+KW  - 带载性能
+KW  - 扑翼与跳飞
+N1  - 一作署名单位为西北工业大学。通过有翼和无翼对比展示滑翔对距离和高度的不同影响。可迁移其对照思路，另加等质量配重组，区分携翼负载与主动扑翼的效应。
+ER  - 
+
+TY  - JOUR
+TI  - JumpRoACH: A Trajectory-Adjustable Integrated Jumping–Crawling Robot
+AU  - Jung, Gwang-Pil
+AU  - Casarez, Carlos S.
+AU  - Lee, Jongeun
+AU  - Baek, Sang-Min
+AU  - Yim, So-Jung
+AU  - Chae, Soo-Hwan
+AU  - Fearing, Ronald S.
+AU  - Cho, Kyu-Jin
+PY  - 2019
+T2  - IEEE/ASME Transactions on Mechatronics
+J2  - TMECH
+VL  - 24
+IS  - 3
+SP  - 947
+EP  - 958
+DO  - 10.1109/tmech.2019.2907743
+UR  - https://doi.org/10.1109/tmech.2019.2907743
+LA  - en
+KW  - 弹跳腿
+KW  - 02-方法借鉴
+KW  - TMECH
+KW  - 可调跳跃轨迹
+KW  - 起跳与测量
+N1  - 一作署名单位为首尔科学技术大学。JumpRoACH 将跳跃模块集成到爬行平台并调节轨迹。适合比较独立腿模块与整机的姿态、可调范围及功能代价。  全文来源 https://www.biorobotics.snu.ac.kr/_files/ugd/f10924_c9fdbed873204ae8bf0979ba49923c01.pdf
+ER  - 
+
+TY  - JOUR
+TI  - A dynamics and stability framework for avian jumping take-off
+AU  - Parslew, Ben
+AU  - Sivalingam, Girupakaran
+AU  - Crowther, William
+PY  - 2018
+T2  - Royal Society Open Science
+J2  - RSOS
+VL  - 5
+IS  - 10
+SP  - 181544
+DO  - 10.1098/rsos.181544
+UR  - https://doi.org/10.1098/rsos.181544
+LA  - en
+KW  - 弹跳腿
+KW  - 02-方法借鉴
+KW  - RSOS
+KW  - 起跳稳定裕度
+KW  - 起跳与测量
+KW  - 扑翼与跳飞
+N1  - 一作署名单位为曼彻斯特大学。从支撑阶段分析鸟类起跳的动态稳定裕度。可引出质心位置、足底支撑范围和地面反力方向对俯仰的共同影响。 全文来源 https://pmc-oa-opendata.s3.amazonaws.com/PMC6227979.1/PMC6227979.1.pdf
+ER  - 
+
+TY  - JOUR
+TI  - The principles of cascading power limits in small, fast biological and engineered systems
+AU  - Ilton, Mark
+AU  - Bhamla, M. Saad
+AU  - Ma, Xiaotian
+AU  - Cox, Suzanne M.
+AU  - Fitchett, Leah L.
+AU  - Kim, Yongjin
+AU  - Koh, Je-sung
+AU  - Krishnamurthy, Deepak
+AU  - Kuo, Chi-Yun
+AU  - Temel, Fatma Zeynep
+AU  - Crosby, Alfred J.
+AU  - Prakash, Manu
+AU  - Sutton, Gregory P.
+AU  - Wood, Robert J.
+AU  - Azizi, Emanuel
+AU  - Bergbreiter, Sarah
+AU  - Patek, S. N.
+PY  - 2018
+T2  - Science
+J2  - Science
+VL  - 360
+IS  - 6387
+SP  - eaao1082
+DO  - 10.1126/science.aao1082
+UR  - https://doi.org/10.1126/science.aao1082
+LA  - en
+KW  - 弹跳腿
+KW  - 02-方法借鉴
+KW  - Science
+KW  - 电机、弹簧与锁扣耦合
+KW  - 弹性储能
+KW  - 锁止与传动
+N1  - 一作署名单位为马萨诸塞大学阿默斯特分校。用各部件的力速特性解释瞬时功率的限制。可按电机加载、储能、锁止、释能四段绘图，并把峰值功率和总能量分开报告。 全文来源 https://uro.hmc.edu/sites/default/files/publications/2020-11/Ilton%20et%20al%20Science%202018.pdf
+ER  - 
+
+TY  - JOUR
+TI  - 仿蛙机器人起跳阶段动力学及仿真分析
+AU  - 芦, 晨军
+AU  - 孙, 军超
+AU  - 祁, 松
+PY  - 2016
+T2  - 应用科技
+J2  - AST
+VL  - 43
+IS  - 1
+SP  - 51
+EP  - 55,80
+DO  - 10.11991/yykj.201505019
+UR  - https://html.rhhz.net/yykj/html/20160112.htm
+LA  - zh-CN
+KW  - 弹跳腿
+KW  - 02-方法借鉴
+KW  - AST
+KW  - 起跳动力学
+KW  - 弹性储能
+KW  - 起跳与测量
+N1  - 一作署名单位为哈尔滨工程大学。以拉格朗日方程求解弹簧驱动多杆起跳，并与 ADAMS 对照。建议将质心位移、离地速度和离地判据逐项与 MuJoCo 及实测比较。 网页全文打印版，页码与期刊版可能不同。 全文来源 https://html.rhhz.net/yykj/html/20160112.htm
+ER  - 
+
+TY  - JOUR
+TI  - Optimal design of gear ratio using non-circular gear for jumping robot
+AU  - Okada, Masafumi
+AU  - Takeda, Yushi
+PY  - 2016
+T2  - Mechanical Engineering Journal
+J2  - MEJ
+VL  - 3
+IS  - 1
+SP  - 14-00511-14-00511
+DO  - 10.1299/mej.14-00511
+UR  - https://doi.org/10.1299/mej.14-00511
+LA  - en
+KW  - 弹跳腿
+KW  - 02-方法借鉴
+KW  - MEJ
+KW  - 非圆齿轮与传动比
+KW  - 锁止与传动
+N1  - 一作署名单位为东京工业大学。通过非圆齿轮设计随位形变化的传动比。可比较加载段的扭矩需求和齿面约束，区分变传动比与不完全齿轮触发两项功能。 全文来源 https://www.jstage.jst.go.jp/article/mej/3/1/3_14-00511/_pdf
+ER  - 
+
+TY  - JOUR
+TI  - Robotic vertical jumping agility via series-elastic power modulation
+AU  - Haldane, Duncan W.
+AU  - Plecnik, M. M.
+AU  - Yim, J. K.
+AU  - Fearing, R. S.
+PY  - 2016
+T2  - Science Robotics
+J2  - Sci Robot
+VL  - 1
+IS  - 1
+SP  - eaag2048
+DO  - 10.1126/scirobotics.aag2048
+UR  - https://doi.org/10.1126/scirobotics.aag2048
+LA  - en
+KW  - 弹跳腿
+KW  - 02-方法借鉴
+KW  - Sci Robot
+KW  - Salto 与功率调制
+KW  - 弹性储能
+KW  - 锁止与传动
+KW  - 起跳与测量
+N1  - 一作署名单位为加州大学伯克利分校。Salto 用串联弹性和机构传动调制输出功率。引言可区分单次跳高、加载时间与连续垂直跳跃能力，避免将不同目标并成一个排名。 全文来源 https://people.eecs.berkeley.edu/~ronf/PAPERS/eeag20048.pdf
+ER  - 
+
+TY  - JOUR
+TI  - Design and Kinematics Analysis of Locust-Like Jumping Mechanism
+AU  - Zhen, Zhen
+AU  - Mi, Jie
+PY  - 2014
+T2  - Applied Mechanics and Materials
+J2  - AMM
+VL  - 697
+SP  - 230
+EP  - 234
+DO  - 10.4028/www.scientific.net/amm.697.230
+UR  - https://doi.org/10.4028/www.scientific.net/amm.697.230
+LA  - en
+KW  - 弹跳腿
+KW  - 02-方法借鉴
+KW  - AMM
+KW  - 杆长与死点仿真
+KW  - 机构综合
+N1  - 一作署名单位为北京信息科技大学。利用 ADAMS 对比杆长变化带来的位移、速度、加速度与死点位置变化。可在尺寸优化之后增加杆长公差敏感性分析。
+ER  - 
+
+TY  - JOUR
+TI  - MultiMo-Bat: A biologically inspired integrated jumping–gliding robot
+AU  - Woodward, Matthew A.
+AU  - Sitti, Metin
+PY  - 2014
+T2  - The International Journal of Robotics Research
+J2  - IJRR
+VL  - 33
+IS  - 12
+SP  - 1511
+EP  - 1529
+DO  - 10.1177/0278364914541301
+UR  - https://doi.org/10.1177/0278364914541301
+LA  - en
+KW  - 弹跳腿
+KW  - 02-方法借鉴
+KW  - IJRR
+KW  - 跳跃滑翔一体化
+KW  - 扑翼与跳飞
+N1  - 一作署名单位为卡内基梅隆大学。MultiMo-Bat 集成跳跃与滑翔功能，可用来比较机翼折叠、起跳阶段和空中展开间的机械配合。滑翔段航程需与弹跳段分列。
+ER  - 
+
+TY  - JOUR
+TI  - 可跳跃式两轮机器人的设计与动力学分析
+AU  - 张, 小飞
+AU  - 张, 延恒
+AU  - 孙, 汉旭
+AU  - 贾, 庆轩
+AU  - 肖, 寒
+PY  - 2014
+T2  - 机器人
+J2  - ROBOT
+VL  - 36
+IS  - 3
+SP  - 355
+EP  - 361
+DO  - 10.3724/SP.J.1218.2014.00355
+UR  - https://robot.sia.cn/article/doi/10.3724/SP.J.1218.2014.00355
+LA  - zh-CN
+KW  - 弹跳腿
+KW  - 02-方法借鉴
+KW  - ROBOT
+KW  - 质量分布与传能
+KW  - 弹性储能
+KW  - 带载性能
+N1  - 一作署名单位为北京邮电大学。三杆弹簧机构分析了不同部件质量对能量传递的影响。可参照其质量划分，分别报告近端载荷与足端、杆件惯量。
+ER  - 
+
+TY  - JOUR
+TI  - Transition from leg to wing forces during take-off in birds
+AU  - Provini, Pauline
+AU  - Tobalske, Bret W.
+AU  - Crandell, Kristen E.
+AU  - Abourachid, Anick
+PY  - 2012
+T2  - Journal of Experimental Biology
+J2  - J Exp Biol
+VL  - 215
+IS  - 23
+SP  - 4115
+EP  - 4124
+DO  - 10.1242/jeb.074484
+UR  - https://doi.org/10.1242/jeb.074484
+LA  - en
+KW  - 弹跳腿
+KW  - 02-方法借鉴
+KW  - J Exp Biol
+KW  - 翼腿分力与时序
+KW  - 起跳与测量
+KW  - 扑翼与跳飞
+KW  - 综述与生物原型
+N1  - 一作署名单位为法国国家自然历史博物馆。并用测力栖杆、高速摄影及流场测量，区分离地阶段的腿与翼作用。可参考其以离地时刻对齐力信号和第一下扑的办法。 在线 PDF 链接，尚未下载到本机。https://journals.biologists.com/jeb/article-pdf/215/23/4115/1871936/4115.pdf
+ER  - 
+
+TY  - JOUR
+TI  - Jumping like an insect: Design and dynamic optimization of a jumping mini robot based on bio-mimetic inspiration
+AU  - Li, Fei
+AU  - Liu, Weiting
+AU  - Fu, Xin
+AU  - Bonsignori, Gabriella
+AU  - Scarfogliero, Umberto
+AU  - Stefanini, Cesare
+AU  - Dario, Paolo
+PY  - 2012
+T2  - Mechatronics
+J2  - Mechatronics
+VL  - 22
+IS  - 2
+SP  - 167
+EP  - 176
+DO  - 10.1016/j.mechatronics.2012.01.001
+UR  - https://doi.org/10.1016/j.mechatronics.2012.01.001
+LA  - en
+KW  - 弹跳腿
+KW  - 02-方法借鉴
+KW  - Mechatronics
+KW  - 微型仿生弹跳优化
+KW  - 起跳与测量
+N1  - 一作署名单位为浙江大学。以昆虫弹射为线索进行微型跳跃机器人的动力学优化。可借鉴从生物原理、设计变量到样机验证的结构，并列出优化受限条件。
+ER  - 
+
+TY  - CPAPER
+TI  - 2A1-D02 Jumping robot by Active Pantograph with Rubber(Flexible Robot/Mechanism and its Control)
+AU  - Ishida, Yuta
+AU  - Mochiyama, Hiromi
+PY  - 2012
+T2  - The Proceedings of JSME annual Conference on Robotics and Mechatronics (Robomec)
+SP  - 2A1-D02
+DO  - 10.1299/jsmermd.2012._2a1-d02_1
+UR  - https://doi.org/10.1299/jsmermd.2012._2a1-d02_1
+LA  - ja
+KW  - 弹跳腿
+KW  - 02-方法借鉴
+KW  - ROBOMECH
+KW  - 受电弓弹跳样机
+KW  - 机构综合
+KW  - 弹性储能
+KW  - 起跳与测量
+N1  - 一作署名单位为筑波大学。单电机驱动受电弓机构，橡胶储能。可对照折叠包络及反复加载方式。文中连续两跳到达的高度不可当作一次起跳高度。 全文来源 https://www.jstage.jst.go.jp/article/jsmermd/2012/0/2012__2A1-D02_1/_pdf
+ER  - 
+
+TY  - CPAPER
+TI  - The EPFL jumpglider: A hybrid jumping and gliding robot with rigid or folding wings
+AU  - Kovač, Mirko
+AU  - Wassim-Hraiz
+AU  - Fauria, Oriol
+AU  - Zufferey, Jean-Christophe
+AU  - Floreano, Dario
+PY  - 2011
+T2  - 2011 IEEE International Conference on Robotics and Biomimetics
+SP  - 1503
+EP  - 1508
+DO  - 10.1109/robio.2011.6181502
+UR  - https://doi.org/10.1109/robio.2011.6181502
+LA  - en
+KW  - 弹跳腿
+KW  - 02-方法借鉴
+KW  - ROBIO
+KW  - 刚性翼与折叠翼
+KW  - 扑翼与跳飞
+N1  - 一作署名单位为哈佛大学。EPFL Jumpglider 比较刚性翼和折叠翼的跳滑方案。可用于讨论额外翼面质量与展开时机，不能据此推断扑翼持续飞行能力。 全文来源 https://infoscience.epfl.ch/server/api/core/bitstreams/b79f912a-c310-40f7-b9b8-cb876a101dff/content
+ER  - 
+
+TY  - JOUR
+TI  - Steerable miniature jumping robot
+AU  - Kovač, Mirko
+AU  - Schlegel, Manuel
+AU  - Zufferey, Jean-Christophe
+AU  - Floreano, Dario
+PY  - 2010
+T2  - Autonomous Robots
+J2  - Auton Robots
+VL  - 28
+IS  - 3
+SP  - 295
+EP  - 306
+DO  - 10.1007/s10514-009-9173-4
+UR  - https://doi.org/10.1007/s10514-009-9173-4
+LA  - en
+KW  - 弹跳腿
+KW  - 02-方法借鉴
+KW  - Auton Robots
+KW  - 可转向微型跳跃机器人
+KW  - 起跳与测量
+N1  - 一作署名单位为洛桑联邦理工学院。将跳跃模块装入可转向系统，适合讨论加装外围机构后的质量代价。可在比较表中分列裸腿、驱动电源和完整平台。 全文来源 https://infoscience.epfl.ch/bitstreams/84311cca-b88c-49cf-959c-7bf3aa2fba7e/download
+ER  - 
+
+TY  - CPAPER
+TI  - A miniature 7g jumping robot
+AU  - Kovač, Mirko
+AU  - Fuchs, Martin
+AU  - Guignard, Andre
+AU  - Zufferey, Jean-Christophe
+AU  - Floreano, Dario
+PY  - 2008
+T2  - 2008 IEEE International Conference on Robotics and Automation
+SP  - 373
+EP  - 378
+DO  - 10.1109/robot.2008.4543236
+UR  - https://doi.org/10.1109/robot.2008.4543236
+LA  - en
+KW  - 弹跳腿
+KW  - 02-方法借鉴
+KW  - ICRA
+KW  - 微型跳跃与配重
+KW  - 起跳与测量
+KW  - 带载性能
+N1  - 一作署名单位为洛桑联邦理工学院。早期轻量弹跳器的结构和性能测试。比较搭载能力时，记录附加质量和本体质量，并区分越障高度与质心最高点。 全文来源 https://infoscience.epfl.ch/bitstreams/806a48fe-6606-47da-a92f-8e2ad68f66fd/download
+ER  - 
+
+TY  - JOUR
+TI  - 瞬心无穷远时近似直线轨迹的四杆机构综合
+AU  - 王, 忠
+AU  - 朱, 洪俊
+AU  - 廖, 磊
+AU  - 杨, 玉民
+PY  - 2007
+T2  - 机械工程学报
+J2  - JME
+VL  - 43
+IS  - 10
+SP  - 46
+EP  - 49
+DO  - 10.3901/jme.2007.10.046
+UR  - https://qikan.cmes.org/jxgcxb/CN/10.3901/JME.2007.10.046
+LA  - zh-CN
+KW  - 弹跳腿
+KW  - 02-方法借鉴
+KW  - JME
+KW  - 近似直线四杆综合
+KW  - 机构综合
+N1  - 一作署名单位为西南科技大学。从瞬心无穷远的特殊位形构造近似直线导引机构。可作为四杆初始构型的解析对照，再用数值优化评估整个工作行程的偏差。
+ER  - 
+
+TY  - JOUR
+TI  - Performance of guinea fowl Numida meleagris during jumping requires storage and release of elastic energy
+AU  - Henry, Havalee T.
+AU  - Ellerby, David J.
+AU  - Marsh, Richard L.
+PY  - 2005
+T2  - Journal of Experimental Biology
+J2  - J Exp Biol
+VL  - 208
+IS  - 17
+SP  - 3293
+EP  - 3302
+DO  - 10.1242/jeb.01764
+UR  - https://doi.org/10.1242/jeb.01764
+LA  - en
+KW  - 弹跳腿
+KW  - 02-方法借鉴
+KW  - J Exp Biol
+KW  - 力台与影像互证
+KW  - 弹性储能
+KW  - 起跳与测量
+KW  - 综述与生物原型
+N1  - 一作署名单位为美国东北大学。用力台和运动学两条路径估算跳跃表现，讨论弹性储能的必要性。可参考其方法交叉检查起跳速度，并明确积分前的重力扣除。
+ER  - 
+

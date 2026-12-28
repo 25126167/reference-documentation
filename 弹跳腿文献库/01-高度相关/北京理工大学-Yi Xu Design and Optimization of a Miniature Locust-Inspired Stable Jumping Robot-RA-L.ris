@@ -1,0 +1,29 @@
+TY  - JOUR
+TI  - Design and Optimization of a Miniature Locust-Inspired Stable Jumping Robot
+AU  - Xu, Yi
+AU  - Jin, Yanzhou
+AU  - Zhang, Weitao
+AU  - Si, Yunhao
+AU  - Zhang, Yulai
+AU  - Li, Chang
+AU  - Shi, Qing
+PY  - 2023
+T2  - IEEE Robotics and Automation Letters
+J2  - RA-L
+VL  - 8
+IS  - 8
+SP  - 4673
+EP  - 4680
+DO  - 10.1109/lra.2023.3287795
+UR  - https://doi.org/10.1109/lra.2023.3287795
+LA  - en
+KW  - 弹跳腿
+KW  - 01-高度相关
+KW  - RA-L
+KW  - 六杆功率放大与防翻转
+KW  - 机构综合
+KW  - 弹性储能
+KW  - 起跳与测量
+N1  - 一作署名单位为北京理工大学。微型蝗虫样机采用 Stephenson 六杆。可对照腿端近直线轨迹、推力线相对质心的位置和自由起跳序列，区分跳远与竖直跳高指标。 全文来源 https://yanzhou-jin.github.io/files/Design_and_Optimization_of_a_Miniature_Locust-Inspired_Stable_Jumping_Robot.pdf
+ER  - 
+

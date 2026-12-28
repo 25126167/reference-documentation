@@ -1,0 +1,28 @@
+TY  - JOUR
+TI  - JumpRoACH: A Trajectory-Adjustable Integrated Jumping–Crawling Robot
+AU  - Jung, Gwang-Pil
+AU  - Casarez, Carlos S.
+AU  - Lee, Jongeun
+AU  - Baek, Sang-Min
+AU  - Yim, So-Jung
+AU  - Chae, Soo-Hwan
+AU  - Fearing, Ronald S.
+AU  - Cho, Kyu-Jin
+PY  - 2019
+T2  - IEEE/ASME Transactions on Mechatronics
+J2  - TMECH
+VL  - 24
+IS  - 3
+SP  - 947
+EP  - 958
+DO  - 10.1109/tmech.2019.2907743
+UR  - https://doi.org/10.1109/tmech.2019.2907743
+LA  - en
+KW  - 弹跳腿
+KW  - 02-方法借鉴
+KW  - TMECH
+KW  - 可调跳跃轨迹
+KW  - 起跳与测量
+N1  - 一作署名单位为首尔科学技术大学。JumpRoACH 将跳跃模块集成到爬行平台并调节轨迹。适合比较独立腿模块与整机的姿态、可调范围及功能代价。  全文来源 https://www.biorobotics.snu.ac.kr/_files/ugd/f10924_c9fdbed873204ae8bf0979ba49923c01.pdf
+ER  - 
+

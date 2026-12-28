@@ -1,0 +1,27 @@
+TY  - CPAPER
+TI  - Design and Implementation of Jumping Robot with Multi-Springs Based on the Coupling of Polyarticular
+AU  - Wang, Lei
+AU  - Meng, Fei
+AU  - Liu, Huaxin
+AU  - Fan, Xuxiao
+AU  - Sato, Ryuki
+AU  - Ming, Aiguo
+AU  - Huang, Qiang
+PY  - 2018
+T2  - 2018 IEEE International Conference on Robotics and Biomimetics (ROBIO)
+SP  - 287
+EP  - 292
+DO  - 10.1109/robio.2018.8664808
+UR  - https://doi.org/10.1109/robio.2018.8664808
+LA  - en
+KW  - 弹跳腿
+KW  - 01-高度相关
+KW  - ROBIO
+KW  - 多弹簧跨关节耦合
+KW  - 机构综合
+KW  - 弹性储能
+KW  - 起跳与测量
+KW  - 带载性能
+N1  - 一作署名单位为北京理工大学。弹性四杆和跨关节绳索共同储能，是多弹簧先例。适合区分落地回收与起跳前预紧，说明三扭簧布置究竟改变了哪些峰值载荷。
+ER  - 
+

@@ -1,0 +1,25 @@
+TY  - JOUR
+TI  - Modeling, analysis, and experiments of a pause-and-leap jumping robot during takeoff, flight, and landing buffering
+AU  - Yang, Qi
+AU  - Zhao, Jing
+AU  - Zhang, Ziqiang
+AU  - Chang, Bin
+AU  - Liu, Xingkun
+PY  - 2019
+T2  - Journal of Mechanical Science and Technology
+J2  - JMST
+VL  - 33
+IS  - 10
+SP  - 4963
+EP  - 4979
+DO  - 10.1007/s12206-019-0936-3
+UR  - https://doi.org/10.1007/s12206-019-0936-3
+LA  - en
+KW  - 弹跳腿
+KW  - 02-方法借鉴
+KW  - JMST
+KW  - 间歇跳跃与阶段建模
+KW  - 起跳与测量
+N1  - 一作署名单位为北京工业大学。覆盖间歇跳跃机器人的起跳、腾空及着陆缓冲。适合参考状态切换与试验验证写法，把离地状态作为弹道模型初值。 可获取的版本为作者稿，引用以出版记录为准。 全文来源 https://pure.hw.ac.uk/ws/files/25965573/Modeling_analysis_and_experiments_of_a_pause_and_leap_jumping_robot_during_takeoff_flight_and_landing_buffering.pdf
+ER  - 
+

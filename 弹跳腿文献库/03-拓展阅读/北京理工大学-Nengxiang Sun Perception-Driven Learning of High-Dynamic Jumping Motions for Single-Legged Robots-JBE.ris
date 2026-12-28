@@ -1,0 +1,28 @@
+TY  - JOUR
+TI  - Perception-Driven Learning of High-Dynamic Jumping Motions for Single-Legged Robots
+AU  - Sun, Nengxiang
+AU  - Meng, Fei
+AU  - Gu, Sai
+AU  - Liu, Botao
+AU  - Chen, Xuechao
+AU  - Yu, Zhangguo
+AU  - Huang, Qiang
+PY  - 2024
+T2  - Journal of Bionic Engineering
+J2  - JBE
+VL  - 21
+IS  - 4
+SP  - 1733
+EP  - 1746
+DO  - 10.1007/s42235-024-00541-3
+UR  - https://doi.org/10.1007/s42235-024-00541-3
+LA  - en
+KW  - 弹跳腿
+KW  - 03-拓展阅读
+KW  - JBE
+KW  - 连续跳跃控制
+KW  - 弹性储能
+KW  - 锁止与传动
+N1  - 一作署名单位为北京理工大学。将感知、强化学习与虚拟模型控制结合以研究单腿连续跳跃。可在讨论中区分主动逐跳调节和预设弹簧储能的单次释放，说明控制层面的后续问题。
+ER  - 
+

@@ -1,0 +1,23 @@
+TY  - CPAPER
+TI  - Pinto: A Latched Spring Actuated Robot for Jumping and Perching
+AU  - Xu, Christopher Y.
+AU  - Yan, Jack
+AU  - Yim, Justin K.
+PY  - 2025
+T2  - 2025 IEEE International Conference on Robotics and Automation (ICRA)
+J2  - ICRA
+SP  - 6244
+EP  - 6251
+DO  - 10.1109/icra55743.2025.11128584
+UR  - https://doi.org/10.1109/icra55743.2025.11128584
+LA  - en
+KW  - 弹跳腿
+KW  - 01-高度相关
+KW  - ICRA
+KW  - 五杆锁止与串并联弹性切换
+KW  - 机构综合
+KW  - 锁止与传动
+KW  - 弹性储能
+N1  - 一作署名单位为伊利诺伊大学厄巴纳-香槟分校。Pinto 以带锁五杆腿切换串联和并联弹性模式。可参照其同机对照方法，在相同输入条件下比较锁止与直接驱动时的起跳能量，并把攀附成功率和弹跳高度分开。  全文来源 https://publish.illinois.edu/novelmobilerobotslab/files/2026/03/Pinto-A-Latched-Spring-Actuated-Robot-for-Jumping-and-Perching.pdf
+ER  - 
+

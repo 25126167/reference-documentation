@@ -1,0 +1,19 @@
+TY  - CPAPER
+TI  - Precision Jumping Limits from Flight-phase Control in Salto-1P
+AU  - Yim, Justin K.
+AU  - Fearing, Ronald S.
+PY  - 2018
+T2  - 2018 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)
+SP  - 2229
+EP  - 2236
+DO  - 10.1109/iros.2018.8594154
+UR  - https://doi.org/10.1109/iros.2018.8594154
+LA  - en
+KW  - 弹跳腿
+KW  - 03-拓展阅读
+KW  - IROS
+KW  - 腾空控制与误差传播
+KW  - 起跳与测量
+N1  - 一作署名单位为加州大学伯克利分校。从腾空控制分析 Salto-1P 精确跳跃的极限。可将起跳状态误差与落点离散性联系起来，作为后续研究方向。 全文来源 https://people.eecs.berkeley.edu/~ronf/PAPERS/jyim-iros18.pdf
+ER  - 
+

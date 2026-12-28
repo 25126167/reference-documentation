@@ -1,0 +1,26 @@
+TY  - JOUR
+TI  - Rigid-flexible coupling dynamic modeling and performance analysis of a bioinspired jumping robot with a six-bar leg mechanism
+AU  - Zhang, Ziqiang
+AU  - Wang, Lun
+AU  - Liao, Jinnong
+AU  - Zhao, Jing
+AU  - Yang, Qi
+PY  - 2021
+T2  - Journal of Mechanical Science and Technology
+J2  - JMST
+VL  - 35
+IS  - 8
+SP  - 3675
+EP  - 3691
+DO  - 10.1007/s12206-021-0737-3
+UR  - https://doi.org/10.1007/s12206-021-0737-3
+LA  - en
+KW  - 弹跳腿
+KW  - 01-高度相关
+KW  - JMST
+KW  - 六杆刚柔耦合
+KW  - 机构综合
+KW  - 弹性储能
+N1  - 一作署名单位为北京工业大学。从六杆跳跃腿的刚柔耦合模型切入。若实测加速度峰与刚体仿真不符，可先检查细长杆件变形和接触刚度，再分析能量损失。
+ER  - 
+

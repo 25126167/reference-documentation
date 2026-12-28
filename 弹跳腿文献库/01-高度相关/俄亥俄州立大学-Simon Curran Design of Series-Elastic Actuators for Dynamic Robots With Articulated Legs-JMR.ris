@@ -1,0 +1,25 @@
+TY  - JOUR
+TI  - Design of Series-Elastic Actuators for Dynamic Robots With Articulated Legs
+AU  - Curran, Simon
+AU  - Knox, Brian T.
+AU  - Schmiedeler, James P.
+AU  - Orin, David E.
+PY  - 2009
+T2  - Journal of Mechanisms and Robotics
+J2  - JMR
+VL  - 1
+IS  - 1
+SP  - 011006
+DO  - 10.1115/1.2960535
+UR  - https://doi.org/10.1115/1.2960535
+LA  - en
+KW  - 弹跳腿
+KW  - 01-高度相关
+KW  - JMR
+KW  - 起跳冲量与串联弹性驱动
+KW  - 弹性储能
+KW  - 锁止与传动
+KW  - 起跳与测量
+N1  - 一作署名单位为俄亥俄州立大学。研究多关节腿从静止起跳时的最大冲量设计，并用样机和仿真检验。可对照文中电机持续驱动与本项目先储能后解锁的时间边界，结合力台净冲量校验离地速度。
+ER  - 
+

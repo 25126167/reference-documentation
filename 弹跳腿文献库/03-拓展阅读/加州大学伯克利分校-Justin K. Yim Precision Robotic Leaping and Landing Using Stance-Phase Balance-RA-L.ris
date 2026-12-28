@@ -1,0 +1,25 @@
+TY  - JOUR
+TI  - Precision Robotic Leaping and Landing Using Stance-Phase Balance
+AU  - Yim, Justin K.
+AU  - Singh, Bajwa Roodra Pratap
+AU  - Wang, Eric K.
+AU  - Featherstone, Roy
+AU  - Fearing, Ronald S.
+PY  - 2020
+T2  - IEEE Robotics and Automation Letters
+J2  - RA-L
+VL  - 5
+IS  - 2
+SP  - 3422
+EP  - 3429
+DO  - 10.1109/lra.2020.2976597
+UR  - https://doi.org/10.1109/lra.2020.2976597
+LA  - en
+KW  - 弹跳腿
+KW  - 03-拓展阅读
+KW  - RA-L
+KW  - 支撑相平衡
+KW  - 起跳与测量
+N1  - 一作署名单位为加州大学伯克利分校。用支撑期平衡控制实现精确跳跃和落地。可借鉴离地速度、姿态和角速度的联合记录方法，限定单次发射的可预测性。 可获取的版本为作者稿，引用以出版记录为准。 全文来源 https://people.eecs.berkeley.edu/~ronf/PAPERS/JYim-RAL20.pdf
+ER  - 
+

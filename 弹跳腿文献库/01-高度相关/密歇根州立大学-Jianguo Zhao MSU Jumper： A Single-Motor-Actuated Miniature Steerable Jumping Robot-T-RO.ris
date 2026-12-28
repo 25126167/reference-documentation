@@ -1,0 +1,27 @@
+TY  - JOUR
+TI  - MSU Jumper: A Single-Motor-Actuated Miniature Steerable Jumping Robot
+AU  - Zhao, Jianguo
+AU  - Xu, Jing
+AU  - Gao, Bingtuan
+AU  - Xi, Ning
+AU  - Cintron, Fernando J.
+AU  - Mutka, Matt W.
+AU  - Xiao, Li
+PY  - 2013
+T2  - IEEE Transactions on Robotics
+J2  - T-RO
+VL  - 29
+IS  - 3
+SP  - 602
+EP  - 614
+DO  - 10.1109/tro.2013.2249371
+UR  - https://doi.org/10.1109/tro.2013.2249371
+LA  - en
+KW  - 弹跳腿
+KW  - 01-高度相关
+KW  - T-RO
+KW  - 单电机样机与载荷基准
+KW  - 带载性能
+N1  - 一作署名单位为密歇根州立大学。MSU Jumper 采用单电机完成多项功能。可追溯配重与起跳表现的早期案例，比较负载位置和整机质量对性能的影响。
+ER  - 
+

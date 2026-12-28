@@ -1,0 +1,23 @@
+TY  - CPAPER
+TI  - A miniature 7g jumping robot
+AU  - Kovač, Mirko
+AU  - Fuchs, Martin
+AU  - Guignard, Andre
+AU  - Zufferey, Jean-Christophe
+AU  - Floreano, Dario
+PY  - 2008
+T2  - 2008 IEEE International Conference on Robotics and Automation
+SP  - 373
+EP  - 378
+DO  - 10.1109/robot.2008.4543236
+UR  - https://doi.org/10.1109/robot.2008.4543236
+LA  - en
+KW  - 弹跳腿
+KW  - 02-方法借鉴
+KW  - ICRA
+KW  - 微型跳跃与配重
+KW  - 起跳与测量
+KW  - 带载性能
+N1  - 一作署名单位为洛桑联邦理工学院。早期轻量弹跳器的结构和性能测试。比较搭载能力时，记录附加质量和本体质量，并区分越障高度与质心最高点。 全文来源 https://infoscience.epfl.ch/bitstreams/806a48fe-6606-47da-a92f-8e2ad68f66fd/download
+ER  - 
+

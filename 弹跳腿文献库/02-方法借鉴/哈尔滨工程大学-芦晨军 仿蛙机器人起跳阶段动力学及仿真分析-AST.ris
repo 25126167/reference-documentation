@@ -1,0 +1,24 @@
+TY  - JOUR
+TI  - 仿蛙机器人起跳阶段动力学及仿真分析
+AU  - 芦, 晨军
+AU  - 孙, 军超
+AU  - 祁, 松
+PY  - 2016
+T2  - 应用科技
+J2  - AST
+VL  - 43
+IS  - 1
+SP  - 51
+EP  - 55,80
+DO  - 10.11991/yykj.201505019
+UR  - https://html.rhhz.net/yykj/html/20160112.htm
+LA  - zh-CN
+KW  - 弹跳腿
+KW  - 02-方法借鉴
+KW  - AST
+KW  - 起跳动力学
+KW  - 弹性储能
+KW  - 起跳与测量
+N1  - 一作署名单位为哈尔滨工程大学。以拉格朗日方程求解弹簧驱动多杆起跳，并与 ADAMS 对照。建议将质心位移、离地速度和离地判据逐项与 MuJoCo 及实测比较。 网页全文打印版，页码与期刊版可能不同。 全文来源 https://html.rhhz.net/yykj/html/20160112.htm
+ER  - 
+

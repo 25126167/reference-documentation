@@ -1,0 +1,26 @@
+TY  - JOUR
+TI  - A Small-Scale Integrated Jumping-Crawling Robot: Design, Modeling, and Demonstration
+AU  - Liu, Quan
+AU  - Yin, Zhongjun
+AU  - Li, Mingge
+AU  - Huang, Xiaoming
+AU  - Zhang, Wenxi
+PY  - 2025
+T2  - Journal of Mechanisms and Robotics
+J2  - JMR
+VL  - 17
+IS  - 10
+SP  - 101006
+DO  - 10.1115/1.4068660
+UR  - https://doi.org/10.1115/1.4068660
+LA  - en
+KW  - 弹跳腿
+KW  - 01-高度相关
+KW  - JMR
+KW  - 六杆与离合释能
+KW  - 机构综合
+KW  - 弹性储能
+KW  - 锁止与传动
+N1  - 一作署名单位为北京科技大学。跳跃模块采用带被动柔顺性的六杆机构和主动离合器，另设爬行机构。可将其与三扭簧方案按储能位置、触发条件和复位方式对照，避免混用爬行与跳跃机构。
+ER  - 
+

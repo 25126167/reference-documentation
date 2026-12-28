@@ -1,0 +1,27 @@
+TY  - JOUR
+TI  - Spring-Loaded Inverted Pendulum Hopping via Hybrid Averaging and Control Lyapunov Function
+AU  - Sun, Hao
+AU  - Yang, Junjie
+AU  - Jia, Yinghao
+AU  - Li, Qinghua
+AU  - Wang, Changhong
+PY  - 2023
+T2  - Journal of Bionic Engineering
+J2  - JBE
+VL  - 20
+IS  - 1
+SP  - 291
+EP  - 307
+DO  - 10.1007/s42235-022-00269-y
+UR  - https://doi.org/10.1007/s42235-022-00269-y
+LA  - en
+KW  - 弹跳腿
+KW  - 03-拓展阅读
+KW  - JBE
+KW  - 弹簧倒立摆模型
+KW  - 弹性储能
+KW  - 锁止与传动
+KW  - 起跳与测量
+N1  - 一作署名单位为哈尔滨工业大学。研究弹簧倒立摆的周期运动稳定性。可用于交代简化模型的适用范围，说明为何单次弹射还需考虑机构传动比、释放位形和离地条件。
+ER  - 
+

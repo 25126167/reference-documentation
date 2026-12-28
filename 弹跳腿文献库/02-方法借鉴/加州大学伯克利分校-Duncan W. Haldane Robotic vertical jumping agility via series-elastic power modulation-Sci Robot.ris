@@ -1,0 +1,25 @@
+TY  - JOUR
+TI  - Robotic vertical jumping agility via series-elastic power modulation
+AU  - Haldane, Duncan W.
+AU  - Plecnik, M. M.
+AU  - Yim, J. K.
+AU  - Fearing, R. S.
+PY  - 2016
+T2  - Science Robotics
+J2  - Sci Robot
+VL  - 1
+IS  - 1
+SP  - eaag2048
+DO  - 10.1126/scirobotics.aag2048
+UR  - https://doi.org/10.1126/scirobotics.aag2048
+LA  - en
+KW  - 弹跳腿
+KW  - 02-方法借鉴
+KW  - Sci Robot
+KW  - Salto 与功率调制
+KW  - 弹性储能
+KW  - 锁止与传动
+KW  - 起跳与测量
+N1  - 一作署名单位为加州大学伯克利分校。Salto 用串联弹性和机构传动调制输出功率。引言可区分单次跳高、加载时间与连续垂直跳跃能力，避免将不同目标并成一个排名。 全文来源 https://people.eecs.berkeley.edu/~ronf/PAPERS/eeag20048.pdf
+ER  - 
+

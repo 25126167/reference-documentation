@@ -1,0 +1,23 @@
+TY  - JOUR
+TI  - Spring-linkage integrated mechanism design for jumping robots
+AU  - Yin, Xuanchun
+AU  - Yan, Jinchun
+AU  - Wen, Sheng
+AU  - Zhang, Jiantao
+PY  - 2022
+T2  - Robotics and Autonomous Systems
+J2  - RAS
+VL  - 158
+SP  - 104268
+DO  - 10.1016/j.robot.2022.104268
+UR  - https://doi.org/10.1016/j.robot.2022.104268
+LA  - en
+KW  - 弹跳腿
+KW  - 01-高度相关
+KW  - RAS
+KW  - 弹簧位置与刚度
+KW  - 机构综合
+KW  - 弹性储能
+N1  - 一作署名单位为华南农业大学。作者将连杆构型与弹簧布置联合设计，比较不同刚度和布局。可在相同初始储能下对比单簧和三簧的峰值输入力矩及足端力曲线。
+ER  - 
+

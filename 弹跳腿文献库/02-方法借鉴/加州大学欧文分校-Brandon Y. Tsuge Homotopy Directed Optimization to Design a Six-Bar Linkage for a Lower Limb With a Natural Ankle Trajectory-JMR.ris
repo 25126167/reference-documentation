@@ -1,0 +1,22 @@
+TY  - JOUR
+TI  - Homotopy Directed Optimization to Design a Six-Bar Linkage for a Lower Limb With a Natural Ankle Trajectory
+AU  - Tsuge, Brandon Y.
+AU  - Plecnik, Mark M.
+AU  - Michael McCarthy, J.
+PY  - 2016
+T2  - Journal of Mechanisms and Robotics
+J2  - JMR
+VL  - 8
+IS  - 6
+SP  - 061009
+DO  - 10.1115/1.4034141
+UR  - https://doi.org/10.1115/1.4034141
+LA  - en
+KW  - 弹跳腿
+KW  - 02-方法借鉴
+KW  - JMR
+KW  - 六杆轨迹优化
+KW  - 机构综合
+N1  - 一作署名单位为加州大学欧文分校。将少量精确点综合与密集目标点优化结合，生成踝关节轨迹。可用于解释为何在优化选点之外还要对整段蹬伸行程报告最大横向误差。 全文来源 https://escholarship.org/content/qt814867p9/qt814867p9.pdf?t=nt4grv
+ER  - 
+

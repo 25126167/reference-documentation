@@ -1,0 +1,22 @@
+TY  - JOUR
+TI  - An Articulated Closed Kinematic Chain Planar Robotic Leg for High-Speed Locomotion
+AU  - Liu, Yujiong
+AU  - Ben-Tzvi, Pinhas
+PY  - 2020
+T2  - Journal of Mechanisms and Robotics
+J2  - JMR
+VL  - 12
+IS  - 4
+SP  - 041003
+DO  - 10.1115/1.4045689
+UR  - https://doi.org/10.1115/1.4045689
+LA  - en
+KW  - 弹跳腿
+KW  - 02-方法借鉴
+KW  - JMR
+KW  - 单自由度闭链腿
+KW  - 机构综合
+KW  - 起跳与测量
+N1  - 一作署名单位为弗吉尼亚理工大学。单驱动轻量六杆耦合髋膝运动，并通过参数优化生成足端轨迹。可参考其区分闭链动力学仿真验证和样机轨迹测量的写法。 全文来源 https://par.nsf.gov/servlets/purl/10155493
+ER  - 
+

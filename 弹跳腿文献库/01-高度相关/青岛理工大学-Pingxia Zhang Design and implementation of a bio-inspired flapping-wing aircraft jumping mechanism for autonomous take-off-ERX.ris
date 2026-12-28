@@ -1,0 +1,31 @@
+TY  - JOUR
+TI  - Design and implementation of a bio-inspired flapping-wing aircraft jumping mechanism for autonomous take-off
+AU  - Zhang, Pingxia
+AU  - Yu, Shiyuan
+AU  - Li, Donglin
+AU  - Zhang, Long
+AU  - Duan, Shuai
+AU  - Zhuang, Huyue
+AU  - Zou, Longhua
+AU  - Chi, Han
+AU  - Zhu, Yongqiang
+PY  - 2025
+T2  - Engineering Research Express
+J2  - ERX
+VL  - 7
+IS  - 3
+SP  - 035530
+DO  - 10.1088/2631-8695/adf0c6
+UR  - https://doi.org/10.1088/2631-8695/adf0c6
+LA  - en
+KW  - 弹跳腿
+KW  - 01-高度相关
+KW  - ERX
+KW  - 扭簧起跳与扑翼
+KW  - 弹性储能
+KW  - 锁止与传动
+KW  - 起跳与测量
+KW  - 扑翼与跳飞
+N1  - 一作署名单位为青岛理工大学。采用扭簧储能、舵机触发，并区分高台弹跳和高台起飞。可参考其对照安排，跨平台比较时标出地面与高台的初始高度差异。
+ER  - 
+

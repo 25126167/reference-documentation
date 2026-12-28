@@ -1,0 +1,25 @@
+TY  - JOUR
+TI  - A Single-legged Robot Inspired by the Jumping Mechanism of Click Beetles and Its Hopping Dynamics Analysis
+AU  - Chen, Gang
+AU  - Tu, Jiajun
+AU  - Ti, Xiaocong
+AU  - Hu, Huosheng
+PY  - 2020
+T2  - Journal of Bionic Engineering
+J2  - JBE
+VL  - 17
+IS  - 6
+SP  - 1109
+EP  - 1125
+DO  - 10.1007/s42235-020-0099-z
+UR  - https://doi.org/10.1007/s42235-020-0099-z
+LA  - en
+KW  - 弹跳腿
+KW  - 01-高度相关
+KW  - JBE
+KW  - 单腿分阶段动力学
+KW  - 锁止与传动
+KW  - 起跳与测量
+N1  - 一作署名单位为浙江理工大学。把蓄势、蹬地与腾空分别建模，再通过状态量衔接。可用释放时刻和接触力归零时刻划分区间，对照视频测速与冲量法结果。
+ER  - 
+

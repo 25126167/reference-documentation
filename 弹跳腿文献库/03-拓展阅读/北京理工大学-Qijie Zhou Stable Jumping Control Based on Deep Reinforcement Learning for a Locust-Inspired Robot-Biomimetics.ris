@@ -1,0 +1,25 @@
+TY  - JOUR
+TI  - Stable Jumping Control Based on Deep Reinforcement Learning for a Locust-Inspired Robot
+AU  - Zhou, Qijie
+AU  - Li, Gangyang
+AU  - Tang, Rui
+AU  - Xu, Yi
+AU  - Wen, Hao
+AU  - Shi, Qing
+PY  - 2024
+T2  - Biomimetics
+J2  - Biomimetics
+VL  - 9
+IS  - 9
+SP  - 548
+DO  - 10.3390/biomimetics9090548
+UR  - https://doi.org/10.3390/biomimetics9090548
+LA  - en
+KW  - 弹跳腿
+KW  - 03-拓展阅读
+KW  - Biomimetics
+KW  - 起跳姿态主动控制
+KW  - 起跳与测量
+N1  - 一作署名单位为北京理工大学。结合仿真与强化学习控制仿蝗虫样机的跳跃姿态。适合讨论主动补偿的后续方向，并与当前纯机械稳定性试验分开比较。 全文来源 https://www.mdpi.com/2313-7673/9/9/548/pdf
+ER  - 
+

@@ -1,0 +1,725 @@
+TY  - JOUR
+TI  - Jump to Stop: A Small-Scale Wheeled Robot that Leverages Its Jumping Mechanism for Instant Braking
+AU  - Cho, Yu-Bhin
+AU  - Lee, Dong-Jun
+AU  - Jung, Gwang-Pil
+PY  - 2026
+T2  - Journal of Bionic Engineering
+J2  - JBE
+DO  - 10.1007/s42235-026-01030-5
+UR  - https://doi.org/10.1007/s42235-026-01030-5
+LA  - en
+KW  - 弹跳腿
+KW  - 03-拓展阅读
+KW  - JBE
+KW  - 起跳机构与制动
+KW  - 机构综合
+N1  - 一作署名单位为首尔科学技术大学。探讨小型轮式机器人利用跳跃机构快速制动。可作为足地脉冲兼有水平效应的案例，讨论六杆腿足端横向偏移可能带来的运动偏差。 目前为在线发表记录，未填卷期。
+ER  - 
+
+TY  - JOUR
+TI  - Passive Aerodynamic Reorientation Toward Low-impact Wall Perching in a Jumping Robot
+AU  - Kim, HyunGyu
+PY  - 2026
+T2  - Journal of Bionic Engineering
+J2  - JBE
+VL  - 23
+IS  - 6
+SP  - 3557
+EP  - 3569
+DO  - 10.1007/s42235-026-00989-5
+UR  - https://doi.org/10.1007/s42235-026-00989-5
+LA  - en
+KW  - 弹跳腿
+KW  - 03-拓展阅读
+KW  - JBE
+KW  - 腾空后的被动调姿
+KW  - 起跳与测量
+KW  - 扑翼与跳飞
+N1  - 一作署名单位为韩国航空大学。研究跳跃机器人在贴壁栖停前的被动气动转向。可引出附加翼面对腾空转动的影响，建议把离地角速度与最高点姿态分别记录。
+ER  - 
+
+TY  - JOUR
+TI  - Gravity-assisted Takeoff of Bird-inspired Flapping-Wing Air Vehicle Using Cliff-drop
+AU  - Lee, Sang-Gil
+AU  - Yang, Hyeon-Ho
+AU  - Lee, Eun-Hyuck
+AU  - Han, Jae-Hung
+PY  - 2025
+T2  - Journal of Bionic Engineering
+J2  - JBE
+VL  - 22
+IS  - 1
+SP  - 144
+EP  - 156
+DO  - 10.1007/s42235-024-00615-2
+UR  - https://doi.org/10.1007/s42235-024-00615-2
+LA  - en
+KW  - 弹跳腿
+KW  - 03-拓展阅读
+KW  - JBE
+KW  - 扑翼自主起飞
+KW  - 扑翼与跳飞
+N1  - 一作署名单位为韩国科学技术院。研究借助落差为扑翼平台获得起飞速度。可在引言中区分重力辅助与地面弹射各自所需的场地和初速度，引用时一并查看勘误 10.1007/s42235-024-00620-5。
+ER  - 
+
+TY  - JOUR
+TI  - Proximal Joint Compliance as a Passive Method for Ground Reaction Force Redirection During Legged Locomotion
+AU  - Gurney, Jason
+PY  - 2025
+T2  - Journal of Mechanisms and Robotics
+J2  - JMR
+VL  - 17
+IS  - 3
+SP  - 031006
+DO  - 10.1115/1.4066185
+UR  - https://doi.org/10.1115/1.4066185
+LA  - en
+KW  - 弹跳腿
+KW  - 03-拓展阅读
+KW  - JMR
+KW  - 关节柔顺性与地面反力
+KW  - 起跳与测量
+N1  - 一作署名单位为犹他大学。通过解析模型和四足小跑仿真研究关节柔顺性如何改变地面反力方向。可据此提出起跳偏转的待验证解释，单轴竖直力测量无法直接确定反力方向。
+ER  - 
+
+TY  - JOUR
+TI  - State-Space Basins for Monopedal Jumping With Stable Landing
+AU  - Upadhye, Sameer A.
+AU  - Yim, Justin K.
+AU  - Peng, William Z.
+AU  - Song, Hyunjong
+AU  - Kim, Joo H.
+PY  - 2025
+T2  - Journal of Mechanisms and Robotics
+J2  - JMR
+VL  - 17
+IS  - 4
+SP  - 044513
+DO  - 10.1115/1.4066981
+UR  - https://doi.org/10.1115/1.4066981
+LA  - en
+KW  - 弹跳腿
+KW  - 03-拓展阅读
+KW  - JMR
+KW  - 腾空与落地稳定性
+KW  - 起跳与测量
+N1  - 一作署名单位为纽约大学。针对 Salto-1P 分别研究腾空与着陆状态的稳定条件。可借鉴其界定姿态和速度状态的方法，明确当前实验对离地姿态与落地稳定性分别能作出何种判断。
+ER  - 
+
+TY  - JOUR
+TI  - Perception-Driven Learning of High-Dynamic Jumping Motions for Single-Legged Robots
+AU  - Sun, Nengxiang
+AU  - Meng, Fei
+AU  - Gu, Sai
+AU  - Liu, Botao
+AU  - Chen, Xuechao
+AU  - Yu, Zhangguo
+AU  - Huang, Qiang
+PY  - 2024
+T2  - Journal of Bionic Engineering
+J2  - JBE
+VL  - 21
+IS  - 4
+SP  - 1733
+EP  - 1746
+DO  - 10.1007/s42235-024-00541-3
+UR  - https://doi.org/10.1007/s42235-024-00541-3
+LA  - en
+KW  - 弹跳腿
+KW  - 03-拓展阅读
+KW  - JBE
+KW  - 连续跳跃控制
+KW  - 弹性储能
+KW  - 锁止与传动
+N1  - 一作署名单位为北京理工大学。将感知、强化学习与虚拟模型控制结合以研究单腿连续跳跃。可在讨论中区分主动逐跳调节和预设弹簧储能的单次释放，说明控制层面的后续问题。
+ER  - 
+
+TY  - JOUR
+TI  - Spring-Loaded Inverted Pendulum Hopping via Hybrid Averaging and Control Lyapunov Function
+AU  - Sun, Hao
+AU  - Yang, Junjie
+AU  - Jia, Yinghao
+AU  - Li, Qinghua
+AU  - Wang, Changhong
+PY  - 2023
+T2  - Journal of Bionic Engineering
+J2  - JBE
+VL  - 20
+IS  - 1
+SP  - 291
+EP  - 307
+DO  - 10.1007/s42235-022-00269-y
+UR  - https://doi.org/10.1007/s42235-022-00269-y
+LA  - en
+KW  - 弹跳腿
+KW  - 03-拓展阅读
+KW  - JBE
+KW  - 弹簧倒立摆模型
+KW  - 弹性储能
+KW  - 锁止与传动
+KW  - 起跳与测量
+N1  - 一作署名单位为哈尔滨工业大学。研究弹簧倒立摆的周期运动稳定性。可用于交代简化模型的适用范围，说明为何单次弹射还需考虑机构传动比、释放位形和离地条件。
+ER  - 
+
+TY  - JOUR
+TI  - Development of a Bird-like Flapping-wing Aerial Vehicle with Autonomous Take-off and Landing Capabilities
+AU  - Ma, Dongfu
+AU  - Song, Bifeng
+AU  - Wang, Zhihe
+AU  - Xuan, Jianlin
+AU  - Xue, Dong
+PY  - 2021
+T2  - Journal of Bionic Engineering
+J2  - JBE
+VL  - 18
+IS  - 6
+SP  - 1291
+EP  - 1303
+DO  - 10.1007/s42235-021-00085-w
+UR  - https://doi.org/10.1007/s42235-021-00085-w
+LA  - en
+KW  - 弹跳腿
+KW  - 03-拓展阅读
+KW  - JBE
+KW  - 扑翼整机自主起降
+KW  - 起跳与测量
+KW  - 带载性能
+KW  - 扑翼与跳飞
+N1  - 一作署名单位为西北工业大学。从整机层面考察仿鸟扑翼飞行器的自主起降。可用于界定试验目标，分别报告带载离地、姿态稳定和进入持续飞行三类证据。
+ER  - 
+
+TY  - JOUR
+TI  - A Light-Weight Vibrational Motor Powered Recoil Robot That Hops Rapidly Across Granular Media
+AU  - Quillen, Alice C.
+AU  - Nelson, Randal C.
+AU  - Askari, Hesam
+AU  - Chotkowski, Kathryn
+AU  - Wright, Esteban
+AU  - Shang, Jessica K.
+PY  - 2019
+T2  - Journal of Mechanisms and Robotics
+J2  - JMR
+VL  - 11
+IS  - 6
+SP  - 061001
+DO  - 10.1115/1.4044333
+UR  - https://doi.org/10.1115/1.4044333
+LA  - en
+KW  - 弹跳腿
+KW  - 03-拓展阅读
+KW  - JMR
+KW  - 地面性质与轨迹记录
+KW  - 弹性储能
+N1  - 一作署名单位为罗切斯特大学。研究颗粒地面上的振动跳跃，并以 LED 记录运动轨迹。适用于讨论测试表面影响，因其利用振动反冲，性能数值不适合直接纳入弹簧腿排名。 可获取的版本为预印本，引用以出版记录为准。 全文来源 https://arxiv.org/pdf/1810.01496
+ER  - 
+
+TY  - JOUR
+TI  - A Statically Unstable Passive Hopper: Design Evolution
+AU  - Steinkamp, Peter
+PY  - 2017
+T2  - Journal of Mechanisms and Robotics
+J2  - JMR
+VL  - 9
+IS  - 1
+SP  - 011016
+DO  - 10.1115/1.4035222
+UR  - https://doi.org/10.1115/1.4035222
+LA  - en
+KW  - 弹跳腿
+KW  - 03-拓展阅读
+KW  - JMR
+KW  - 被动跳跃与质量分布
+KW  - 弹性储能
+N1  - 一作署名单位为俄勒冈健康与科学大学。以重力驱动的斜坡跳跃样机为例，考察质量分布及机身相对腿部的弹性运动。可借鉴视频辅助的设计迭代记录，斜坡连续跳与水平地面单次起跳须分开比较。另有勘误 10.1115/1.4037077。
+ER  - 
+
+TY  - JOUR
+TI  - Steinkamp's Toy Can Hop 100 Times But Can't Stand Up
+AU  - Stiesberg, Gregg
+AU  - van Oijen, Tim
+AU  - Ruina, Andy
+PY  - 2017
+T2  - Journal of Mechanisms and Robotics
+J2  - JMR
+VL  - 9
+IS  - 1
+SP  - 011017
+DO  - 10.1115/1.4035337
+UR  - https://doi.org/10.1115/1.4035337
+LA  - en
+KW  - 弹跳腿
+KW  - 03-拓展阅读
+KW  - JMR
+KW  - 释放初始条件与重复性
+KW  - 锁止与传动
+KW  - 起跳与测量
+N1  - 一作署名单位为康奈尔大学。被动弹跳器的实验与仿真对稳定性给出不同印象，文中进一步讨论手持释放的影响。可提醒实验记录导向、扶持和释放方式，避免把人为约束的结果归因于腿部结构。
+ER  - 
+
+TY  - JOUR
+TI  - Prototype design and experimental study on locust air-posture righting
+AU  - Chen, Diansheng
+AU  - Yin, Junmao
+AU  - Chen, Kewei
+AU  - Zhao, Kai
+AU  - Zhang, Benguang
+PY  - 2014
+T2  - Journal of Bionic Engineering
+J2  - JBE
+VL  - 11
+IS  - 3
+SP  - 459
+EP  - 468
+DO  - 10.1016/s1672-6529(14)60058-5
+UR  - https://doi.org/10.1016/s1672-6529(14)60058-5
+LA  - en
+KW  - 弹跳腿
+KW  - 03-拓展阅读
+KW  - JBE
+KW  - 弹跳后的空中调姿
+KW  - 起跳与测量
+KW  - 扑翼与跳飞
+N1  - 一作署名单位为北京航空航天大学。用带有扑翼和摆尾机构的系留样机研究蝗虫空中调姿。可为后续区分离地初姿态与扑翼后的姿态变化提供实验设计参考。
+ER  - 
+
+TY  - JOUR
+TI  - Stable vertical takeoff of an insect-mimicking flapping-wing system without guide implementing inherent pitching stability
+AU  - Phan, Hoang Vu
+AU  - Nguyen, Quoc Viet
+AU  - Truong, Quang Tri
+AU  - Truong, Tien Van
+AU  - Park, Hoon Cheol
+AU  - Goo, Nam Seo
+AU  - Byun, Doyoung
+AU  - Kim, Min Jun
+PY  - 2012
+T2  - Journal of Bionic Engineering
+J2  - JBE
+VL  - 9
+IS  - 4
+SP  - 391
+EP  - 401
+DO  - 10.1016/s1672-6529(11)60134-0
+UR  - https://doi.org/10.1016/s1672-6529(11)60134-0
+LA  - en
+KW  - 弹跳腿
+KW  - 03-拓展阅读
+KW  - JBE
+KW  - 无导向起飞与配平
+KW  - 起跳与测量
+KW  - 带载性能
+KW  - 扑翼与跳飞
+N1  - 一作署名单位为韩国建国大学。考虑重心与平均气动中心相对位置对无导向起飞俯仰稳定性的影响。若加装扑翼载荷，可固定质量、改变重心位置，单独考察自由起跳姿态。
+ER  - 
+
+TY  - JOUR
+TI  - A Higher Casting and Jump Motions Realized by Robots Using Magnetic Brake Cylinder
+AU  - Watari, Eyri
+AU  - Tsukagoshi, Hideyuki
+AU  - Kitagawa, Ato
+AU  - Tanaka, Takahiro
+PY  - 2011
+T2  - Journal of Mechanisms and Robotics
+J2  - JMR
+VL  - 3
+IS  - 4
+SP  - 041002
+DO  - 10.1115/1.4004889
+UR  - https://doi.org/10.1115/1.4004889
+LA  - en
+KW  - 弹跳腿
+KW  - 03-拓展阅读
+KW  - JMR
+KW  - 气动储能与磁制动
+KW  - 弹性储能
+KW  - 锁止与传动
+N1  - 一作署名单位为东京工业大学。磁制动气缸利用永磁体辅助气压能快速释放，在抛投和跳跃样机上验证。适合在引言中按能量介质和触发原理比较不同发射方案。
+ER  - 
+
+TY  - JOUR
+TI  - Flapping-wing robot achieves bird-style self-takeoff by adopting reconfigurable mechanisms
+AU  - Chen, Ang
+AU  - Song, Bifeng
+AU  - Liu, Kang
+AU  - Wang, Zhihe
+AU  - Xue, Dong
+AU  - Qi, Hongduo
+PY  - 2025
+T2  - Science Advances
+J2  - Sci Adv
+VL  - 11
+IS  - 36
+SP  - eadx0465
+DO  - 10.1126/sciadv.adx0465
+UR  - https://doi.org/10.1126/sciadv.adx0465
+LA  - en
+KW  - 弹跳腿
+KW  - 03-拓展阅读
+KW  - Sci Adv
+KW  - 翼驱动起飞参照
+KW  - 弹性储能
+KW  - 扑翼与跳飞
+N1  - 一作署名单位为西北工业大学。RoboFalcon2.0 通过扑动、扫掠和折叠耦合完成自主起飞。可作为另一种起飞方案，比较翼运动控制与弹性腿助推的系统要求。 全文来源 https://pmc-oa-opendata.s3.amazonaws.com/PMC12407090.1/PMC12407090.1.pdf
+ER  - 
+
+TY  - JOUR
+TI  - 具备多模态运动能力的扑翼飞行器研究进展
+AU  - 王, 嘉鑫
+AU  - 宣, 建林
+AU  - 杨, 晓君
+AU  - 郑, 睿
+PY  - 2024
+T2  - 航空学报
+J2  - AAAS
+VL  - 45
+IS  - 18
+SP  - 029842
+DO  - 10.7527/S1000-6893.2023.29842
+UR  - https://hkxb.buaa.edu.cn/CN/Y2024/V45/I18/29842
+LA  - zh-CN
+KW  - 弹跳腿
+KW  - 03-拓展阅读
+KW  - AAAS
+KW  - 扑翼平台综述
+KW  - 弹性储能
+KW  - 扑翼与跳飞
+KW  - 综述与生物原型
+N1  - 一作署名单位为西北工业大学。梳理自主起降、扑滑结合和飞爬一体等设计路线。若引言延伸到扑翼应用，可据此定位地面起跳模块与平台集成的研究空白。 全文来源 https://hkxb.buaa.edu.cn/CN/article/downloadArticleFile.do?attachType=PDF&id=19994
+ER  - 
+
+TY  - JOUR
+TI  - Stable Jumping Control Based on Deep Reinforcement Learning for a Locust-Inspired Robot
+AU  - Zhou, Qijie
+AU  - Li, Gangyang
+AU  - Tang, Rui
+AU  - Xu, Yi
+AU  - Wen, Hao
+AU  - Shi, Qing
+PY  - 2024
+T2  - Biomimetics
+J2  - Biomimetics
+VL  - 9
+IS  - 9
+SP  - 548
+DO  - 10.3390/biomimetics9090548
+UR  - https://doi.org/10.3390/biomimetics9090548
+LA  - en
+KW  - 弹跳腿
+KW  - 03-拓展阅读
+KW  - Biomimetics
+KW  - 起跳姿态主动控制
+KW  - 起跳与测量
+N1  - 一作署名单位为北京理工大学。结合仿真与强化学习控制仿蝗虫样机的跳跃姿态。适合讨论主动补偿的后续方向，并与当前纯机械稳定性试验分开比较。 全文来源 https://www.mdpi.com/2313-7673/9/9/548/pdf
+ER  - 
+
+TY  - JOUR
+TI  - 可跳跃移动机器人机构设计与跳跃过程控制研究综述
+AU  - 宋, 荆洲
+AU  - 官, 兴龙
+AU  - 段, 嘉辰
+AU  - 张, 腾飞
+PY  - 2024
+T2  - 机械工程学报
+J2  - JME
+VL  - 60
+IS  - 15
+SP  - 1
+EP  - 17
+DO  - 10.3901/JME.2024.15.001
+UR  - https://doi.org/10.3901/JME.2024.15.001
+LA  - zh-CN
+KW  - 弹跳腿
+KW  - 03-拓展阅读
+KW  - JME
+KW  - 复合运动综述
+KW  - 机构综合
+KW  - 综述与生物原型
+N1  - 一作署名单位为北京邮电大学。涵盖轮式、轮腿式及球形平台的跳跃机构与控制。可用于解释独立起跳模块与整机越障之间的系统边界。 全文来源 http://www.cjmenet.com.cn/CN/article/downloadArticleFile.do?attachType=PDF&id=27488
+ER  - 
+
+TY  - JOUR
+TI  - Jumping Locomotion Strategies: From Animals to Bioinspired Robots
+AU  - Mo, Xiaojuan
+AU  - Ge, Wenjie
+AU  - Miraglia, Marco
+AU  - Inglese, Francesco
+AU  - Zhao, Donglai
+AU  - Stefanini, Cesare
+AU  - Romano, Donato
+PY  - 2020
+T2  - Applied Sciences
+J2  - Appl Sci
+VL  - 10
+IS  - 23
+SP  - 8607
+DO  - 10.3390/app10238607
+UR  - https://doi.org/10.3390/app10238607
+LA  - en
+KW  - 弹跳腿
+KW  - 03-拓展阅读
+KW  - Appl Sci
+KW  - 生物原型与工程映射
+KW  - 弹性储能
+KW  - 锁止与传动
+KW  - 综述与生物原型
+N1  - 一作署名单位为西北工业大学。按生物原型梳理跳跃策略。可从中选择与项目接近的储能和触发模式，再回查对应动物研究，避免无依据的仿生类比。 全文来源 https://www.mdpi.com/2076-3417/10/23/8607/pdf?version=1606898232
+ER  - 
+
+TY  - JOUR
+TI  - The aerodynamic force platform as an ergometer
+AU  - Deetjen, Marc E.
+AU  - Chin, Diana D.
+AU  - Lentink, David
+PY  - 2020
+T2  - Journal of Experimental Biology
+J2  - J Exp Biol
+VL  - 223
+IS  - 10
+SP  - jeb220475
+DO  - 10.1242/jeb.220475
+UR  - https://doi.org/10.1242/jeb.220475
+LA  - en
+KW  - 弹跳腿
+KW  - 03-拓展阅读
+KW  - J Exp Biol
+KW  - 翼腿冲量核算
+KW  - 弹性储能
+KW  - 起跳与测量
+KW  - 扑翼与跳飞
+N1  - 一作署名单位为斯坦福大学。以气动力平台结合运动学估计扑翼功率。可参照其冲量平衡检查带翼测试，单独的地面力台不能直接给出空中气动功。 全文来源 https://pure.rug.nl/ws/portalfiles/portal/172158970/jeb220475.pdf
+ER  - 
+
+TY  - JOUR
+TI  - Precision Robotic Leaping and Landing Using Stance-Phase Balance
+AU  - Yim, Justin K.
+AU  - Singh, Bajwa Roodra Pratap
+AU  - Wang, Eric K.
+AU  - Featherstone, Roy
+AU  - Fearing, Ronald S.
+PY  - 2020
+T2  - IEEE Robotics and Automation Letters
+J2  - RA-L
+VL  - 5
+IS  - 2
+SP  - 3422
+EP  - 3429
+DO  - 10.1109/lra.2020.2976597
+UR  - https://doi.org/10.1109/lra.2020.2976597
+LA  - en
+KW  - 弹跳腿
+KW  - 03-拓展阅读
+KW  - RA-L
+KW  - 支撑相平衡
+KW  - 起跳与测量
+N1  - 一作署名单位为加州大学伯克利分校。用支撑期平衡控制实现精确跳跃和落地。可借鉴离地速度、姿态和角速度的联合记录方法，限定单次发射的可预测性。 可获取的版本为作者稿，引用以出版记录为准。 全文来源 https://people.eecs.berkeley.edu/~ronf/PAPERS/JYim-RAL20.pdf
+ER  - 
+
+TY  - JOUR
+TI  - Biologically inspired jumping robots: A comprehensive review
+AU  - Zhang, Chi
+AU  - Zou, Wei
+AU  - Ma, Liping
+AU  - Wang, Zhiqing
+PY  - 2020
+T2  - Robotics and Autonomous Systems
+J2  - RAS
+VL  - 124
+SP  - 103362
+DO  - 10.1016/j.robot.2019.103362
+UR  - https://doi.org/10.1016/j.robot.2019.103362
+LA  - en
+KW  - 弹跳腿
+KW  - 03-拓展阅读
+KW  - RAS
+KW  - 仿生跳跃机器人综述
+KW  - 机构综合
+KW  - 弹性储能
+KW  - 起跳与测量
+KW  - 综述与生物原型
+N1  - 一作署名单位为中科院自动化研究所。可据此补齐引言中的代表性构型和术语。拟采用的质量、储能或跳高数据，应回到综述所引的原始样机论文核实。
+ER  - 
+
+TY  - CPAPER
+TI  - Precision Jumping Limits from Flight-phase Control in Salto-1P
+AU  - Yim, Justin K.
+AU  - Fearing, Ronald S.
+PY  - 2018
+T2  - 2018 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)
+SP  - 2229
+EP  - 2236
+DO  - 10.1109/iros.2018.8594154
+UR  - https://doi.org/10.1109/iros.2018.8594154
+LA  - en
+KW  - 弹跳腿
+KW  - 03-拓展阅读
+KW  - IROS
+KW  - 腾空控制与误差传播
+KW  - 起跳与测量
+N1  - 一作署名单位为加州大学伯克利分校。从腾空控制分析 Salto-1P 精确跳跃的极限。可将起跳状态误差与落点离散性联系起来，作为后续研究方向。 全文来源 https://people.eecs.berkeley.edu/~ronf/PAPERS/jyim-iros18.pdf
+ER  - 
+
+TY  - JOUR
+TI  - A Survey of Bioinspired Jumping Robot: Takeoff, Air Posture Adjustment, and Landing Buffer
+AU  - Zhang, ZiQiang
+AU  - Zhao, Jing
+AU  - Chen, HanLong
+AU  - Chen, DianSheng
+PY  - 2017
+T2  - Applied Bionics and Biomechanics
+J2  - ABB
+VL  - 2017
+SP  - 1
+EP  - 22
+DO  - 10.1155/2017/4780160
+UR  - https://doi.org/10.1155/2017/4780160
+LA  - en
+KW  - 弹跳腿
+KW  - 03-拓展阅读
+KW  - ABB
+KW  - 跳跃分阶段综述
+KW  - 起跳与测量
+KW  - 综述与生物原型
+N1  - 一作署名单位为北京工业大学。按起跳、空中姿态调整、着陆缓冲梳理研究。适合限定论文实验边界，把起跳段的可控量与落地后的复位问题分清。 全文来源 https://pmc-oa-opendata.s3.amazonaws.com/PMC5618752.1/PMC5618752.1.pdf
+ER  - 
+
+TY  - JOUR
+TI  - Jump stabilization and landing control by wing-spreading of a locust-inspired jumper
+AU  - Beck, Avishai
+AU  - Zaitsev, Valentin
+AU  - Hanan, Uri Ben
+AU  - Kosa, Gabor
+AU  - Ayali, Amir
+AU  - Weiss, Avi
+PY  - 2017
+T2  - Bioinspiration & Biomimetics
+J2  - BB
+VL  - 12
+IS  - 6
+SP  - 066006
+DO  - 10.1088/1748-3190/aa8ceb
+UR  - https://doi.org/10.1088/1748-3190/aa8ceb
+LA  - en
+KW  - 弹跳腿
+KW  - 03-拓展阅读
+KW  - BB
+KW  - 展开翼面与稳定性
+KW  - 起跳与测量
+KW  - 扑翼与跳飞
+N1  - 一作署名单位为特拉维夫大学。考察展翼对空中稳定和落地控制的影响。可在扑翼扩展试验中增加停翼展翼组，分离被动气动作用和主动扑动效果。
+ER  - 
+
+TY  - JOUR
+TI  - Robophysical study of jumping dynamics on granular media
+AU  - Aguilar, Jeffrey
+AU  - Goldman, Daniel I.
+PY  - 2016
+T2  - Nature Physics
+J2  - Nat Phys
+VL  - 12
+IS  - 3
+SP  - 278
+EP  - 283
+DO  - 10.1038/nphys3568
+UR  - https://doi.org/10.1038/nphys3568
+LA  - en
+KW  - 弹跳腿
+KW  - 03-拓展阅读
+KW  - Nat Phys
+KW  - 松软地面与起跳动力学
+KW  - 弹性储能
+KW  - 起跳与测量
+KW  - 带载性能
+N1  - 一作署名单位为佐治亚理工学院。颗粒地面上的弹簧质量系统用于研究地面阻力和附加质量。可在讨论中说明刚性力台结果向松软地面推广的限制。 可获取的版本为预印本，引用以出版记录为准。 全文来源 https://arxiv.org/pdf/1512.05762
+ER  - 
+
+TY  - JOUR
+TI  - 仿生蝗虫机构着陆缓冲过程中的能量分配
+AU  - 陈, 殿生
+AU  - 张, 自强
+AU  - 陈, 科位
+PY  - 2015
+T2  - 机械工程学报
+J2  - JME
+VL  - 51
+IS  - 13
+SP  - 196
+EP  - 202
+DO  - 10.3901/JME.2015.13.196
+UR  - https://doi.org/10.3901/JME.2015.13.196
+LA  - zh-CN
+KW  - 弹跳腿
+KW  - 03-拓展阅读
+KW  - JME
+KW  - 着陆缓冲与刚度
+KW  - 弹性储能
+KW  - 起跳与测量
+N1  - 一作署名单位为北京航空航天大学。建立缓冲时支撑力与弹簧刚度间的关系，可用于讨论循环试验中的着陆冲击。该模型处理着陆吸能，不能代替起跳效率模型。
+ER  - 
+
+TY  - JOUR
+TI  - Minimalist Jumping Robots for Celestial Exploration
+AU  - Burdick, Joel
+AU  - Fiorini, Paolo
+PY  - 2003
+T2  - The International Journal of Robotics Research
+J2  - IJRR
+VL  - 22
+IS  - 7-8
+SP  - 653
+EP  - 674
+DO  - 10.1177/02783649030227013
+UR  - https://doi.org/10.1177/02783649030227013
+LA  - en
+KW  - 弹跳腿
+KW  - 03-拓展阅读
+KW  - IJRR
+KW  - 少驱动跳跃平台
+KW  - 起跳与测量
+N1  - 一作署名单位为加州理工学院。通过多代样机讨论如何以少量驱动器完成跳跃和方向调整。可借鉴其整理设计迭代和功能取舍的方式。 全文来源 https://bdml.stanford.edu/twiki/pub/Main/JumpingDesign/Minimalist_Jumping_robot.pdf
+ER  - 
+
+TY  - JOUR
+TI  - Kinematics and Mechanics of Ground Take-Off in the Starling Sturnis Vulgaris and the Quail Coturnix Coturnix
+AU  - Earls, Kathleen D.
+PY  - 2000
+T2  - Journal of Experimental Biology
+J2  - J Exp Biol
+VL  - 203
+IS  - 4
+SP  - 725
+EP  - 739
+DO  - 10.1242/jeb.203.4.725
+UR  - https://doi.org/10.1242/jeb.203.4.725
+LA  - en
+KW  - 弹跳腿
+KW  - 03-拓展阅读
+KW  - J Exp Biol
+KW  - 鸟类起跳时序
+KW  - 起跳与测量
+KW  - 综述与生物原型
+N1  - 一作署名单位为布朗大学。比较两种鸟类在地面起跳时的蹬伸、反向预蹲与起扑顺序。可用于论证为何应记录起扑相对离地的时间差。
+ER  - 
+
+TY  - JOUR
+TI  - The energetics of the jump of the locust Schistocerca gregaria
+AU  - Bennet-Clark, H. C.
+PY  - 1975
+T2  - Journal of Experimental Biology
+J2  - J Exp Biol
+VL  - 63
+IS  - 1
+SP  - 53
+EP  - 83
+DO  - 10.1242/jeb.63.1.53
+UR  - https://doi.org/10.1242/jeb.63.1.53
+LA  - en
+KW  - 弹跳腿
+KW  - 03-拓展阅读
+KW  - J Exp Biol
+KW  - 蝗虫后腿能量分配
+KW  - 弹性储能
+KW  - 综述与生物原型
+N1  - 一作署名单位为爱丁堡大学。从蝗虫后腿不同弹性组织估算跳跃所需能量。若讨论分布式储能的生物依据，可比较各处能量贡献，避免把三根扭簧与组织逐一硬对应。
+ER  - 
+

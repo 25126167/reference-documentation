@@ -1,0 +1,22 @@
+TY  - CPAPER
+TI  - The EPFL jumpglider: A hybrid jumping and gliding robot with rigid or folding wings
+AU  - Kovač, Mirko
+AU  - Wassim-Hraiz
+AU  - Fauria, Oriol
+AU  - Zufferey, Jean-Christophe
+AU  - Floreano, Dario
+PY  - 2011
+T2  - 2011 IEEE International Conference on Robotics and Biomimetics
+SP  - 1503
+EP  - 1508
+DO  - 10.1109/robio.2011.6181502
+UR  - https://doi.org/10.1109/robio.2011.6181502
+LA  - en
+KW  - 弹跳腿
+KW  - 02-方法借鉴
+KW  - ROBIO
+KW  - 刚性翼与折叠翼
+KW  - 扑翼与跳飞
+N1  - 一作署名单位为哈佛大学。EPFL Jumpglider 比较刚性翼和折叠翼的跳滑方案。可用于讨论额外翼面质量与展开时机，不能据此推断扑翼持续飞行能力。 全文来源 https://infoscience.epfl.ch/server/api/core/bitstreams/b79f912a-c310-40f7-b9b8-cb876a101dff/content
+ER  - 
+
