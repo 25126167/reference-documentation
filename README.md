@@ -6,7 +6,7 @@
 
 [Zotero 全部题录](弹跳腿文献库/弹跳腿全部文献.ris) · [JMR](弹跳腿文献库/JMR.ris) · [JBE](弹跳腿文献库/JBE.ris) · [本轮新增](弹跳腿文献库/本轮新增.ris)
 
-按高度相关、方法借鉴和拓展阅读分为三级，共 141 条。下载后打开 [index.html](弹跳腿文献库/index.html) 可搜索、筛选并关联本地 PDF。仓库不存放论文 PDF。
+本库按高度相关、方法借鉴和拓展阅读分为三级，共 143 条文献，91 份 PDF。[指定三篇](https://jumping-leg-library-kw62.peppycurio64.chatgpt.site/#featured) · [三篇题录](弹跳腿文献库/指定三篇.ris) · [离线网页](弹跳腿文献库/index.html)
 
 ## 机器人专题
 

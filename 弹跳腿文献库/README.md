@@ -4,26 +4,35 @@
 
 ## 阅读与引用
 
-- 下载仓库并解压，打开本目录的 [index.html](index.html)。点题名或「在线 PDF」打开公开来源，点击刊名进入期刊网站。清单可离线检索，外部全文需要联网。GitHub 的文件预览只显示网页源代码。
-- 仓库只含网页、题录和阅读提示。若你已有本地 PDF，可在网页中点「关联本地 PDF」，选择保存文献的文件夹。文件只在当前页面中读取，刷新后需重新选择，不会上传。文件名与对应的单篇 RIS 相同，只把扩展名改为 .pdf。
-- 在 Zotero 桌面版选择「文件 → 导入 → 文件」，打开 [弹跳腿全部文献.ris](弹跳腿全部文献.ris)。仓库版 RIS 只包含元数据、标签、笔记和原始链接，没有本机附件路径。
-- 也可只导入 [JMR](JMR.ris)、[JBE](JBE.ris) 或三级目录中的「本级文献.ris」。每篇文献都有以「单位-一作 论文名-期刊简写」命名的单篇 RIS。整库、专题、分级和单篇不必重复导入。
-- 网页可将筛选结果导出成 RIS。另有 [BibTeX](references.bib) 和 [JSON 清单](文献清单.json)。题录保留原文作者拼写和单位中文短名。多个署名单位取其一。文件名中的特殊字符已替换。
+[在线检索](https://jumping-leg-library-kw62.peppycurio64.chatgpt.site/) · [指定三篇](https://jumping-leg-library-kw62.peppycurio64.chatgpt.site/#featured) · [新增全文](https://jumping-leg-library-kw62.peppycurio64.chatgpt.site/#new-pdf) · [全文索引](全文索引.md) · [待补全文](待补全文.md)
+
+- 双击 [index.html](index.html) 搜索本地文献，点击题名或「本地 PDF」打开附件。网页上的「在线 PDF」直达仓库文件，「预览」打开 GitHub 文件页。
+- 在 Zotero 选择「文件 → 导入 → 文件」，可选 [全部文献](弹跳腿全部文献.ris)、[JMR](JMR.ris)、[JBE](JBE.ris)、[指定三篇](指定三篇.ris)、[本轮新增](本轮新增.ris) 或 [尚缺全文](待补全文.ris)。附件采用相对路径，请保持目录结构。已导入的记录可直接添加附件，重复导入会造成重复条目。
+- [BibTeX](references.bib) · [JSON 清单](文献清单.json)。网页筛选结果可导出 RIS。已保存的全文可能是期刊版、作者稿、预印本或网页打印版，正式引用前请检查题录与页码。
+
+## 指定三篇
+
+### [A Bio-Inspired Synchronization Gear for Motion Uncertainty of Parallel-Spring Jumping Robots: Modeling, Design, and Verification](02-%E6%96%B9%E6%B3%95%E5%80%9F%E9%89%B4/%E5%AE%89%E5%BA%86%E5%B8%88%E8%8C%83%E5%A4%A7%E5%AD%A6-Yang%20Yang%20A%20Bio-Inspired%20Synchronization%20Gear%20for%20Motion%20Uncertainty%20of%20Parallel-Spring%20Jumping%20Robots%EF%BC%9A%20Modeling%2C%20Design%2C%20and%20Verification-RA-L.pdf)
+
+分析制造偏差怎样放大双支路变形差，并用同步齿轮约束并联弹簧。可对照有、无同步机构的试验，分别报告左右支路角差、姿态稳定率和落点偏差。2026 年 12 月在线发表，正式卷期为 2027 年 2 月。第一作者还署名中科院合肥物质科学研究院与中国科学技术大学。 [原文记录](https://doi.org/10.1109/lra.2026.3762832)
+
+### [Bio-Inspired Robotic Leg with Electrically Tunable Mechanical Impedance for Sub-Millisecond Perturbation Response](02-%E6%96%B9%E6%B3%95%E5%80%9F%E9%89%B4/%E9%A9%AC%E5%85%8B%E6%96%AF%C2%B7%E6%99%AE%E6%9C%97%E5%85%8B%E6%99%BA%E8%83%BD%E7%B3%BB%E7%BB%9F%E7%A0%94%E7%A9%B6%E6%89%80-Toshihiko%20Fukushima%20Bio-Inspired%20Robotic%20Leg%20with%20Electrically%20Tunable%20Mechanical%20Impedance%20for%20Sub-Millisecond%20Perturbation%20Response-Adv%20Sci.pdf)
+
+以电路调节软静电执行器的等效刚度和阻尼。薯片落地试验比较主动调节和恒定低电压、低电阻两种工况。可借鉴其冲击峰值、耗散能与破损数量三类指标。0.2 ms 指阻抗调节时间。 [原文记录](https://doi.org/10.1002/advs.79292)
+
+### [A Deployable, Bio-inspired Compliant Leg Design for Enhanced Leaping in Quadruped Robots](01-%E9%AB%98%E5%BA%A6%E7%9B%B8%E5%85%B3/%E8%A5%BF%E4%BA%A4%E5%88%A9%E7%89%A9%E6%B5%A6%E5%A4%A7%E5%AD%A6-Yiyang%20Chen%20A%20Deployable%2C%20Bio-inspired%20Compliant%20Leg%20Design%20for%20Enhanced%20Leaping%20in%20Quadruped%20Robots-arXiv.pdf)
+
+采用 3D 打印的 PEBA 晶格结构，在下蹲时储能并于蹬伸时释放。论文报告的竖直跳高相对基线提高 17.1%。可参考其将减去初始高度后的净跳高与绝对高度分列的做法。前三位作者为共同一作，附件为 arXiv v1。 [原文记录](https://arxiv.org/abs/2603.01128)
 
 ## 收录范围
 
-| 级别 | 选入依据 | 条目 | 可直达 PDF | JMR | JBE |
-| --- | --- | ---: | ---: | ---: | ---: |
-| [高度相关](01-高度相关/) | 可对照六杆机构、储能释放、样机或负载试验 | 49 | 24 | 7 | 7 |
-| [方法借鉴](02-方法借鉴/) | 可借鉴运动综合、动力学、测量或跨平台比较方法 | 62 | 36 | 10 | 10 |
-| [拓展阅读](03-拓展阅读/) | 用于引言、仿生依据、控制或后续应用 | 30 | 15 | 6 | 8 |
-| 合计 | 45 本期刊及其他研究来源 | 141 | 75 | 23 | 25 |
+共 143 条，覆盖 46 本期刊、7 篇会议论文、2 份独立预印本和 1 篇学位论文。已有 91 份 PDF，52 篇待补。JMR 共 23 条，7 份 PDF。JBE 共 25 条，10 份 PDF。本次补全 13 条既有记录并加入 2 条新记录。卷期日期与在线日期不一致时，优先列正式卷期。
 
-共 132 篇期刊论文、7 篇会议论文、1 份独立预印本和 1 篇博士学位论文。其中 18 篇为中文文献。公开来源包括作者、机构库、期刊和公开存档。访问可能因网络或出版方权限变化而受限。网页打印版在这里链接至原文。
-
-本次[新增 12 篇全文](本轮新增.ris)，另将 Divi 等的地面柔顺性研究从网页打印版换成 11 页期刊版。还有 [ 65 篇待补全文](待补全文.md)，其中 JMR 17 篇、JBE 22 篇。出版社入口可能需要机构订阅或验证，未计入可用 PDF。已导入 Zotero 的用户可直接向原记录添加附件，重复导入 RIS 会产生重复条目。
-
-[原文链接与 PDF 状态](全文索引.md)按三个等级列出每篇文献。作者稿和预印本请与正式版本对读，引用以出版记录为准。
+| 等级 | 用途 | 文献 | PDF | JMR | JBE |
+|---|---|---:|---:|---:|---:|
+| [01-高度相关](01-高度相关/) | 机构、储能和样机试验 | 50 | 28 | 7 | 7 |
+| [02-方法借鉴](02-方法借鉴/) | 运动综合、动力学和测量 | 63 | 44 | 10 | 10 |
+| [03-拓展阅读](03-拓展阅读/) | 仿生原型与后续应用 | 30 | 19 | 6 | 8 |
 
 ## 建议先读
 
@@ -48,5 +57,5 @@
 
 - 使用中英文网络检索、Crossref 和 OpenAlex 的期刊与题名数据，扩展至出版社网站、大学机构库、作者主页、arXiv 和 PubMed Central。重点检索 [JMR](https://asme.onlinelibrary.wiley.com/journal/19424310) 和 [JBE](https://link.springer.com/journal/42235)。JMR 采用期刊 ISSN 1942-4302 及题名、摘要扩检。JBE 按 ISSN 1672-6529 批量筛看 2,058 条去重题名。检索为主题筛选，不能保证覆盖全部已发表文献。
 - 主要词组包括 six-bar jumping leg、Stephenson、Watt、straight-line synthesis、pantograph leg、spring linkage、torsion spring、latch-mediated spring actuation、premature take-off、ground reaction force、payload、jump-assisted takeoff、flapping wing，以及六杆弹跳、扭簧、预储能、不完全齿轮、负载、起跳稳定性、仿蝗虫与扑翼等组合。
-- 按 DOI 去重，学位论文另计。已有期刊版本时，将相应公开稿与出版记录合并。期刊年份以卷期为主，在线记录与待刊卷期有差异时看条目笔记。少数早期中文 DOI 解析异常，保留期刊标注的 DOI，并提供期刊来源。JMR 中 10.1115/1.4052698 仅查到在线记录，正式引用前需核实最终出版状态。
+- 按 DOI 去重，学位论文另计。已有期刊版本时，将相应公开稿与出版记录合并。期刊年份以卷期为主，在线记录与待刊卷期有差异时看条目笔记。少数早期中文 DOI 解析异常，保留期刊标注的 DOI，并提供期刊来源。第 58 篇 JMR 的题名及卷期已按[南洋理工大学馆藏](https://hdl.handle.net/10356/225799)更新。第 60 篇使用[作者博士论文](https://vbn.aau.dk/ws/files/398407873/PHD_ZL_E_pdf.pdf#page=65)第 65–75 页重印的正式期刊全文。
 - 未取得 PDF 的原因可能是订阅限制、验证码、站点连接失败或未找到公开稿。阅读提示根据可核验的题录、摘要或正文撰写，提出的实验方案是针对本项目的建议。引用指标和结论前，请核对原文，还应查看条目笔记内提及的勘误。

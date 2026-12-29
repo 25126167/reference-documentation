@@ -14,7 +14,8 @@ KW  - 03-拓展阅读
 KW  - JBE
 KW  - 起跳机构与制动
 KW  - 机构综合
-N1  - 一作署名单位为首尔科学技术大学。探讨小型轮式机器人利用跳跃机构快速制动。可作为足地脉冲兼有水平效应的案例，讨论六杆腿足端横向偏移可能带来的运动偏差。 目前为在线发表记录，未填卷期。 出版社全文入口（可能需要机构权限或验证） https://link.springer.com/content/pdf/10.1007/s42235-026-01030-5.pdf
+N1  - 一作署名单位为首尔科学技术大学。探讨小型轮式机器人利用跳跃机构快速制动。可作为足地脉冲兼有水平效应的案例，讨论六杆腿足端横向偏移可能带来的运动偏差。 目前为在线发表记录，未填卷期。 PDF 链接 https://raw.githubusercontent.com/25126167/reference-documentation/main/%E5%BC%B9%E8%B7%B3%E8%85%BF%E6%96%87%E7%8C%AE%E5%BA%93/03-%E6%8B%93%E5%B1%95%E9%98%85%E8%AF%BB/%E9%A6%96%E5%B0%94%E7%A7%91%E5%AD%A6%E6%8A%80%E6%9C%AF%E5%A4%A7%E5%AD%A6-Yu-Bhin%20Cho%20Jump%20to%20Stop%EF%BC%9A%20A%20Small-Scale%20Wheeled%20Robot%20that%20Leverages%20Its%20Jumping%20Mechanism%20for%20Instant%20Braking-JBE.pdf
+L1  - 首尔科学技术大学-Yu-Bhin Cho Jump to Stop： A Small-Scale Wheeled Robot that Leverages Its Jumping Mechanism for Instant Braking-JBE.pdf
 ER  - 
 
 TY  - JOUR
@@ -60,7 +61,8 @@ KW  - 03-拓展阅读
 KW  - JBE
 KW  - 扑翼自主起飞
 KW  - 扑翼与跳飞
-N1  - 一作署名单位为韩国科学技术院。研究借助落差为扑翼平台获得起飞速度。可在引言中区分重力辅助与地面弹射各自所需的场地和初速度，引用时一并查看勘误 10.1007/s42235-024-00620-5。 出版社全文入口（可能需要机构权限或验证） https://link.springer.com/content/pdf/10.1007/s42235-024-00615-2.pdf
+N1  - 一作署名单位为韩国科学技术院。研究借助落差为扑翼平台获得起飞速度。可在引言中区分重力辅助与地面弹射各自所需的场地和初速度，引用时一并查看勘误 10.1007/s42235-024-00620-5。 PDF 链接 https://raw.githubusercontent.com/25126167/reference-documentation/main/%E5%BC%B9%E8%B7%B3%E8%85%BF%E6%96%87%E7%8C%AE%E5%BA%93/03-%E6%8B%93%E5%B1%95%E9%98%85%E8%AF%BB/%E9%9F%A9%E5%9B%BD%E7%A7%91%E5%AD%A6%E6%8A%80%E6%9C%AF%E9%99%A2-Sang-Gil%20Lee%20Gravity-assisted%20Takeoff%20of%20Bird-inspired%20Flapping-Wing%20Air%20Vehicle%20Using%20Cliff-drop-JBE.pdf
+L1  - 韩国科学技术院-Sang-Gil Lee Gravity-assisted Takeoff of Bird-inspired Flapping-Wing Air Vehicle Using Cliff-drop-JBE.pdf
 ER  - 
 
 TY  - JOUR
@@ -186,7 +188,8 @@ KW  - 扑翼整机自主起降
 KW  - 起跳与测量
 KW  - 带载性能
 KW  - 扑翼与跳飞
-N1  - 一作署名单位为西北工业大学。从整机层面考察仿鸟扑翼飞行器的自主起降。可用于界定试验目标，分别报告带载离地、姿态稳定和进入持续飞行三类证据。 出版社全文入口（可能需要机构权限或验证） https://link.springer.com/content/pdf/10.1007/s42235-021-00085-w.pdf
+N1  - 一作署名单位为西北工业大学。从整机层面考察仿鸟扑翼飞行器的自主起降。可用于界定试验目标，分别报告带载离地、姿态稳定和进入持续飞行三类证据。 PDF 链接 https://raw.githubusercontent.com/25126167/reference-documentation/main/%E5%BC%B9%E8%B7%B3%E8%85%BF%E6%96%87%E7%8C%AE%E5%BA%93/03-%E6%8B%93%E5%B1%95%E9%98%85%E8%AF%BB/%E8%A5%BF%E5%8C%97%E5%B7%A5%E4%B8%9A%E5%A4%A7%E5%AD%A6-Dongfu%20Ma%20Development%20of%20a%20Bird-like%20Flapping-wing%20Aerial%20Vehicle%20with%20Autonomous%20Take-off%20and%20Landing%20Capabilities-JBE.pdf
+L1  - 西北工业大学-Dongfu Ma Development of a Bird-like Flapping-wing Aerial Vehicle with Autonomous Take-off and Landing Capabilities-JBE.pdf
 ER  - 
 
 TY  - JOUR
@@ -211,7 +214,8 @@ KW  - 03-拓展阅读
 KW  - JMR
 KW  - 地面性质与轨迹记录
 KW  - 弹性储能
-N1  - 一作署名单位为罗切斯特大学。研究颗粒地面上的振动跳跃，并以 LED 记录运动轨迹。适用于讨论测试表面影响，因其利用振动反冲，性能数值不适合直接纳入弹簧腿排名。 可获取的版本为预印本，引用以出版记录为准。 全文来源 https://arxiv.org/pdf/1810.01496
+N1  - 一作署名单位为罗切斯特大学。研究颗粒地面上的振动跳跃，并以 LED 记录运动轨迹。适用于讨论测试表面影响，因其利用振动反冲，性能数值不适合直接纳入弹簧腿排名。 附件版本为预印本，引用以出版记录为准。 全文来源 https://arxiv.org/pdf/1810.01496 PDF 链接 https://raw.githubusercontent.com/25126167/reference-documentation/main/%E5%BC%B9%E8%B7%B3%E8%85%BF%E6%96%87%E7%8C%AE%E5%BA%93/03-%E6%8B%93%E5%B1%95%E9%98%85%E8%AF%BB/%E7%BD%97%E5%88%87%E6%96%AF%E7%89%B9%E5%A4%A7%E5%AD%A6-Alice%20C.%20Quillen%20A%20Light-Weight%20Vibrational%20Motor%20Powered%20Recoil%20Robot%20That%20Hops%20Rapidly%20Across%20Granular%20Media-JMR.pdf
+L1  - 罗切斯特大学-Alice C. Quillen A Light-Weight Vibrational Motor Powered Recoil Robot That Hops Rapidly Across Granular Media-JMR.pdf
 ER  - 
 
 TY  - JOUR
@@ -310,7 +314,8 @@ KW  - 无导向起飞与配平
 KW  - 起跳与测量
 KW  - 带载性能
 KW  - 扑翼与跳飞
-N1  - 一作署名单位为韩国建国大学。考虑重心与平均气动中心相对位置对无导向起飞俯仰稳定性的影响。若加装扑翼载荷，可固定质量、改变重心位置，单独考察自由起跳姿态。 出版社全文入口（可能需要机构权限或验证） https://link.springer.com/content/pdf/10.1016/S1672-6529(11)60134-0.pdf
+N1  - 一作署名单位为韩国建国大学。考虑重心与平均气动中心相对位置对无导向起飞俯仰稳定性的影响。若加装扑翼载荷，可固定质量、改变重心位置，单独考察自由起跳姿态。 PDF 链接 https://raw.githubusercontent.com/25126167/reference-documentation/main/%E5%BC%B9%E8%B7%B3%E8%85%BF%E6%96%87%E7%8C%AE%E5%BA%93/03-%E6%8B%93%E5%B1%95%E9%98%85%E8%AF%BB/%E9%9F%A9%E5%9B%BD%E5%BB%BA%E5%9B%BD%E5%A4%A7%E5%AD%A6-Hoang%20Vu%20Phan%20Stable%20vertical%20takeoff%20of%20an%20insect-mimicking%20flapping-wing%20system%20without%20guide%20implementing%20inherent%20pitching%20stability-JBE.pdf
+L1  - 韩国建国大学-Hoang Vu Phan Stable vertical takeoff of an insect-mimicking flapping-wing system without guide implementing inherent pitching stability-JBE.pdf
 ER  - 
 
 TY  - JOUR
@@ -360,7 +365,8 @@ KW  - Sci Adv
 KW  - 翼驱动起飞参照
 KW  - 弹性储能
 KW  - 扑翼与跳飞
-N1  - 一作署名单位为西北工业大学。RoboFalcon2.0 通过扑动、扫掠和折叠耦合完成自主起飞。可作为另一种起飞方案，比较翼运动控制与弹性腿助推的系统要求。 全文来源 https://pmc-oa-opendata.s3.amazonaws.com/PMC12407090.1/PMC12407090.1.pdf
+N1  - 一作署名单位为西北工业大学。RoboFalcon2.0 通过扑动、扫掠和折叠耦合完成自主起飞。可作为另一种起飞方案，比较翼运动控制与弹性腿助推的系统要求。 全文来源 https://pmc-oa-opendata.s3.amazonaws.com/PMC12407090.1/PMC12407090.1.pdf PDF 链接 https://raw.githubusercontent.com/25126167/reference-documentation/main/%E5%BC%B9%E8%B7%B3%E8%85%BF%E6%96%87%E7%8C%AE%E5%BA%93/03-%E6%8B%93%E5%B1%95%E9%98%85%E8%AF%BB/%E8%A5%BF%E5%8C%97%E5%B7%A5%E4%B8%9A%E5%A4%A7%E5%AD%A6-Ang%20Chen%20Flapping-wing%20robot%20achieves%20bird-style%20self-takeoff%20by%20adopting%20reconfigurable%20mechanisms-Sci%20Adv.pdf
+L1  - 西北工业大学-Ang Chen Flapping-wing robot achieves bird-style self-takeoff by adopting reconfigurable mechanisms-Sci Adv.pdf
 ER  - 
 
 TY  - JOUR
@@ -385,7 +391,8 @@ KW  - 扑翼平台综述
 KW  - 弹性储能
 KW  - 扑翼与跳飞
 KW  - 综述与生物原型
-N1  - 一作署名单位为西北工业大学。梳理自主起降、扑滑结合和飞爬一体等设计路线。若引言延伸到扑翼应用，可据此定位地面起跳模块与平台集成的研究空白。 全文来源 https://hkxb.buaa.edu.cn/CN/article/downloadArticleFile.do?attachType=PDF&id=19994
+N1  - 一作署名单位为西北工业大学。梳理自主起降、扑滑结合和飞爬一体等设计路线。若引言延伸到扑翼应用，可据此定位地面起跳模块与平台集成的研究空白。 全文来源 https://hkxb.buaa.edu.cn/CN/article/downloadArticleFile.do?attachType=PDF&id=19994 PDF 链接 https://raw.githubusercontent.com/25126167/reference-documentation/main/%E5%BC%B9%E8%B7%B3%E8%85%BF%E6%96%87%E7%8C%AE%E5%BA%93/03-%E6%8B%93%E5%B1%95%E9%98%85%E8%AF%BB/%E8%A5%BF%E5%8C%97%E5%B7%A5%E4%B8%9A%E5%A4%A7%E5%AD%A6-%E7%8E%8B%E5%98%89%E9%91%AB%20%E5%85%B7%E5%A4%87%E5%A4%9A%E6%A8%A1%E6%80%81%E8%BF%90%E5%8A%A8%E8%83%BD%E5%8A%9B%E7%9A%84%E6%89%91%E7%BF%BC%E9%A3%9E%E8%A1%8C%E5%99%A8%E7%A0%94%E7%A9%B6%E8%BF%9B%E5%B1%95-AAAS.pdf
+L1  - 西北工业大学-王嘉鑫 具备多模态运动能力的扑翼飞行器研究进展-AAAS.pdf
 ER  - 
 
 TY  - JOUR
@@ -410,7 +417,8 @@ KW  - 03-拓展阅读
 KW  - Biomimetics
 KW  - 起跳姿态主动控制
 KW  - 起跳与测量
-N1  - 一作署名单位为北京理工大学。结合仿真与强化学习控制仿蝗虫样机的跳跃姿态。适合讨论主动补偿的后续方向，并与当前纯机械稳定性试验分开比较。 全文来源 https://www.mdpi.com/2313-7673/9/9/548/pdf
+N1  - 一作署名单位为北京理工大学。结合仿真与强化学习控制仿蝗虫样机的跳跃姿态。适合讨论主动补偿的后续方向，并与当前纯机械稳定性试验分开比较。 全文来源 https://www.mdpi.com/2313-7673/9/9/548/pdf PDF 链接 https://raw.githubusercontent.com/25126167/reference-documentation/main/%E5%BC%B9%E8%B7%B3%E8%85%BF%E6%96%87%E7%8C%AE%E5%BA%93/03-%E6%8B%93%E5%B1%95%E9%98%85%E8%AF%BB/%E5%8C%97%E4%BA%AC%E7%90%86%E5%B7%A5%E5%A4%A7%E5%AD%A6-Qijie%20Zhou%20Stable%20Jumping%20Control%20Based%20on%20Deep%20Reinforcement%20Learning%20for%20a%20Locust-Inspired%20Robot-Biomimetics.pdf
+L1  - 北京理工大学-Qijie Zhou Stable Jumping Control Based on Deep Reinforcement Learning for a Locust-Inspired Robot-Biomimetics.pdf
 ER  - 
 
 TY  - JOUR
@@ -435,7 +443,8 @@ KW  - JME
 KW  - 复合运动综述
 KW  - 机构综合
 KW  - 综述与生物原型
-N1  - 一作署名单位为北京邮电大学。涵盖轮式、轮腿式及球形平台的跳跃机构与控制。可用于解释独立起跳模块与整机越障之间的系统边界。 全文来源 http://www.cjmenet.com.cn/CN/article/downloadArticleFile.do?attachType=PDF&id=27488
+N1  - 一作署名单位为北京邮电大学。涵盖轮式、轮腿式及球形平台的跳跃机构与控制。可用于解释独立起跳模块与整机越障之间的系统边界。 全文来源 http://www.cjmenet.com.cn/CN/article/downloadArticleFile.do?attachType=PDF&id=27488 PDF 链接 https://raw.githubusercontent.com/25126167/reference-documentation/main/%E5%BC%B9%E8%B7%B3%E8%85%BF%E6%96%87%E7%8C%AE%E5%BA%93/03-%E6%8B%93%E5%B1%95%E9%98%85%E8%AF%BB/%E5%8C%97%E4%BA%AC%E9%82%AE%E7%94%B5%E5%A4%A7%E5%AD%A6-%E5%AE%8B%E8%8D%86%E6%B4%B2%20%E5%8F%AF%E8%B7%B3%E8%B7%83%E7%A7%BB%E5%8A%A8%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%9C%BA%E6%9E%84%E8%AE%BE%E8%AE%A1%E4%B8%8E%E8%B7%B3%E8%B7%83%E8%BF%87%E7%A8%8B%E6%8E%A7%E5%88%B6%E7%A0%94%E7%A9%B6%E7%BB%BC%E8%BF%B0-JME.pdf
+L1  - 北京邮电大学-宋荆洲 可跳跃移动机器人机构设计与跳跃过程控制研究综述-JME.pdf
 ER  - 
 
 TY  - JOUR
@@ -463,7 +472,8 @@ KW  - 生物原型与工程映射
 KW  - 弹性储能
 KW  - 锁止与传动
 KW  - 综述与生物原型
-N1  - 一作署名单位为西北工业大学。按生物原型梳理跳跃策略。可从中选择与项目接近的储能和触发模式，再回查对应动物研究，避免无依据的仿生类比。 全文来源 https://www.mdpi.com/2076-3417/10/23/8607/pdf?version=1606898232
+N1  - 一作署名单位为西北工业大学。按生物原型梳理跳跃策略。可从中选择与项目接近的储能和触发模式，再回查对应动物研究，避免无依据的仿生类比。 全文来源 https://www.mdpi.com/2076-3417/10/23/8607/pdf?version=1606898232 PDF 链接 https://raw.githubusercontent.com/25126167/reference-documentation/main/%E5%BC%B9%E8%B7%B3%E8%85%BF%E6%96%87%E7%8C%AE%E5%BA%93/03-%E6%8B%93%E5%B1%95%E9%98%85%E8%AF%BB/%E8%A5%BF%E5%8C%97%E5%B7%A5%E4%B8%9A%E5%A4%A7%E5%AD%A6-Xiaojuan%20Mo%20Jumping%20Locomotion%20Strategies%EF%BC%9A%20From%20Animals%20to%20Bioinspired%20Robots-Appl%20Sci.pdf
+L1  - 西北工业大学-Xiaojuan Mo Jumping Locomotion Strategies： From Animals to Bioinspired Robots-Appl Sci.pdf
 ER  - 
 
 TY  - JOUR
@@ -487,7 +497,8 @@ KW  - 翼腿冲量核算
 KW  - 弹性储能
 KW  - 起跳与测量
 KW  - 扑翼与跳飞
-N1  - 一作署名单位为斯坦福大学。以气动力平台结合运动学估计扑翼功率。可参照其冲量平衡检查带翼测试，单独的地面力台不能直接给出空中气动功。 全文来源 https://pure.rug.nl/ws/portalfiles/portal/172158970/jeb220475.pdf
+N1  - 一作署名单位为斯坦福大学。以气动力平台结合运动学估计扑翼功率。可参照其冲量平衡检查带翼测试，单独的地面力台不能直接给出空中气动功。 全文来源 https://pure.rug.nl/ws/portalfiles/portal/172158970/jeb220475.pdf PDF 链接 https://raw.githubusercontent.com/25126167/reference-documentation/main/%E5%BC%B9%E8%B7%B3%E8%85%BF%E6%96%87%E7%8C%AE%E5%BA%93/03-%E6%8B%93%E5%B1%95%E9%98%85%E8%AF%BB/%E6%96%AF%E5%9D%A6%E7%A6%8F%E5%A4%A7%E5%AD%A6-Marc%20E.%20Deetjen%20The%20aerodynamic%20force%20platform%20as%20an%20ergometer-J%20Exp%20Biol.pdf
+L1  - 斯坦福大学-Marc E. Deetjen The aerodynamic force platform as an ergometer-J Exp Biol.pdf
 ER  - 
 
 TY  - JOUR
@@ -512,7 +523,8 @@ KW  - 03-拓展阅读
 KW  - RA-L
 KW  - 支撑相平衡
 KW  - 起跳与测量
-N1  - 一作署名单位为加州大学伯克利分校。用支撑期平衡控制实现精确跳跃和落地。可借鉴离地速度、姿态和角速度的联合记录方法，限定单次发射的可预测性。 可获取的版本为作者稿，引用以出版记录为准。 全文来源 https://people.eecs.berkeley.edu/~ronf/PAPERS/JYim-RAL20.pdf
+N1  - 一作署名单位为加州大学伯克利分校。用支撑期平衡控制实现精确跳跃和落地。可借鉴离地速度、姿态和角速度的联合记录方法，限定单次发射的可预测性。 附件版本为作者稿，引用以出版记录为准。 全文来源 https://people.eecs.berkeley.edu/~ronf/PAPERS/JYim-RAL20.pdf PDF 链接 https://raw.githubusercontent.com/25126167/reference-documentation/main/%E5%BC%B9%E8%B7%B3%E8%85%BF%E6%96%87%E7%8C%AE%E5%BA%93/03-%E6%8B%93%E5%B1%95%E9%98%85%E8%AF%BB/%E5%8A%A0%E5%B7%9E%E5%A4%A7%E5%AD%A6%E4%BC%AF%E5%85%8B%E5%88%A9%E5%88%86%E6%A0%A1-Justin%20K.%20Yim%20Precision%20Robotic%20Leaping%20and%20Landing%20Using%20Stance-Phase%20Balance-RA-L.pdf
+L1  - 加州大学伯克利分校-Justin K. Yim Precision Robotic Leaping and Landing Using Stance-Phase Balance-RA-L.pdf
 ER  - 
 
 TY  - JOUR
@@ -556,7 +568,8 @@ KW  - 03-拓展阅读
 KW  - IROS
 KW  - 腾空控制与误差传播
 KW  - 起跳与测量
-N1  - 一作署名单位为加州大学伯克利分校。从腾空控制分析 Salto-1P 精确跳跃的极限。可将起跳状态误差与落点离散性联系起来，作为后续研究方向。 全文来源 https://people.eecs.berkeley.edu/~ronf/PAPERS/jyim-iros18.pdf
+N1  - 一作署名单位为加州大学伯克利分校。从腾空控制分析 Salto-1P 精确跳跃的极限。可将起跳状态误差与落点离散性联系起来，作为后续研究方向。 全文来源 https://people.eecs.berkeley.edu/~ronf/PAPERS/jyim-iros18.pdf PDF 链接 https://raw.githubusercontent.com/25126167/reference-documentation/main/%E5%BC%B9%E8%B7%B3%E8%85%BF%E6%96%87%E7%8C%AE%E5%BA%93/03-%E6%8B%93%E5%B1%95%E9%98%85%E8%AF%BB/%E5%8A%A0%E5%B7%9E%E5%A4%A7%E5%AD%A6%E4%BC%AF%E5%85%8B%E5%88%A9%E5%88%86%E6%A0%A1-Justin%20K.%20Yim%20Precision%20Jumping%20Limits%20from%20Flight-phase%20Control%20in%20Salto-1P-IROS.pdf
+L1  - 加州大学伯克利分校-Justin K. Yim Precision Jumping Limits from Flight-phase Control in Salto-1P-IROS.pdf
 ER  - 
 
 TY  - JOUR
@@ -580,7 +593,8 @@ KW  - ABB
 KW  - 跳跃分阶段综述
 KW  - 起跳与测量
 KW  - 综述与生物原型
-N1  - 一作署名单位为北京工业大学。按起跳、空中姿态调整、着陆缓冲梳理研究。适合限定论文实验边界，把起跳段的可控量与落地后的复位问题分清。 全文来源 https://pmc-oa-opendata.s3.amazonaws.com/PMC5618752.1/PMC5618752.1.pdf
+N1  - 一作署名单位为北京工业大学。按起跳、空中姿态调整、着陆缓冲梳理研究。适合限定论文实验边界，把起跳段的可控量与落地后的复位问题分清。 全文来源 https://pmc-oa-opendata.s3.amazonaws.com/PMC5618752.1/PMC5618752.1.pdf PDF 链接 https://raw.githubusercontent.com/25126167/reference-documentation/main/%E5%BC%B9%E8%B7%B3%E8%85%BF%E6%96%87%E7%8C%AE%E5%BA%93/03-%E6%8B%93%E5%B1%95%E9%98%85%E8%AF%BB/%E5%8C%97%E4%BA%AC%E5%B7%A5%E4%B8%9A%E5%A4%A7%E5%AD%A6-ZiQiang%20Zhang%20A%20Survey%20of%20Bioinspired%20Jumping%20Robot%EF%BC%9A%20Takeoff%2C%20Air%20Posture%20Adjustment%2C%20and%20Landing%20Buffer-ABB.pdf
+L1  - 北京工业大学-ZiQiang Zhang A Survey of Bioinspired Jumping Robot： Takeoff, Air Posture Adjustment, and Landing Buffer-ABB.pdf
 ER  - 
 
 TY  - JOUR
@@ -630,7 +644,8 @@ KW  - 松软地面与起跳动力学
 KW  - 弹性储能
 KW  - 起跳与测量
 KW  - 带载性能
-N1  - 一作署名单位为佐治亚理工学院。颗粒地面上的弹簧质量系统用于研究地面阻力和附加质量。可在讨论中说明刚性力台结果向松软地面推广的限制。 可获取的版本为预印本，引用以出版记录为准。 全文来源 https://arxiv.org/pdf/1512.05762
+N1  - 一作署名单位为佐治亚理工学院。颗粒地面上的弹簧质量系统用于研究地面阻力和附加质量。可在讨论中说明刚性力台结果向松软地面推广的限制。 附件版本为预印本，引用以出版记录为准。 全文来源 https://arxiv.org/pdf/1512.05762 PDF 链接 https://raw.githubusercontent.com/25126167/reference-documentation/main/%E5%BC%B9%E8%B7%B3%E8%85%BF%E6%96%87%E7%8C%AE%E5%BA%93/03-%E6%8B%93%E5%B1%95%E9%98%85%E8%AF%BB/%E4%BD%90%E6%B2%BB%E4%BA%9A%E7%90%86%E5%B7%A5%E5%AD%A6%E9%99%A2-Jeffrey%20Aguilar%20Robophysical%20study%20of%20jumping%20dynamics%20on%20granular%20media-Nat%20Phys.pdf
+L1  - 佐治亚理工学院-Jeffrey Aguilar Robophysical study of jumping dynamics on granular media-Nat Phys.pdf
 ER  - 
 
 TY  - JOUR
@@ -654,7 +669,8 @@ KW  - JME
 KW  - 着陆缓冲与刚度
 KW  - 弹性储能
 KW  - 起跳与测量
-N1  - 一作署名单位为北京航空航天大学。建立缓冲时支撑力与弹簧刚度间的关系，可用于讨论循环试验中的着陆冲击。该模型处理着陆吸能，不能代替起跳效率模型。  全文来源 https://web.archive.org/web/20240420154139/https://qikan.cmes.org/jxgcxb/EN/PDF/10.3901/JME.2015.13.196
+N1  - 一作署名单位为北京航空航天大学。建立缓冲时支撑力与弹簧刚度间的关系，可用于讨论循环试验中的着陆冲击。该模型处理着陆吸能，不能代替起跳效率模型。  全文来源 https://web.archive.org/web/20240420154139/https://qikan.cmes.org/jxgcxb/EN/PDF/10.3901/JME.2015.13.196 PDF 链接 https://raw.githubusercontent.com/25126167/reference-documentation/main/%E5%BC%B9%E8%B7%B3%E8%85%BF%E6%96%87%E7%8C%AE%E5%BA%93/03-%E6%8B%93%E5%B1%95%E9%98%85%E8%AF%BB/%E5%8C%97%E4%BA%AC%E8%88%AA%E7%A9%BA%E8%88%AA%E5%A4%A9%E5%A4%A7%E5%AD%A6-%E9%99%88%E6%AE%BF%E7%94%9F%20%E4%BB%BF%E7%94%9F%E8%9D%97%E8%99%AB%E6%9C%BA%E6%9E%84%E7%9D%80%E9%99%86%E7%BC%93%E5%86%B2%E8%BF%87%E7%A8%8B%E4%B8%AD%E7%9A%84%E8%83%BD%E9%87%8F%E5%88%86%E9%85%8D-JME.pdf
+L1  - 北京航空航天大学-陈殿生 仿生蝗虫机构着陆缓冲过程中的能量分配-JME.pdf
 ER  - 
 
 TY  - JOUR
@@ -676,7 +692,8 @@ KW  - 03-拓展阅读
 KW  - IJRR
 KW  - 少驱动跳跃平台
 KW  - 起跳与测量
-N1  - 一作署名单位为加州理工学院。通过多代样机讨论如何以少量驱动器完成跳跃和方向调整。可借鉴其整理设计迭代和功能取舍的方式。 全文来源 https://bdml.stanford.edu/twiki/pub/Main/JumpingDesign/Minimalist_Jumping_robot.pdf
+N1  - 一作署名单位为加州理工学院。通过多代样机讨论如何以少量驱动器完成跳跃和方向调整。可借鉴其整理设计迭代和功能取舍的方式。 全文来源 https://bdml.stanford.edu/twiki/pub/Main/JumpingDesign/Minimalist_Jumping_robot.pdf PDF 链接 https://raw.githubusercontent.com/25126167/reference-documentation/main/%E5%BC%B9%E8%B7%B3%E8%85%BF%E6%96%87%E7%8C%AE%E5%BA%93/03-%E6%8B%93%E5%B1%95%E9%98%85%E8%AF%BB/%E5%8A%A0%E5%B7%9E%E7%90%86%E5%B7%A5%E5%AD%A6%E9%99%A2-Joel%20Burdick%20Minimalist%20Jumping%20Robots%20for%20Celestial%20Exploration-IJRR.pdf
+L1  - 加州理工学院-Joel Burdick Minimalist Jumping Robots for Celestial Exploration-IJRR.pdf
 ER  - 
 
 TY  - JOUR
@@ -698,7 +715,8 @@ KW  - J Exp Biol
 KW  - 鸟类起跳时序
 KW  - 起跳与测量
 KW  - 综述与生物原型
-N1  - 一作署名单位为布朗大学。比较两种鸟类在地面起跳时的蹬伸、反向预蹲与起扑顺序。可用于论证为何应记录起扑相对离地的时间差。  全文来源 https://web.archive.org/web/20160805014539id_/http://jeb.biologists.org/content/jexbio/203/4/725.full.pdf
+N1  - 一作署名单位为布朗大学。比较两种鸟类在地面起跳时的蹬伸、反向预蹲与起扑顺序。可用于论证为何应记录起扑相对离地的时间差。  全文来源 https://web.archive.org/web/20160805014539id_/http://jeb.biologists.org/content/jexbio/203/4/725.full.pdf PDF 链接 https://raw.githubusercontent.com/25126167/reference-documentation/main/%E5%BC%B9%E8%B7%B3%E8%85%BF%E6%96%87%E7%8C%AE%E5%BA%93/03-%E6%8B%93%E5%B1%95%E9%98%85%E8%AF%BB/%E5%B8%83%E6%9C%97%E5%A4%A7%E5%AD%A6-Kathleen%20D.%20Earls%20Kinematics%20and%20Mechanics%20of%20Ground%20Take-Off%20in%20the%20Starling%20Sturnis%20Vulgaris%20and%20the%20Quail%20Coturnix%20Coturnix-J%20Exp%20Biol.pdf
+L1  - 布朗大学-Kathleen D. Earls Kinematics and Mechanics of Ground Take-Off in the Starling Sturnis Vulgaris and the Quail Coturnix Coturnix-J Exp Biol.pdf
 ER  - 
 
 TY  - JOUR
@@ -720,6 +738,7 @@ KW  - J Exp Biol
 KW  - 蝗虫后腿能量分配
 KW  - 弹性储能
 KW  - 综述与生物原型
-N1  - 一作署名单位为爱丁堡大学。从蝗虫后腿不同弹性组织估算跳跃所需能量。若讨论分布式储能的生物依据，可比较各处能量贡献，避免把三根扭簧与组织逐一硬对应。  全文来源 https://web.archive.org/web/20200318105648id_/https://jeb.biologists.org/content/jexbio/63/1/53.full.pdf
+N1  - 一作署名单位为爱丁堡大学。从蝗虫后腿不同弹性组织估算跳跃所需能量。若讨论分布式储能的生物依据，可比较各处能量贡献，避免把三根扭簧与组织逐一硬对应。  全文来源 https://web.archive.org/web/20200318105648id_/https://jeb.biologists.org/content/jexbio/63/1/53.full.pdf PDF 链接 https://raw.githubusercontent.com/25126167/reference-documentation/main/%E5%BC%B9%E8%B7%B3%E8%85%BF%E6%96%87%E7%8C%AE%E5%BA%93/03-%E6%8B%93%E5%B1%95%E9%98%85%E8%AF%BB/%E7%88%B1%E4%B8%81%E5%A0%A1%E5%A4%A7%E5%AD%A6-H.%20C.%20Bennet-Clark%20The%20energetics%20of%20the%20jump%20of%20the%20locust%20Schistocerca%20gregaria-J%20Exp%20Biol.pdf
+L1  - 爱丁堡大学-H. C. Bennet-Clark The energetics of the jump of the locust Schistocerca gregaria-J Exp Biol.pdf
 ER  - 
 

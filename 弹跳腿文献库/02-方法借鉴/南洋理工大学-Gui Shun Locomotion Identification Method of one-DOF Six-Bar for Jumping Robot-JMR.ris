@@ -1,11 +1,12 @@
 TY  - JOUR
-TI  - Locomotion Identification Method of one-DOF Six-Bar for Jumping Robot
+TI  - Locomotion Identification Method of One-Degree-of-Freedom Six-Bar for Jumping Robot
 AU  - Shun, Gui
-PY  - 2021
+PY  - 2022
 T2  - Journal of Mechanisms and Robotics
 J2  - JMR
-SP  - 1
-EP  - 20
+VL  - 14
+IS  - 3
+SP  - 031008
 DO  - 10.1115/1.4052698
 UR  - https://doi.org/10.1115/1.4052698
 LA  - en
@@ -14,6 +15,6 @@ KW  - 02-方法借鉴
 KW  - JMR
 KW  - 单自由度六杆辨识
 KW  - 机构综合
-N1  - 一作署名单位为南洋理工大学。用狨猴跳跃数据辨识 Watt I 六杆参数并制作样机。可借鉴目标轨迹、约束与损失函数的定义。Crossref 仅有在线稿记录，正式引用前应核对出版状态。 出版社全文入口（可能需要机构权限或验证） https://asmedigitalcollection.asme.org/mechanismsrobotics/article-pdf/doi/10.1115/1.4052698/6768205/jmr-21-1006.pdf
+N1  - 一作署名单位为南洋理工大学。用狨猴跳跃数据辨识 Watt I 六杆参数并制作样机。可借鉴目标轨迹、约束与损失函数的定义。卷期与题名按南洋理工大学馆藏核对。 出版社全文入口（可能需要机构权限或验证） https://asmedigitalcollection.asme.org/mechanismsrobotics/article-pdf/doi/10.1115/1.4052698/6768205/jmr-21-1006.pdf
 ER  - 
 

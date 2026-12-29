@@ -1,0 +1,81 @@
+TY  - JOUR
+TI  - A Bio-Inspired Synchronization Gear for Motion Uncertainty of Parallel-Spring Jumping Robots: Modeling, Design, and Verification
+AU  - Yang, Yang
+AU  - Kong, Deyi
+AU  - Wei, Yuliang
+AU  - Bian, Shiyuan
+AU  - Su, Zhengguo
+PY  - 2027
+T2  - IEEE Robotics and Automation Letters
+J2  - RA-L
+VL  - 12
+IS  - 2
+SP  - 1953
+EP  - 1960
+DO  - 10.1109/lra.2026.3762832
+UR  - https://doi.org/10.1109/lra.2026.3762832
+LA  - en
+KW  - 弹跳腿
+KW  - 02-方法借鉴
+KW  - RA-L
+KW  - 并联弹簧支路同步
+KW  - 弹性储能
+KW  - 锁止与传动
+KW  - 起跳与测量
+N1  - 一作署名单位为安庆师范大学。分析制造偏差怎样放大双支路变形差，并用同步齿轮约束并联弹簧。可对照有、无同步机构的试验，分别报告左右支路角差、姿态稳定率和落点偏差。2026 年 12 月在线发表，正式卷期为 2027 年 2 月。第一作者还署名中科院合肥物质科学研究院与中国科学技术大学。 PDF 链接 https://raw.githubusercontent.com/25126167/reference-documentation/main/%E5%BC%B9%E8%B7%B3%E8%85%BF%E6%96%87%E7%8C%AE%E5%BA%93/02-%E6%96%B9%E6%B3%95%E5%80%9F%E9%89%B4/%E5%AE%89%E5%BA%86%E5%B8%88%E8%8C%83%E5%A4%A7%E5%AD%A6-Yang%20Yang%20A%20Bio-Inspired%20Synchronization%20Gear%20for%20Motion%20Uncertainty%20of%20Parallel-Spring%20Jumping%20Robots%EF%BC%9A%20Modeling%2C%20Design%2C%20and%20Verification-RA-L.pdf
+L1  - 02-方法借鉴/安庆师范大学-Yang Yang A Bio-Inspired Synchronization Gear for Motion Uncertainty of Parallel-Spring Jumping Robots： Modeling, Design, and Verification-RA-L.pdf
+ER  - 
+
+TY  - JOUR
+TI  - Bio-Inspired Robotic Leg with Electrically Tunable Mechanical Impedance for Sub-Millisecond Perturbation Response
+AU  - Fukushima, Toshihiko
+AU  - Zhang, Steven L.
+AU  - Orhon, Mustafa
+AU  - Walter, Johannes R.
+AU  - Toshimitsu, Yasunori
+AU  - Schulz, Andrew K.
+AU  - Keplinger, Christoph
+PY  - 2026
+T2  - Advanced Science
+J2  - Adv Sci
+SP  - e79292
+DO  - 10.1002/advs.79292
+UR  - https://doi.org/10.1002/advs.79292
+LA  - en
+KW  - 弹跳腿
+KW  - 02-方法借鉴
+KW  - Adv Sci
+KW  - 落地阻抗调节与脆弱表面试验
+KW  - 弹性储能
+KW  - 起跳与测量
+N1  - 一作署名单位为马克斯·普朗克智能系统研究所。以电路调节软静电执行器的等效刚度和阻尼。薯片落地试验比较主动调节和恒定低电压、低电阻两种工况。可借鉴其冲击峰值、耗散能与破损数量三类指标。0.2 ms 指阻抗调节时间。 PDF 链接 https://raw.githubusercontent.com/25126167/reference-documentation/main/%E5%BC%B9%E8%B7%B3%E8%85%BF%E6%96%87%E7%8C%AE%E5%BA%93/02-%E6%96%B9%E6%B3%95%E5%80%9F%E9%89%B4/%E9%A9%AC%E5%85%8B%E6%96%AF%C2%B7%E6%99%AE%E6%9C%97%E5%85%8B%E6%99%BA%E8%83%BD%E7%B3%BB%E7%BB%9F%E7%A0%94%E7%A9%B6%E6%89%80-Toshihiko%20Fukushima%20Bio-Inspired%20Robotic%20Leg%20with%20Electrically%20Tunable%20Mechanical%20Impedance%20for%20Sub-Millisecond%20Perturbation%20Response-Adv%20Sci.pdf
+L1  - 02-方法借鉴/马克斯·普朗克智能系统研究所-Toshihiko Fukushima Bio-Inspired Robotic Leg with Electrically Tunable Mechanical Impedance for Sub-Millisecond Perturbation Response-Adv Sci.pdf
+ER  - 
+
+TY  - UNPB
+TI  - A Deployable, Bio-inspired Compliant Leg Design for Enhanced Leaping in Quadruped Robots
+AU  - Chen, Yiyang
+AU  - Liu, Yuxin
+AU  - Zhou, Jinzheng
+AU  - Wang, Fanxin
+AU  - Bu, Qinglei
+AU  - Sun, Jie
+AU  - Cheng, Yikun
+PY  - 2026
+M3  - Preprint
+DB  - arXiv
+AN  - 2603.01128
+DO  - 10.48550/arXiv.2603.01128
+UR  - https://arxiv.org/abs/2603.01128
+LA  - en
+KW  - 弹跳腿
+KW  - 01-高度相关
+KW  - arXiv
+KW  - PEBA 晶格储能与跳高对照
+KW  - 机构综合
+KW  - 弹性储能
+KW  - 起跳与测量
+N1  - 一作署名单位为西交利物浦大学。采用 3D 打印的 PEBA 晶格结构，在下蹲时储能并于蹬伸时释放。论文报告的竖直跳高相对基线提高 17.1%。可参考其将减去初始高度后的净跳高与绝对高度分列的做法。前三位作者为共同一作，附件为 arXiv v1。 附件为预印本 v1。 PDF 链接 https://raw.githubusercontent.com/25126167/reference-documentation/main/%E5%BC%B9%E8%B7%B3%E8%85%BF%E6%96%87%E7%8C%AE%E5%BA%93/01-%E9%AB%98%E5%BA%A6%E7%9B%B8%E5%85%B3/%E8%A5%BF%E4%BA%A4%E5%88%A9%E7%89%A9%E6%B5%A6%E5%A4%A7%E5%AD%A6-Yiyang%20Chen%20A%20Deployable%2C%20Bio-inspired%20Compliant%20Leg%20Design%20for%20Enhanced%20Leaping%20in%20Quadruped%20Robots-arXiv.pdf
+L1  - 01-高度相关/西交利物浦大学-Yiyang Chen A Deployable, Bio-inspired Compliant Leg Design for Enhanced Leaping in Quadruped Robots-arXiv.pdf
+ER  - 
+

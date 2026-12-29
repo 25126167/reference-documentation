@@ -48,7 +48,8 @@ KW  - 机构综合
 KW  - 弹性储能
 KW  - 锁止与传动
 KW  - 起跳与测量
-N1  - 一作署名单位为加州大学伯克利分校。Salto 从近直线六杆候选出发，通过机械增益调节储释能，最终采用八杆平衡角动量。可借鉴其轨迹、传动比和地面反力的联合论证，文中峰值功率倍数来自仿真。 全文来源 https://par.nsf.gov/servlets/purl/10025795
+N1  - 一作署名单位为加州大学伯克利分校。Salto 从近直线六杆候选出发，通过机械增益调节储释能，最终采用八杆平衡角动量。可借鉴其轨迹、传动比和地面反力的联合论证，文中峰值功率倍数来自仿真。 全文来源 https://par.nsf.gov/servlets/purl/10025795 PDF 链接 https://raw.githubusercontent.com/25126167/reference-documentation/main/%E5%BC%B9%E8%B7%B3%E8%85%BF%E6%96%87%E7%8C%AE%E5%BA%93/01-%E9%AB%98%E5%BA%A6%E7%9B%B8%E5%85%B3/%E5%8A%A0%E5%B7%9E%E5%A4%A7%E5%AD%A6%E4%BC%AF%E5%85%8B%E5%88%A9%E5%88%86%E6%A0%A1-Mark%20M.%20Plecnik%20Design%20Exploration%20and%20Kinematic%20Tuning%20of%20a%20Power%20Modulating%20Jumping%20Monopod-JMR.pdf
+L1  - 01-高度相关/加州大学伯克利分校-Mark M. Plecnik Design Exploration and Kinematic Tuning of a Power Modulating Jumping Monopod-JMR.pdf
 ER  - 
 
 TY  - JOUR
@@ -118,7 +119,8 @@ KW  - JMR
 KW  - 等效刚度与离地速度
 KW  - 弹性储能
 KW  - 起跳与测量
-N1  - 一作署名单位为亚利桑那州立大学。制作并测试六组不同的力–位移特性，比较垂直起跳时的离地速度和峰值功率。可借鉴其表达方式，把三簧组合映射为足端曲线，再与实测速度对应。  全文来源 https://par.nsf.gov/servlets/purl/10423871
+N1  - 一作署名单位为亚利桑那州立大学。制作并测试六组不同的力–位移特性，比较垂直起跳时的离地速度和峰值功率。可借鉴其表达方式，把三簧组合映射为足端曲线，再与实测速度对应。  全文来源 https://par.nsf.gov/servlets/purl/10423871 PDF 链接 https://raw.githubusercontent.com/25126167/reference-documentation/main/%E5%BC%B9%E8%B7%B3%E8%85%BF%E6%96%87%E7%8C%AE%E5%BA%93/01-%E9%AB%98%E5%BA%A6%E7%9B%B8%E5%85%B3/%E4%BA%9A%E5%88%A9%E6%A1%91%E9%82%A3%E5%B7%9E%E7%AB%8B%E5%A4%A7%E5%AD%A6-Fuchen%20Chen%20Direct%20Encoding%20of%20Tunable%20Stiffness%20Into%20an%20Origami-Inspired%20Jumping%20Robot%20Leg-JMR.pdf
+L1  - 01-高度相关/亚利桑那州立大学-Fuchen Chen Direct Encoding of Tunable Stiffness Into an Origami-Inspired Jumping Robot Leg-JMR.pdf
 ER  - 
 
 TY  - JOUR
@@ -217,13 +219,14 @@ N1  - 一作署名单位为拉姆德奥巴巴工程与管理学院。用拐点�
 ER  - 
 
 TY  - JOUR
-TI  - Locomotion Identification Method of one-DOF Six-Bar for Jumping Robot
+TI  - Locomotion Identification Method of One-Degree-of-Freedom Six-Bar for Jumping Robot
 AU  - Shun, Gui
-PY  - 2021
+PY  - 2022
 T2  - Journal of Mechanisms and Robotics
 J2  - JMR
-SP  - 1
-EP  - 20
+VL  - 14
+IS  - 3
+SP  - 031008
 DO  - 10.1115/1.4052698
 UR  - https://doi.org/10.1115/1.4052698
 LA  - en
@@ -232,7 +235,7 @@ KW  - 02-方法借鉴
 KW  - JMR
 KW  - 单自由度六杆辨识
 KW  - 机构综合
-N1  - 一作署名单位为南洋理工大学。用狨猴跳跃数据辨识 Watt I 六杆参数并制作样机。可借鉴目标轨迹、约束与损失函数的定义。Crossref 仅有在线稿记录，正式引用前应核对出版状态。 出版社全文入口（可能需要机构权限或验证） https://asmedigitalcollection.asme.org/mechanismsrobotics/article-pdf/doi/10.1115/1.4052698/6768205/jmr-21-1006.pdf
+N1  - 一作署名单位为南洋理工大学。用狨猴跳跃数据辨识 Watt I 六杆参数并制作样机。可借鉴目标轨迹、约束与损失函数的定义。卷期与题名按南洋理工大学馆藏核对。 出版社全文入口（可能需要机构权限或验证） https://asmedigitalcollection.asme.org/mechanismsrobotics/article-pdf/doi/10.1115/1.4052698/6768205/jmr-21-1006.pdf
 ER  - 
 
 TY  - JOUR
@@ -254,7 +257,8 @@ KW  - JMR
 KW  - 单自由度闭链腿
 KW  - 机构综合
 KW  - 起跳与测量
-N1  - 一作署名单位为弗吉尼亚理工大学。单驱动轻量六杆耦合髋膝运动，并通过参数优化生成足端轨迹。可参考其区分闭链动力学仿真验证和样机轨迹测量的写法。 全文来源 https://par.nsf.gov/servlets/purl/10155493
+N1  - 一作署名单位为弗吉尼亚理工大学。单驱动轻量六杆耦合髋膝运动，并通过参数优化生成足端轨迹。可参考其区分闭链动力学仿真验证和样机轨迹测量的写法。 全文来源 https://par.nsf.gov/servlets/purl/10155493 PDF 链接 https://raw.githubusercontent.com/25126167/reference-documentation/main/%E5%BC%B9%E8%B7%B3%E8%85%BF%E6%96%87%E7%8C%AE%E5%BA%93/02-%E6%96%B9%E6%B3%95%E5%80%9F%E9%89%B4/%E5%BC%97%E5%90%89%E5%B0%BC%E4%BA%9A%E7%90%86%E5%B7%A5%E5%A4%A7%E5%AD%A6-Yujiong%20Liu%20An%20Articulated%20Closed%20Kinematic%20Chain%20Planar%20Robotic%20Leg%20for%20High-Speed%20Locomotion-JMR.pdf
+L1  - 02-方法借鉴/弗吉尼亚理工大学-Yujiong Liu An Articulated Closed Kinematic Chain Planar Robotic Leg for High-Speed Locomotion-JMR.pdf
 ER  - 
 
 TY  - JOUR
@@ -278,7 +282,8 @@ KW  - JMR
 KW  - 多弹簧与等效刚度
 KW  - 机构综合
 KW  - 弹性储能
-N1  - 一作署名单位为奥尔堡大学。给出不同装簧方案的统一刚度模型，并逐个分析弹簧对总体刚度的贡献。可在六杆上逐簧绘制势能、等效输出力和刚度，注意原文采用倒置曲柄滑块。 出版社全文入口（可能需要机构权限或验证） https://asmedigitalcollection.asme.org/mechanismsrobotics/article-pdf/doi/10.1115/1.4045649/6481846/jmr_12_3_031011.pdf
+N1  - 一作署名单位为奥尔堡大学。给出不同装簧方案的统一刚度模型，并逐个分析弹簧对总体刚度的贡献。可在六杆上逐簧绘制势能、等效输出力和刚度，注意原文采用倒置曲柄滑块。 作者博士论文第 65–75 页重印期刊全文。 PDF 链接 https://raw.githubusercontent.com/25126167/reference-documentation/main/%E5%BC%B9%E8%B7%B3%E8%85%BF%E6%96%87%E7%8C%AE%E5%BA%93/02-%E6%96%B9%E6%B3%95%E5%80%9F%E9%89%B4/%E5%A5%A5%E5%B0%94%E5%A0%A1%E5%A4%A7%E5%AD%A6-Zhongyi%20Li%20Nonlinear%20Stiffness%20Analysis%20of%20Spring-Loaded%20Inverted%20Slider%20Crank%20Mechanisms%20With%20a%20Unified%20Model-JMR.pdf
+L1  - 02-方法借鉴/奥尔堡大学-Zhongyi Li Nonlinear Stiffness Analysis of Spring-Loaded Inverted Slider Crank Mechanisms With a Unified Model-JMR.pdf
 ER  - 
 
 TY  - JOUR
@@ -322,7 +327,8 @@ KW  - 02-方法借鉴
 KW  - JMR
 KW  - 六杆轨迹优化
 KW  - 机构综合
-N1  - 一作署名单位为加州大学欧文分校。将少量精确点综合与密集目标点优化结合，生成踝关节轨迹。可用于解释为何在优化选点之外还要对整段蹬伸行程报告最大横向误差。 全文来源 https://escholarship.org/content/qt814867p9/qt814867p9.pdf?t=nt4grv
+N1  - 一作署名单位为加州大学欧文分校。将少量精确点综合与密集目标点优化结合，生成踝关节轨迹。可用于解释为何在优化选点之外还要对整段蹬伸行程报告最大横向误差。 全文来源 https://escholarship.org/content/qt814867p9/qt814867p9.pdf?t=nt4grv PDF 链接 https://raw.githubusercontent.com/25126167/reference-documentation/main/%E5%BC%B9%E8%B7%B3%E8%85%BF%E6%96%87%E7%8C%AE%E5%BA%93/02-%E6%96%B9%E6%B3%95%E5%80%9F%E9%89%B4/%E5%8A%A0%E5%B7%9E%E5%A4%A7%E5%AD%A6%E6%AC%A7%E6%96%87%E5%88%86%E6%A0%A1-Brandon%20Y.%20Tsuge%20Homotopy%20Directed%20Optimization%20to%20Design%20a%20Six-Bar%20Linkage%20for%20a%20Lower%20Limb%20With%20a%20Natural%20Ankle%20Trajectory-JMR.pdf
+L1  - 02-方法借鉴/加州大学欧文分校-Brandon Y. Tsuge Homotopy Directed Optimization to Design a Six-Bar Linkage for a Lower Limb With a Natural Ankle Trajectory-JMR.pdf
 ER  - 
 
 TY  - JOUR
@@ -348,7 +354,8 @@ KW  - 双稳态储释能
 KW  - 弹性储能
 KW  - 锁止与传动
 KW  - 起跳与测量
-N1  - 一作署名单位为首尔大学。用层压金属片弹簧和双稳态机构实现突跳，报告储能、初始离地速度及跳高。适合用作锁止释放之外的结构对照，并说明储能与跳高如何分别测得。 全文来源 https://c5576de1-f270-437c-a14a-d91644d127f5.filesusr.com/ugd/f7839e_851180eaba2f4432b89515aa1cbb1f2c.pdf
+N1  - 一作署名单位为首尔大学。用层压金属片弹簧和双稳态机构实现突跳，报告储能、初始离地速度及跳高。适合用作锁止释放之外的结构对照，并说明储能与跳高如何分别测得。 全文来源 https://c5576de1-f270-437c-a14a-d91644d127f5.filesusr.com/ugd/f7839e_851180eaba2f4432b89515aa1cbb1f2c.pdf PDF 链接 https://raw.githubusercontent.com/25126167/reference-documentation/main/%E5%BC%B9%E8%B7%B3%E8%85%BF%E6%96%87%E7%8C%AE%E5%BA%93/02-%E6%96%B9%E6%B3%95%E5%80%9F%E9%89%B4/%E9%A6%96%E5%B0%94%E5%A4%A7%E5%AD%A6-Sun-Pill%20Jung%20Fabrication%20of%20Composite%20and%20Sheet%20Metal%20Laminated%20Bistable%20Jumping%20Mechanism-JMR.pdf
+L1  - 02-方法借鉴/首尔大学-Sun-Pill Jung Fabrication of Composite and Sheet Metal Laminated Bistable Jumping Mechanism-JMR.pdf
 ER  - 
 
 TY  - JOUR
@@ -465,7 +472,8 @@ KW  - 03-拓展阅读
 KW  - JMR
 KW  - 地面性质与轨迹记录
 KW  - 弹性储能
-N1  - 一作署名单位为罗切斯特大学。研究颗粒地面上的振动跳跃，并以 LED 记录运动轨迹。适用于讨论测试表面影响，因其利用振动反冲，性能数值不适合直接纳入弹簧腿排名。 可获取的版本为预印本，引用以出版记录为准。 全文来源 https://arxiv.org/pdf/1810.01496
+N1  - 一作署名单位为罗切斯特大学。研究颗粒地面上的振动跳跃，并以 LED 记录运动轨迹。适用于讨论测试表面影响，因其利用振动反冲，性能数值不适合直接纳入弹簧腿排名。 附件版本为预印本，引用以出版记录为准。 全文来源 https://arxiv.org/pdf/1810.01496 PDF 链接 https://raw.githubusercontent.com/25126167/reference-documentation/main/%E5%BC%B9%E8%B7%B3%E8%85%BF%E6%96%87%E7%8C%AE%E5%BA%93/03-%E6%8B%93%E5%B1%95%E9%98%85%E8%AF%BB/%E7%BD%97%E5%88%87%E6%96%AF%E7%89%B9%E5%A4%A7%E5%AD%A6-Alice%20C.%20Quillen%20A%20Light-Weight%20Vibrational%20Motor%20Powered%20Recoil%20Robot%20That%20Hops%20Rapidly%20Across%20Granular%20Media-JMR.pdf
+L1  - 03-拓展阅读/罗切斯特大学-Alice C. Quillen A Light-Weight Vibrational Motor Powered Recoil Robot That Hops Rapidly Across Granular Media-JMR.pdf
 ER  - 
 
 TY  - JOUR

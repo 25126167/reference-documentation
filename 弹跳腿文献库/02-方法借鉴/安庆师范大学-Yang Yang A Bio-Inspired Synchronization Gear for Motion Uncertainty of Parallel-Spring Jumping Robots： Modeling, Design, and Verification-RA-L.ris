@@ -5,9 +5,13 @@ AU  - Kong, Deyi
 AU  - Wei, Yuliang
 AU  - Bian, Shiyuan
 AU  - Su, Zhengguo
-PY  - 2026
+PY  - 2027
 T2  - IEEE Robotics and Automation Letters
 J2  - RA-L
+VL  - 12
+IS  - 2
+SP  - 1953
+EP  - 1960
 DO  - 10.1109/lra.2026.3762832
 UR  - https://doi.org/10.1109/lra.2026.3762832
 LA  - en
@@ -18,6 +22,7 @@ KW  - 并联弹簧支路同步
 KW  - 弹性储能
 KW  - 锁止与传动
 KW  - 起跳与测量
-N1  - 一作署名单位为安庆师范大学。研究制造偏差引起的双支路变形不对称及齿轮同步。可提示装配误差对自由跳姿态的影响。2026 年已有在线记录，Crossref 卷期为 2027 年 2 月，引用前核对正式期次。 出版社全文入口（可能需要机构权限或验证） https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11843922
+N1  - 一作署名单位为安庆师范大学。分析制造偏差怎样放大双支路变形差，并用同步齿轮约束并联弹簧。可对照有、无同步机构的试验，分别报告左右支路角差、姿态稳定率和落点偏差。2026 年 12 月在线发表，正式卷期为 2027 年 2 月。第一作者还署名中科院合肥物质科学研究院与中国科学技术大学。 PDF 链接 https://raw.githubusercontent.com/25126167/reference-documentation/main/%E5%BC%B9%E8%B7%B3%E8%85%BF%E6%96%87%E7%8C%AE%E5%BA%93/02-%E6%96%B9%E6%B3%95%E5%80%9F%E9%89%B4/%E5%AE%89%E5%BA%86%E5%B8%88%E8%8C%83%E5%A4%A7%E5%AD%A6-Yang%20Yang%20A%20Bio-Inspired%20Synchronization%20Gear%20for%20Motion%20Uncertainty%20of%20Parallel-Spring%20Jumping%20Robots%EF%BC%9A%20Modeling%2C%20Design%2C%20and%20Verification-RA-L.pdf
+L1  - 安庆师范大学-Yang Yang A Bio-Inspired Synchronization Gear for Motion Uncertainty of Parallel-Spring Jumping Robots： Modeling, Design, and Verification-RA-L.pdf
 ER  - 
 
