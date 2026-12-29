@@ -1,0 +1,233 @@
+TY  - JOUR
+TI  - 具身智能前沿展望：数据、模型与系统演进
+AU  - 穆, 尧
+AU  - 赵, 昊
+AU  - 胡, 瑞珍
+AU  - 张, 力
+AU  - 李, 弘扬
+AU  - 杨, 蛟龙
+AU  - 王, 靖博
+AU  - 韩, 磊
+AU  - 苏, 永峰
+AU  - 徐, 凯
+AU  - 杨, 易
+AU  - 李, 江
+AU  - 戴, 若犁
+AU  - 陈, 宝权
+AU  - 刘, 烨斌
+AU  - 弋, 力
+PY  - 2026
+JO  - 中国图象图形学报
+VL  - 31
+IS  - 6
+SP  - 2017
+EP  - 2025
+DO  - 10.11834/jig.260059
+UR  - https://www.cjig.cn/zh/article/doi/10.11834/jig.260059/
+KW  - 具身智能
+KW  - 行业综述
+KW  - 行业入门
+N1  - 建议阅读顺序 01　先看数据金字塔和分层控制。用四个问题归纳后续论文，数据从哪里来，模型预测什么，谁执行动作，实验如何验证泛化。
+ER  -
+
+TY  - CONF
+TI  - Universal Manipulation Interface: In-The-Wild Robot Teaching Without In-The-Wild Robots
+AU  - Chi, Cheng
+AU  - Xu, Zhenjia
+AU  - Pan, Chuer
+AU  - Cousineau, Eric
+AU  - Burchfiel, Benjamin
+AU  - Feng, Siyuan
+AU  - Tedrake, Russ
+AU  - Song, Shuran
+PY  - 2024
+T2  - Robotics: Science and Systems XX
+DO  - 10.15607/RSS.2024.XX.045
+UR  - https://umi-gripper.github.io/
+KW  - 具身智能
+KW  - 示教数据
+KW  - 行业入门
+N1  - 建议阅读顺序 02　UMI。看手持夹爪结构、相对轨迹和部署延迟匹配的消融实验。思考同样的动作为什么在不同硬件与采样频率下会出现偏差。
+ER  -
+
+TY  - CONF
+TI  - Diffusion Policy: Visuomotor Policy Learning via Action Diffusion
+AU  - Chi, Cheng
+AU  - Feng, Siyuan
+AU  - Du, Yilun
+AU  - Xu, Zhenjia
+AU  - Cousineau, Eric
+AU  - Burchfiel, Benjamin CM
+AU  - Song, Shuran
+PY  - 2023
+T2  - Robotics: Science and Systems XIX
+DO  - 10.15607/RSS.2023.XIX.026
+UR  - https://diffusion-policy.cs.columbia.edu/
+KW  - 具身智能
+KW  - 模仿学习
+KW  - 行业入门
+N1  - 建议阅读顺序 03　看推块任务和滚动控制示意图。区分一次预测的动作序列长度、实际执行的动作数与再次观测的时刻。
+ER  -
+
+TY  - RPRT
+TI  - π0.7: a Steerable Generalist Robotic Foundation Model with Emergent Capabilities
+AU  - Physical Intelligence,
+PY  - 2026
+PB  - Physical Intelligence
+M3  - Technical report
+UR  - https://www.pi.website/download/pi07.pdf
+KW  - 具身智能
+KW  - 视觉语言动作模型
+KW  - 行业入门
+N1  - 建议阅读顺序 04　先读摘要和组合泛化实验。区分新环境、新任务组合与新机器人三个层次，比较语言、子目标图片等提示给模型提供了什么信息。
+ER  -
+
+TY  - CONF
+TI  - DayDreamer: World Models for Physical Robot Learning
+AU  - Wu, Philipp
+AU  - Escontrela, Alejandro
+AU  - Hafner, Danijar
+AU  - Abbeel, Pieter
+AU  - Goldberg, Ken
+PY  - 2023
+T2  - Proceedings of The 6th Conference on Robot Learning
+T3  - Proceedings of Machine Learning Research
+PB  - PMLR
+VL  - 205
+SP  - 2226
+EP  - 2240
+UR  - https://proceedings.mlr.press/v205/wu23c.html
+KW  - 具身智能
+KW  - 世界模型
+KW  - 行业入门
+N1  - 建议阅读顺序 05　看四足实机从翻身到站立行走的试验。分开记录机器人实际采了多少数据，以及策略在学得的模型中如何训练。对照 PACE 的物理仿真建模路线。
+ER  -
+
+TY  - CONF
+TI  - TWIST: Teleoperated Whole-Body Imitation System
+AU  - Ze, Yanjie
+AU  - Chen, Zixuan
+AU  - Araujo, Joao Pedro
+AU  - Cao, Zi-ang
+AU  - Peng, Xue Bin
+AU  - Wu, Jiajun
+AU  - Liu, Karen
+PY  - 2025
+T2  - Proceedings of The 9th Conference on Robot Learning
+T3  - Proceedings of Machine Learning Research
+PB  - PMLR
+VL  - 305
+SP  - 2143
+EP  - 2154
+UR  - https://proceedings.mlr.press/v305/ze25a.html
+KW  - 具身智能
+KW  - 人形机器人全身控制
+KW  - 行业入门
+N1  - 建议阅读顺序 06　沿着人体动作采集、机器人动作重定向和全身跟踪控制读。区分人提供目标动作与机器人自行决定任务目标两种能力。
+ER  -
+
+TY  - JOUR
+TI  - Precise and dexterous robotic manipulation via human-in-the-loop reinforcement learning
+AU  - Luo, Jianlan
+AU  - Xu, Charles
+AU  - Wu, Jeffrey
+AU  - Levine, Sergey
+PY  - 2025
+JO  - Science Robotics
+VL  - 10
+IS  - 105
+SP  - eads5033
+DO  - 10.1126/scirobotics.ads5033
+UR  - https://hil-serl.github.io/
+KW  - 具身智能
+KW  - 真机强化学习
+KW  - 行业入门
+N1  - 建议阅读顺序 07　HIL-SERL。看初始示教、奖励分类器和在线人工纠错的分工。与 Diffusion Policy 对读，比较纯示教和有真实反馈时的训练数据。
+ER  -
+
+TY  - CONF
+TI  - NaVILA: Legged Robot Vision-Language-Action Model for Navigation
+AU  - Cheng, An-Chieh
+AU  - Ji, Yandong
+AU  - Yang, Zhaojing
+AU  - Gongye, Zaitian
+AU  - Zou, Xueyan
+AU  - Kautz, Jan
+AU  - Biyik, Erdem
+AU  - Yin, Hongxu
+AU  - Liu, Sifei
+AU  - Wang, Xiaolong
+PY  - 2025
+T2  - Robotics: Science and Systems XXI
+DO  - 10.15607/RSS.2025.XXI.018
+UR  - https://navila-bot.github.io/
+KW  - 具身智能
+KW  - 视觉语言导航
+KW  - 四足机器人
+N1  - 建议阅读顺序 08　看上层语言指令如何转成带距离或方向的中间动作，再由下层视觉运动策略执行。与 dog 现有无视觉策略对照，列出还需要的观测与接口。
+ER  -
+
+TY  - CONF
+TI  - RMA: Rapid Motor Adaptation for Legged Robots
+AU  - Kumar, Ashish
+AU  - Fu, Zipeng
+AU  - Pathak, Deepak
+AU  - Malik, Jitendra
+PY  - 2021
+T2  - Robotics: Science and Systems XVII
+DO  - 10.15607/RSS.2021.XVII.011
+UR  - https://roboticsproceedings.org/rss17/p011.html
+KW  - 具身智能
+KW  - 运动自适应
+KW  - 四足机器人
+N1  - 建议阅读顺序 09　重点看基础策略与适应模块的训练过程。区分仿真中可用的环境信息和部署时能够由状态、动作历史推断的量。
+ER  -
+
+TY  - JOUR
+TI  - Towards bridging the gap: Systematic sim-to-real transfer for diverse legged robots
+AU  - Bjelonic, Filip
+AU  - Tischhauser, Fabian
+AU  - Hutter, Marco
+PY  - 2026
+JO  - The International Journal of Robotics Research
+DO  - 10.1177/02783649261459628
+UR  - https://arxiv.org/abs/2509.06342
+KW  - 具身智能
+KW  - 动力学辨识
+KW  - 四足机器人
+N1  - 建议阅读顺序 10　PACE。顺着驱动器、整机悬空、地面运动三个层次读。对照 dog 的参数表，想清楚哪些差异需要跨批次复现，哪些只有受载后才能观察。
+ER  -
+
+TY  - CONF
+TI  - Toward Reliable Sim-to-Real Predictability for MoE-based Robust Quadrupedal Locomotion
+AU  - Wu, Tianyang
+AU  - Guo, Hanwei
+AU  - Wang, Yuhang
+AU  - Yang, Junshu
+AU  - Sui, Xinyang
+AU  - Xie, Jiayi
+AU  - Chen, Xingyu
+AU  - Liu, Zeyang
+AU  - Lan, Xuguang
+PY  - 2026
+T2  - Robotics: Science and Systems XXII
+DO  - 10.15607/RSS.2026.XXII.156
+UR  - https://roboticsproceedings.org/rss22/p156.html
+KW  - 具身智能
+KW  - 仿真迁移评价
+KW  - 四足机器人
+N1  - 建议阅读顺序 11　先读 RoboGauge 的跨仿真器评估和 Go2 实验。联系越阶研究，思考接触顺序、跟踪偏差或跌倒率中哪些信息有助于筛选实机策略。
+ER  -
+
+TY  - RPRT
+TI  - Table30 V2: Evaluating Generalized Models by Real Robots at Scale
+AU  - RoboChallenge Dexmal Team,
+PY  - 2026
+PB  - Dexmal
+M3  - Technical report
+UR  - https://robochallenge.ai/robochallenge_techreport_V2.pdf
+KW  - 具身智能
+KW  - 真实机器人评测
+KW  - 行业评测
+N1  - 建议阅读顺序 12　先看表 1 与第 4.1 节。关注同一个模型是否面对多项任务、能否换一台同型号设备，以及数据采集和评测条件能否分离。
+ER  -
