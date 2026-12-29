@@ -2,9 +2,9 @@
 
 ## Zotero 中英文附件
 
-[按分类浏览](Zotero/README.md) · [仿生与机构](Zotero/index/07.md) · [Sim-to-Real](Zotero/index/08.md) · [完整文件清单](Zotero/files.csv)
+[按分类浏览](Zotero/README.md) · [仿生与机构](Zotero/仿生与机构/) · [Sim-to-Real](Zotero/Sim-to-Real/) · [完整文件清单](Zotero/files.csv)
 
-共 904 份文件，其中 778 份为 PDF。打开分类后，可按文献题名选择原文、译文或双语版。
+共 904 份文件，其中 778 份为 PDF。按 Zotero 收藏分类和条目题名存放。下载后双击 [Zotero/index.html](Zotero/index.html)，可搜索题名、第一作者和年份，直接打开原文、译文或双语版。
 
 ## 弹跳腿
 
