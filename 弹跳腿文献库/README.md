@@ -4,9 +4,10 @@
 
 ## 阅读与引用
 
-[在线检索](https://jumping-leg-library-kw62.peppycurio64.chatgpt.site/) · [指定三篇](https://jumping-leg-library-kw62.peppycurio64.chatgpt.site/#featured) · [新增全文](https://jumping-leg-library-kw62.peppycurio64.chatgpt.site/#new-pdf) · [全文索引](全文索引.md) · [待补全文](待补全文.md)
+[弹跳腿专题](https://jumping-leg-library-kw62.peppycurio64.chatgpt.site/#leg) · [Zotero 分类](https://jumping-leg-library-kw62.peppycurio64.chatgpt.site/#zotero) · [有译文的论文](https://jumping-leg-library-kw62.peppycurio64.chatgpt.site/#zotero?view=translations) · [指定三篇](https://jumping-leg-library-kw62.peppycurio64.chatgpt.site/#featured) · [新增全文](https://jumping-leg-library-kw62.peppycurio64.chatgpt.site/#new-pdf) · [全文索引](全文索引.md) · [待补全文](待补全文.md)
 
-- 双击 [index.html](index.html) 搜索本地文献，点击题名或「本地 PDF」打开附件。网页上的「在线 PDF」直达仓库文件，「预览」打开 GitHub 文件页。
+- 双击 [index.html](index.html) 打开综合文献库。选择「弹跳腿专题」可按三级关联度浏览原来的 143 条文献。选择「Zotero 分类」可按现有收藏分类浏览，或点击「有译文」「双语版」筛选。
+- 点击论文题名优先打开原文。用「原文 PDF」「译文 PDF」「双语 PDF」分别阅读相应文件。展开「附件与引用」可切换版本、下载或使用 GitHub 预览。离线阅读时请保留完整的目录结构。
 - 在 Zotero 选择「文件 → 导入 → 文件」，可选 [全部文献](弹跳腿全部文献.ris)、[JMR](JMR.ris)、[JBE](JBE.ris)、[指定三篇](指定三篇.ris)、[本轮新增](本轮新增.ris) 或 [尚缺全文](待补全文.ris)。附件采用相对路径，请保持目录结构。已导入的记录可直接添加附件，重复导入会造成重复条目。
 - [BibTeX](references.bib) · [JSON 清单](文献清单.json)。网页筛选结果可导出 RIS。已保存的全文可能是期刊版、作者稿、预印本或网页打印版，正式引用前请检查题录与页码。
 

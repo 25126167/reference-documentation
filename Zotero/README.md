@@ -1,6 +1,12 @@
 # Zotero 文献目录
 
-按 Zotero 收藏分类浏览。点击分类名称查看论文列表，点击论文题名查看该条目的全部附件。
+[在线浏览 Zotero 分类](https://jumping-leg-library-kw62.peppycurio64.chatgpt.site/#zotero) · [有译文的论文](https://jumping-leg-library-kw62.peppycurio64.chatgpt.site/#zotero?view=translations) · [双语版](https://jumping-leg-library-kw62.peppycurio64.chatgpt.site/#zotero?view=bilingual) · [本地综合检索](../弹跳腿文献库/index.html#zotero)
+
+综合网页同时收录有附件的 440 条记录和仅有题录的 40 条记录，合并重复文献后共 449 条。下表按归档的附件统计。网页保留论文的全部收藏分类，因此各分类的数字可能不同。
+
+## 本地附件目录
+
+点击分类名称查看论文列表，点击论文题名查看该条目的全部附件。
 
 共 440 个有附件的条目，904 份文件（6.73 GB），其中有 778 份 PDF。可在[完整文件清单](files.csv)中按原文件名、条目键或 SHA-256 查找。
 
